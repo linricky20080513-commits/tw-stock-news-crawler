@@ -1,5 +1,829 @@
 [
   {
+    "title": "New York Times to acquire film review platform Letterboxd",
+    "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+    "source": "CNBC Top",
+    "summary": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+    "published_at": "2026-12-07T22:28:35+08:00",
+    "stocks": [],
+    "uid": "b84d9dddb2e03b7b44093d44b571bc49",
+    "title_en": "New York Times to acquire film review platform Letterboxd",
+    "summary_en": "The New York Times Company announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.",
+    "title_zh": "《紐約時報》收購電影評論平台 Letterboxd",
+    "summary_zh": "紐約時報公司宣布將以 3.3 億美元收購專注於電影的社交平台 Letterboxd，交易將於 2027 年初完成。"
+  },
+  {
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+    "source": "CNBC Top",
+    "summary": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+    "published_at": "2026-12-07T22:27:55+08:00",
+    "stocks": [],
+    "uid": "d9c3534086d511c06742b6e3196f6fd2",
+    "title_en": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "summary_en": "Retail traders who want the option to trade around the clock are a step closer to seeing that become a reality.",
+    "title_zh": "股票交易正在走向24/7。以下是散戶所面臨的風險",
+    "summary_zh": "想要全天候交易的零售交易者距離實現這一目標又更近了一步。"
+  },
+  {
+    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+    "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+    "source": "NYT Business",
+    "summary": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
+    "published_at": "2026-12-07T22:26:44+08:00",
+    "stocks": [],
+    "uid": "c513877047c50189d82fc2f4c476943c"
+  },
+  {
+    "title": "Eli Lilly still a long way from peaking in obesity market, CEO says",
+    "url": "https://www.investing.com/news/stock-market-news/eli-lilly-still-a-long-way-from-peaking-in-obesity-market-ceo-says-5070690",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:25:15+08:00",
+    "stocks": [],
+    "uid": "a528b8c7b057824bf566d8fda10409aa",
+    "title_en": "Eli Lilly still a long way from peaking in obesity market, CEO says",
+    "summary_en": "",
+    "title_zh": "執行長表示禮來公司距離肥胖市場的頂峰還有很長的路要走",
+    "summary_zh": ""
+  },
+  {
+    "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
+    "url": "https://www.investing.com/news/stock-market-news/verizon-to-acquire-fiberoptic-broadband-operator-fidium-in-65-billion-deal-5071177",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:24:57+08:00",
+    "stocks": [],
+    "uid": "ca91f9803e57c8f981adeb0f0ce70423",
+    "title_en": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
+    "summary_en": "",
+    "title_zh": "Verizon 將以 65 億美元的價格收購光纖寬頻營運商 Fidium",
+    "summary_zh": ""
+  },
+  {
+    "title": "AI market selloff ’healthy development’, central bank body BIS says",
+    "url": "https://www.investing.com/news/economy-news/ai-market-selloff-healthy-development-central-bank-body-bis-says-5070708",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:24:43+08:00",
+    "stocks": [],
+    "uid": "3c9dd002a8c3e60f7be612e7fcb4c48b",
+    "title_en": "AI market selloff ’healthy development’, central bank body BIS says",
+    "summary_en": "",
+    "title_zh": "央行機構國際清算銀行表示，人工智慧市場拋售“健康發展”",
+    "summary_zh": ""
+  },
+  {
+    "title": "Mexico announces 10.5% minimum wage increase for 2027",
+    "url": "https://www.investing.com/news/economy-news/mexico-announces-105-minimum-wage-increase-for-2027-5071221",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:24:29+08:00",
+    "stocks": [],
+    "uid": "f04cad88dad3bb9f443d8c8bc5d24b07",
+    "title_en": "Mexico announces 10.5% minimum wage increase for 2027",
+    "summary_en": "",
+    "title_zh": "墨西哥宣布 2027 年最低工資上漲 10.5%",
+    "summary_zh": ""
+  },
+  {
+    "title": "MicroVision expands lidar deal with Mesa Technologies",
+    "url": "https://www.investing.com/news/company-news/microvision-expands-lidar-deal-with-mesa-technologies-93CH-5071220",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:24:24+08:00",
+    "stocks": [],
+    "uid": "cf6b3d1dd1d39c6b1152e790a44a1c94",
+    "title_en": "MicroVision expands lidar deal with Mesa Technologies",
+    "summary_en": "",
+    "title_zh": "MicroVision 擴大與 Mesa Technologies 的光達交易",
+    "summary_zh": ""
+  },
+  {
+    "title": "Why is Bloom Energy stock sliding today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-sliding-today-93CH-5071219",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:24:05+08:00",
+    "stocks": [],
+    "uid": "013c5a45f66f78a32b4b4ef47b48e3eb",
+    "title_en": "Why is Bloom Energy stock sliding today?",
+    "summary_en": "",
+    "title_zh": "為什麼布魯姆能源股今天會下跌？",
+    "summary_zh": ""
+  },
+  {
+    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+    "source": "CNBC Top",
+    "summary": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+    "published_at": "2026-12-07T22:22:47+08:00",
+    "stocks": [],
+    "uid": "b0ac3560788c76b53e861ed33cb57756",
+    "title_en": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "summary_en": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+    "title_zh": "貝佐斯的藍色起源在完成第一輪外部融資後估值約為 1400 億美元",
+    "summary_zh": "傑夫貝佐斯 (Jeff Bezos) 於 2000 年創立了藍色起源 (Blue Origin)，歷來透過出售其亞馬遜股票為該公司提供資金。"
+  },
+  {
+    "title": "Cerence at raymond james tmt and consumer conference: ai push deepens",
+    "url": "https://www.investing.com/news/transcripts/cerence-at-raymond-james-tmt-and-consumer-conference-ai-push-deepens-93CH-5071217",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:21:56+08:00",
+    "stocks": [],
+    "uid": "94671389161edd59e0dd74d8c50a54f9",
+    "title_en": "Cerence at raymond james tmt and consumer conference: ai push deepens",
+    "summary_en": "",
+    "title_zh": "Cerence 在 Raymond James TMT 及消費者大會上：AI 推動深化",
+    "summary_zh": ""
+  },
+  {
+    "title": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+    "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:21:35+08:00",
+    "stocks": [],
+    "uid": "998c1325b751de66d1dda5b61df2d428",
+    "title_en": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
+    "summary_en": "",
+    "title_zh": "華爾街期貨因人為經濟放緩而下滑；聯準會決策迫在眉睫",
+    "summary_zh": ""
+  },
+  {
+    "title": "Why is Americold Realty Trust stock climbing today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-americold-realty-trust-stock-climbing-today-93CH-5071216",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:21:16+08:00",
+    "stocks": [],
+    "uid": "c03c804197d9fe18738ad3c20d02dbc8",
+    "title_en": "Why is Americold Realty Trust stock climbing today?",
+    "summary_en": "",
+    "title_zh": "為什麼 Americold Realty Trust 股票今天上漲？",
+    "summary_zh": ""
+  },
+  {
+    "title": "Why is Cheniere Energy stock surging today?",
+    "url": "https://www.investing.com/news/stock-market-news/why-is-cheniere-energy-stock-surging-today-93CH-5071212",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-07T22:20:34+08:00",
+    "stocks": [],
+    "uid": "bc3c450928a2225a00eda785d99dfcb0",
+    "title_en": "Why is Cheniere Energy stock surging today?",
+    "summary_en": "",
+    "title_zh": "為什麼切尼爾能源股今天飆漲？",
+    "summary_zh": ""
+  },
+  {
+    "title": "Our top 10 things to watch in the stock market Monday",
+    "url": "https://www.cnbc.com/investingclub/2026/12/07/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+    "source": "CNBC Top",
+    "summary": "AI stocks are under pressure, and Tesla and SpaceX called off their merger talks.",
+    "published_at": "2026-12-07T22:15:21+08:00",
+    "stocks": [],
+    "uid": "5351a22d209dcbb97a9b30a71c0c8872",
+    "title_en": "Our top 10 things to watch in the stock market Monday",
+    "summary_en": "AI stocks are under pressure, and Tesla and SpaceX called off their merger talks.",
+    "title_zh": "週一股市最值得關注的十大事件",
+    "summary_zh": "人工智慧股面臨壓力，特斯拉和 SpaceX 取消了合併談判。"
+  },
+  {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "url": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+    "source": "CNBC Top",
+    "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+    "published_at": "2026-12-07T22:09:44+08:00",
+    "stocks": [],
+    "uid": "6e69f0fe741c36d6c900aa81fc906064",
+    "title_en": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "summary_en": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+    "title_zh": "根據《紐約時報》報道，TikTok 的 3 億美元和解金據稱用於川普華盛頓特區改造",
+    "summary_zh": "據報道，這筆款項已轉入國家公園管理局的一個帳戶，議員們迫切要求對數億美元的未公開捐款做出回應。"
+  },
+  {
+    "title": "Insulet: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/07/insulet-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Insulet's Omnipod 6 rollout and ongoing pharmacy benefit manager contract renewals are the pieces to watch when weighing its next phase of growth.",
+    "published_at": "2026-12-07T22:04:15+08:00",
+    "stocks": [],
+    "uid": "785d5733e7382d889a7b98d4913cef44",
+    "title_en": "Insulet: 3 Key Takeaways for Long-Term Investors",
+    "summary_en": "Insulet's Omnipod 6 rollout and ongoing pharmacy benefit manager contract renewals are the pieces to watch when weighing its next phase of growth.",
+    "title_zh": "Insulet：長期投資者的 3 個要點",
+    "summary_zh": "Insulet 的 Omnipod 6 推出和正在進行的藥品福利經理合約續約是衡量下一階段成長時值得關注的因素。"
+  },
+  {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "source": "CNBC Top",
+    "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+    "published_at": "2026-12-07T22:01:40+08:00",
+    "stocks": [],
+    "uid": "a8e18d38b29737ec3f10313f82612cd7",
+    "title_en": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "summary_en": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+    "title_zh": "估值衝突後 SpaceX 和特斯拉終止合併談判",
+    "summary_zh": "在特別委員會未能就包括估值在內的條款達成一致後，SpaceX 和特斯拉結束了潛在的合併談判。"
+  },
+  {
+    "title": "Warren Buffett Spent His Life Proving the Power of Long-Term Investing. 3 Ways Investors Can Follow In His Footsteps.",
+    "url": "https://www.fool.com/investing/2026/12/07/warren-buffett-spent-his-life-proving-the-power-of-long-term-investing-3-ways-investors-can-follow-in-his-footsteps/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The secret to Warren Buffett’s success was not just investing in great stocks -- it was staying invested for a long, long time.",
+    "published_at": "2026-12-07T22:00:02+08:00",
+    "stocks": [],
+    "uid": "6bde86e77a2ef9dfeeed2d84ad3db7eb",
+    "title_en": "Warren Buffett Spent His Life Proving the Power of Long-Term Investing. 3 Ways Investors Can Follow In His Footsteps.",
+    "summary_en": "The secret to Warren Buffett’s success was not just investing in great stocks -- it was staying invested for a long, long time.",
+    "title_zh": "華倫·巴菲特一生都在證明長期投資的力量。投資者可以追隨他的腳步的三種方式。",
+    "summary_zh": "華倫巴菲特成功的秘訣不僅在於投資優質股票，還在於長期維持投資。"
+  },
+  {
+    "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
+    "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+    "published_at": "2026-12-07T22:00:00+08:00",
+    "stocks": [],
+    "uid": "76a154b05b471b599237b93abd515209",
+    "title_en": "Standard of living drops in retirement as emergency savings lag and costs climb",
+    "summary_en": "35% of retirees reported saving much less than was needed for retirement, new research shows",
+    "title_zh": "由於緊急儲蓄滯後和成本上升，退休後的生活水準下降",
+    "summary_zh": "新研究顯示，35% 的退休人員表示儲蓄遠低於退休所需"
+  },
+  {
+    "title": "C3.ai Stock Crashes After Pulling Its Guidance, and Its Problems Don't End There",
+    "url": "https://www.fool.com/investing/2026/12/07/c3-ai-stock-crashes-after-pulling-its-guidance-and-its-problems-don-t-end-there/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The tech company has changed its business model, and there are even more questions about its future than there were before.",
+    "published_at": "2026-12-07T21:59:02+08:00",
+    "stocks": [],
+    "uid": "597494bfb38a718783309f3a75bb4073"
+  },
+  {
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+    "source": "CNBC Top",
+    "summary": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
+    "published_at": "2026-12-07T21:49:33+08:00",
+    "stocks": [],
+    "uid": "f22ce488740b723af7f16c4e7b6e1288",
+    "title_en": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "summary_en": "Mercedes-Benz workers agreed to work an extra 2.5 hours a week without pay under a tentative deal to keep the automaker’s German factories open.",
+    "title_zh": "梅賽德斯員工同意在不加薪的情況下加班以保持德國工廠的運營",
+    "summary_zh": "根據一項暫定協議，梅賽德斯-奔馳的工人同意每週額外工作 2.5 小時，無薪工作，以保持該汽車製造商的德國工廠開放。"
+  },
+  {
+    "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+    "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+    "published_at": "2026-12-07T21:49:00+08:00",
+    "stocks": [],
+    "uid": "14e5d79d43ed1ec45cc0ec4fdbb18814",
+    "title_en": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+    "summary_en": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+    "title_zh": "隨著 SpaceX 合併談判取消，特斯拉股價下跌，但一位分析師看到了“一線希望”",
+    "summary_zh": "一位分析師表示：“特斯拉的股東和董事會可能認為該股的價值較目前交易價格大幅溢價，他們不願意接受低估其價值的條款。”"
+  },
+  {
+    "title": "Tesla and SpaceX Abandon Merger Talks",
+    "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+    "source": "NYT Business",
+    "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+    "published_at": "2026-12-07T21:44:32+08:00",
+    "stocks": [],
+    "uid": "add323e50df9ee116733a5bd1b6995b7",
+    "title_en": "Tesla and SpaceX Abandon Merger Talks",
+    "summary_en": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+    "title_zh": "特斯拉和 SpaceX 放棄合併談判",
+    "summary_zh": "文件顯示，這筆交易將鞏固伊隆馬斯克的商業帝國，但兩家公司未能就條款達成協議。"
+  },
+  {
+    "title": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
+    "url": "https://www.fool.com/investing/2026/12/07/where-will-anthropic-stock-be-in-1-year-wall-street-answer-might-surprise-you/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Analysts covering the newly public AI company are $241 a share apart on where it's headed next.",
+    "published_at": "2026-12-07T21:41:48+08:00",
+    "stocks": [],
+    "uid": "98d3ecfd0a77a8b446338f1d4a955ecc",
+    "title_en": "Where Will Anthropic Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
+    "summary_en": "Analysts covering the newly public AI company are $241 a share apart on where it's headed next.",
+    "title_zh": "一年後人類庫存會在哪裡？華爾街的答案可能會讓你感到驚訝。",
+    "summary_zh": "分析師對這家新上市的人工智慧公司的下一步發展的看法是每股 241 美元。"
+  },
+  {
+    "title": "The Stock Market Is Not the Economy, and This Fall Proves It",
+    "url": "https://www.fool.com/investing/2026/12/07/the-stock-market-is-not-the-economy-and-this-fall-proves-it/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The difference between a strong economy and a sliding equity market holds a useful lesson for patient investors.",
+    "published_at": "2026-12-07T21:30:02+08:00",
+    "stocks": [],
+    "uid": "b5e38ab446702c20a7df2914593ffe3c",
+    "title_en": "The Stock Market Is Not the Economy, and This Fall Proves It",
+    "summary_en": "The difference between a strong economy and a sliding equity market holds a useful lesson for patient investors.",
+    "title_zh": "股市不是經濟，今年的秋天證明了這一點",
+    "summary_zh": "強勁的經濟和下滑的股市之間的差異為耐心的投資者提供了有益的教訓。"
+  },
+  {
+    "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+    "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
+    "published_at": "2026-12-07T21:28:00+08:00",
+    "stocks": [],
+    "uid": "edb79947d55ae8eacf5bca0813c1d465",
+    "title_en": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+    "summary_en": "The drug, which is called retatrutide, could produce $15 billion in sales in five years, according to one analyst.",
+    "title_zh": "禮來公司最新的減肥藥物比 Zepbound 幫助患者減輕了更多體重",
+    "summary_zh": "據一位分析師稱，該藥物名為瑞他魯肽，五年內銷售額可能達到 150 億美元。"
+  },
+  {
+    "title": "Micron Technology Stock: Should You Buy It Before Dec. 17?",
+    "url": "https://www.fool.com/investing/2026/12/07/micron-technology-stock-should-you-buy-it-before-dec-17/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The company's latest earnings report comes out later this month.",
+    "published_at": "2026-12-07T21:26:02+08:00",
+    "stocks": [],
+    "uid": "ea84e66db3ab3bacbfb9924f5e127ed7"
+  },
+  {
+    "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+    "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+    "published_at": "2026-12-07T21:26:00+08:00",
+    "stocks": [],
+    "uid": "1f6b5b8743d53f72c136b041f0859fe8"
+  },
+  {
+    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+    "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+    "source": "CNBC Top",
+    "summary": "CIA Director John Ratcliffe said he expects Ukraine to withstand another winter and that U.S. intelligence points to little change on the frontline by spring.",
+    "published_at": "2026-12-07T21:20:35+08:00",
+    "stocks": [],
+    "uid": "025d74acee9a17c46ee51d2016355908"
+  },
+  {
+    "title": "In a slow job market, here's how volunteering can help you explore a new career",
+    "url": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
+    "source": "CNBC Top",
+    "summary": "Volunteer consulting can help professionals test a career pivot, build skills and find structure after retirement.",
+    "published_at": "2026-12-07T21:15:01+08:00",
+    "stocks": [],
+    "uid": "7604ad9eb80a7521866ab54a8869658e"
+  },
+  {
+    "title": "1 Glorious Growth Stock to Buy Heading Into 2027",
+    "url": "https://www.fool.com/investing/2026/12/07/1-glorious-growth-stock-to-buy-heading-into-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "This stock has soared by 29% in 2026, but it's still down significantly from its peak.",
+    "published_at": "2026-12-07T21:10:02+08:00",
+    "stocks": [],
+    "uid": "a7af48e9517e4ad843b43291ee50dd7f"
+  },
+  {
+    "title": "Google Wants to Know You \"Extremely Well.\" That's Alphabet's Biggest Moat in the AI Agent Race.",
+    "url": "https://www.fool.com/investing/2026/12/07/google-wants-to-know-you-extremely-well-alphabet-biggest-moat-in-the-ai-agent-race/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Wall Street is fixated on who builds the smartest AI model, which might be the wrong perspective to have.",
+    "published_at": "2026-12-07T21:08:02+08:00",
+    "stocks": [],
+    "uid": "461aa0df331dbfd4a9d7ce4420c49e5a"
+  },
+  {
+    "title": "Gaming Out the Fates of SpaceX and Tesla",
+    "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
+    "source": "NYT Business",
+    "summary": "The two companies ended deal talks amid concerns about valuation and other issues. But is it really the end for a merger?",
+    "published_at": "2026-12-07T20:57:15+08:00",
+    "stocks": [],
+    "uid": "870307a8becfeca4c31de8b4ddb9b6fe"
+  },
+  {
+    "title": "Tesla and SpaceX Could Merge by Christmas. Should You Buy Either Stock Before Then?",
+    "url": "https://www.fool.com/investing/2026/12/07/tesla-and-spacex-could-merge-by-christmas-should-you-buy-either-stock-before-then/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The companies are reportedly working on a potential deal that could be announced before the end of the year.",
+    "published_at": "2026-12-07T20:53:02+08:00",
+    "stocks": [],
+    "uid": "7cede629bd5d1edf598468e53b0721e3"
+  },
+  {
+    "title": "401(k) Contribution Limits Will Pass a Significant Milestone in 2027",
+    "url": "https://www.fool.com/retirement/2026/12/07/401-k-contribution-limits-will-pass-a-significant-milestone-in-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "You'll be able to set aside more than ever before in your 401(k) next year.",
+    "published_at": "2026-12-07T20:47:02+08:00",
+    "stocks": [],
+    "uid": "ad21af69adc5c3dc161b1f9d8f774f6c"
+  },
+  {
+    "title": "Goldman Sachs says the next big AI winners won’t be tech stocks. Look at these sectors instead.",
+    "url": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Goldman Sachs thinks $1 trillion dollar buyback years  will become the new norm for the S&amp;P 500 and investors will increasingly focus on those corporates with the robust cash flow to  conduct them",
+    "published_at": "2026-12-07T20:42:00+08:00",
+    "stocks": [],
+    "uid": "ff0f282b82d09983df1d95eaa1bc27be"
+  },
+  {
+    "title": "Carter's: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/07/carters-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "A 25-year brand overhaul and operational restructuring aim to unlock multi-generational appeal and pricing power.",
+    "published_at": "2026-12-07T20:36:44+08:00",
+    "stocks": [],
+    "uid": "d9c7671d29d202035972b8745bd31126"
+  },
+  {
+    "title": "3 Reasons a $1,000 Trump Account Is the Smartest Holiday Gift for a Newborn",
+    "url": "https://www.fool.com/retirement/2026/12/07/3-reasons-a-1000-trump-account-is-the-smartest-holiday-gift-for-a-newborn/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Fewer than 0.5% of auto-opened accounts were claimed in the first week, so many newborns are still waiting for a parent to take action.",
+    "published_at": "2026-12-07T20:34:01+08:00",
+    "stocks": [],
+    "uid": "c6ade547271a2d9c046227b1e6473886"
+  },
+  {
+    "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+    "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Plus, what Wednesday’s Fed decision could tell us about interest rates in 2027, what a 23-hour trading day means for investors, and how to process Tesla and SpaceX’s suddenly shelved M&amp;A talks.",
+    "published_at": "2026-12-07T20:31:00+08:00",
+    "stocks": [],
+    "uid": "7855c03549a0ccff1150618c519934e7"
+  },
+  {
+    "title": "Breakfast News: Nasdaq Goes 23/5",
+    "url": "https://www.fool.com/investing/breakfast-news/2026/12/07/breakfast-news/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Markets start 23-hour trading, Nvidia’s troubles continue, and more…",
+    "published_at": "2026-12-07T20:30:02+08:00",
+    "stocks": [],
+    "uid": "5749d583db7113343e191787f54974d1"
+  },
+  {
+    "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+    "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Bitcoin pulled back from a fresh two-year low hit over the weekend and analysts are looking at what’s next, as well as its relation to the S&amp;P 500.",
+    "published_at": "2026-12-07T20:23:00+08:00",
+    "stocks": [],
+    "uid": "2c1dabaea1cabe68a6144a1168b3eec5"
+  },
+  {
+    "title": "Warren Buffett Said It Was \"Crazy\" to Use This Risky Investing Strategy. Are Your Investments in Danger?",
+    "url": "https://www.fool.com/investing/2026/12/07/warren-buffett-said-it-was-crazy-to-use-this-risky-investing-strategy-are-your-investments-in-danger/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Buying stocks can be risky enough. Using borrowed money makes the risks even bigger.",
+    "published_at": "2026-12-07T20:20:01+08:00",
+    "stocks": [],
+    "uid": "731bec15f2f7f5cfd161f3ec96de0ea9"
+  },
+  {
+    "title": "Prediction: This Will Be Anthropic’s Stock Price at the End of 2027",
+    "url": "https://www.fool.com/investing/2026/12/07/prediction-this-will-be-anthropic-s-stock-price-at-the-end-of-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The Claude maker’s stock has been on a roller coaster since its IPO, but the business behind it continues to grow rapidly.",
+    "published_at": "2026-12-07T20:11:02+08:00",
+    "stocks": [],
+    "uid": "e37caa23f7dbd9311fc9f1279222910c"
+  },
+  {
+    "title": "Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix",
+    "url": "https://www.fool.com/investing/2026/12/07/nvidia-stock-is-historically-cheap-has-problem-that-neither-ai-nor-jensen-huang-can-easily-fix/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Reputations and trust aren’t built overnight.",
+    "published_at": "2026-12-07T20:06:02+08:00",
+    "stocks": [],
+    "uid": "1b5f6cc42bf8c42d7c7c91103ac2b989"
+  },
+  {
+    "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
+    "url": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "“It’s very difficult for plus-size retailers to capture that demand when people are changing sizes so rapidly,” one analyst says.",
+    "published_at": "2026-12-07T20:00:00+08:00",
+    "stocks": [],
+    "uid": "9f910ce19a639e97a10330b03acb54db"
+  },
+  {
+    "title": "Should You Forget Joby Aviation and Archer Aviation and Buy Beta Technologies Instead?",
+    "url": "https://www.fool.com/investing/2026/12/07/should-you-forget-joby-aviation-and-archer-aviation-and-buy-beta-technologies-instead/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "This electric aircraft manufacturer could make money even if its competitors outsell it.",
+    "published_at": "2026-12-07T19:55:02+08:00",
+    "stocks": [],
+    "uid": "4ba2a04b18a7856010abd929166a3add"
+  },
+  {
+    "title": "Altria Yields Nearly 6%. Here's How Much $10,000 Invested Could Pay You Over the Next 10 Years.",
+    "url": "https://www.fool.com/investing/2026/12/07/altria-yields-nearly-6-heres-how-much-10000-invested-could-pay-you-over-the-next-10-years/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "You can calculate your projected dividend income by making some assumptions.",
+    "published_at": "2026-12-07T19:43:02+08:00",
+    "stocks": [],
+    "uid": "c39df119878731f7386b9dd59a67f087"
+  },
+  {
+    "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+    "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+    "source": "CNBC Tech",
+    "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
+    "published_at": "2026-12-07T19:38:17+08:00",
+    "stocks": [],
+    "uid": "1b8650b48f1e39da46ae8c296ad60446"
+  },
+  {
+    "title": "Gen Z's AI dilemma: get on the train or get run over",
+    "url": "https://www.businessinsider.com/haneen-azhar-claude-code-ai-agents-entry-level-jobs-2026-12",
+    "source": "Business Insider",
+    "summary": "",
+    "published_at": "2026-12-07T19:36:00+08:00",
+    "stocks": [],
+    "uid": "815c84eed5e3a85c036cfdb3e9a253ef"
+  },
+  {
+    "title": "The Stock Market Just Flashed a Rare Warning for the 2nd Time This Century. Here's What History Says Is Coming in 2027.",
+    "url": "https://www.fool.com/investing/2026/12/07/the-stock-market-just-flashed-a-rare-warning-for-the-2nd-time-this-century-here-s-what-history-says-is-coming-in-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The market just sent investors a warning not seen since the dot-com era.",
+    "published_at": "2026-12-07T19:31:02+08:00",
+    "stocks": [],
+    "uid": "ebb1075d2d6b579768c4732ca7e973c2"
+  },
+  {
+    "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+    "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+    "source": "CNBC Top",
+    "summary": "Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.",
+    "published_at": "2026-12-07T19:30:01+08:00",
+    "stocks": [],
+    "uid": "8021b50ebfcf53c5eca5a2bab3daa907"
+  },
+  {
+    "title": "A.I.S. Resources Integrates Initial Drill Results to Refine Priority Targets for 2027 Exploration Program",
+    "url": "https://markets.businessinsider.com/news/stocks/a-i-s-resources-integrates-initial-drill-results-to-refine-priority-targets-for-2027-exploration-program-1036828313",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;p align=&quot;justify&quot; style=&quot;text-align:justify;&quot;&gt;VANCOUVER, British Columbia, Dec.  07, 2026  (GLOBE NEWSWIRE) -- A.I.S. Resources Limited (TSX-V: AIS ● OTCID: AISSF ● FRA: 5YH) (the “Company” or “A.I.S”) reports partial multi-element assay results...",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "0db78c62d255079a4fd4c68a83da4d36"
+  },
+  {
+    "title": "Owlting Group (NASDAQ: OWLS) Launches Harbor Express for Sending Payments 24/7 From Digital Wallets to Bank Accounts in 83 Markets",
+    "url": "https://markets.businessinsider.com/news/stocks/owlting-group-nasdaq-owls-launches-harbor-express-for-sending-payments-24-7-from-digital-wallets-to-bank-accounts-in-83-markets-1036828314",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;p align=&quot;center&quot; style=&quot;text-align:center;&quot;&gt;&lt;img alt=&quot;Harbor Express payment screen showing a USDC payment to a company bank account in Mexico, paid out in Mexican pesos.&quot; height=&quot;338&quot;...",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "47fd6999f4214706971d30844b61eb4b"
+  },
+  {
+    "title": "Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud",
+    "url": "https://markets.businessinsider.com/news/stocks/production-ai-scaling-real-time-edge-analytics-and-cloud-migrations-drive-global-adoption-of-akamai-cloud-1036828310",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;em&gt;Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU clusters, and cloud native observability as AI workloads move into full production&lt;/em&gt;CAMBRIDGE, Mass., Dec.  07, 2026  (GLOBE NEWSWIRE) -- Akamai (Nasdaq:",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "d6a4986f6e57c7f65a9109e6af35480c"
+  },
+  {
+    "title": "Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial",
+    "url": "https://markets.businessinsider.com/news/stocks/eupraxia-pharmaceuticals-achieves-statistical-significance-in-the-primary-endpoint-and-in-multiple-secondary-endpoints-on-interim-analysis-of-its-resolve-2b-trial-1036828312",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;ul&gt;&lt;li&gt;&lt;em&gt;For the primary endpoint of the trial, EoEHSS grade and stage at week 24, the 120mg EP-104GI dose group showed statistically significant separation from placebo in both grade (p=0.025) and stage (p=0.041)&lt;/em&gt;&lt;br /&gt;&lt;br /&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;The...",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "79e5da846f6d3b9ace6f5d55e6e6005c"
+  },
+  {
+    "title": "Phaos Technology Holdings (Cayman) Limited Signs Memorandum of Understanding to Acquire 20% Interest in Unicons, Advancing Its Southeast Asia Growth Strategy",
+    "url": "https://markets.businessinsider.com/news/stocks/phaos-technology-holdings-cayman-limited-signs-memorandum-of-understanding-to-acquire-20-interest-in-unicons-advancing-its-southeast-asia-growth-strategy-1036828315",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;p align=&quot;justify&quot; style=&quot;text-align:justify;&quot;&gt;SINGAPORE, Dec.  07, 2026  (GLOBE NEWSWIRE) -- Phaos Technology Holdings (Cayman) Limited (NYSE American: POAS) (&quot;Phaos&quot; or the &quot;Company&quot;) announced today that it has signed a non-binding memorandum of...",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "37772658922cddc639bcc9a05ee97e6e"
+  },
+  {
+    "title": "Midnight Sun Announces AGM Results and Welcomes New Directors",
+    "url": "https://markets.businessinsider.com/news/stocks/midnight-sun-announces-agm-results-and-welcomes-new-directors-1036828311",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;p align=&quot;justify&quot; style=&quot;text-align:justify;&quot;&gt;VANCOUVER, British Columbia, Dec.  07, 2026  (GLOBE NEWSWIRE) -- Midnight Sun Mining Corp. (TSXV: MMA / OTCQX: MDNGF) (&quot;Midnight Sun&quot; or the &quot;Company&quot;) announces that, pursuant to the Company’s annual...",
+    "published_at": "2026-12-07T19:30:00+08:00",
+    "stocks": [],
+    "uid": "69e8c1e803507b376def7b076208b6fa"
+  },
+  {
+    "title": "VTI Barely Beat the S&P 500 for the Past 25 Years. I'm Buying More.",
+    "url": "https://www.fool.com/investing/2026/12/07/vti-barely-beat-the-s-and-p-500-for-the-past-25-years-i-m-buying-more/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The Vanguard Morningstar Total Stock Market ETF has delivered surprisingly strong returns since May 2001. Here’s why I’m bullish on this fund’s future.",
+    "published_at": "2026-12-07T19:20:02+08:00",
+    "stocks": [],
+    "uid": "135ed79f31cb3f0ee18f32d40aa197e8"
+  },
+  {
+    "title": "Kaplan Fox Announces a Securities Class Action Filed Against NuScale Power Corporation (SMR) - Lead Plaintiff Deadline is January 11, 2027",
+    "url": "https://markets.businessinsider.com/news/stocks/kaplan-fox-announces-a-securities-class-action-filed-against-nuscale-power-corporation-smr-lead-plaintiff-deadline-is-january-11-2027-1036828261",
+    "source": "Business Insider",
+    "summary": "&lt;img src=&quot;https://api.newsfilecorp.com/newsinfo/327471/208&quot; id=&quot;208&quot; width=&quot;2&quot; height=&quot;2&quot; style=&quot;width: 1px;  height: 1px;border: 0px solid;&quot;&gt;New York, New York--(Newsfile Corp. - December 7, 2026) - Kaplan Fox  Kilsheimer LLP announces that a class action lawsuit has been filed against NuScale Power Corporation (&quot;NuScale&quot; or the &quot;Company&quot;) (NYSE:",
+    "published_at": "2026-12-07T19:20:00+08:00",
+    "stocks": [
+      "SMR"
+    ],
+    "uid": "842ac5b5b3385ac929d3ceb715b627c3"
+  },
+  {
+    "title": "Transaction in Own Shares",
+    "url": "https://markets.businessinsider.com/news/stocks/transaction-in-own-shares-1036828244",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;b&gt;Transaction in Own Shares&lt;/b&gt;4 December, 2026 • • • • • • • • • • • • • • • •&lt;p align=&quot;justify&quot; style=&quot;text-align:justify;&quot;&gt;Shell plc (the ‘Company’) announces that on 4 December, 2026 it purchased the following number of Shares for cancellation.",
+    "published_at": "2026-12-07T19:19:01+08:00",
+    "stocks": [],
+    "uid": "14a67a20fc43dd3c2453966d5ee6245a"
+  },
+  {
+    "title": "TRX Gold Delivers Best-Ever Drill Intercept at Stamford Bridge",
+    "url": "https://markets.businessinsider.com/news/stocks/trx-gold-delivers-best-ever-drill-intercept-at-stamford-bridge-1036828240",
+    "source": "Business Insider",
+    "summary": "&lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://www.globenewswire.com/styles/gnw_nitf.css&quot; /&gt;&lt;p align=&quot;justify&quot; style=&quot;text-align:justify;&quot;&gt;TORONTO, Dec.  07, 2026  (GLOBE NEWSWIRE) -- TRX Gold Corporation (TSX: TRX) (NYSE American: TRX) (the “Company” or “TRX Gold”) is pleased to announce a new set of exciting drilling results, from the...",
+    "published_at": "2026-12-07T19:15:00+08:00",
+    "stocks": [],
+    "uid": "dc2834e4bd335de614c212a36f175cef"
+  },
+  {
+    "title": "1 Stock-Split Candidate to Buy Before 2027",
+    "url": "https://www.fool.com/investing/2026/12/07/1-stock-split-candidate-to-buy-before-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "This stock-split candidate is well positioned for the ongoing memory chip surge.",
+    "published_at": "2026-12-07T19:13:02+08:00",
+    "stocks": [],
+    "uid": "3c0c172ea9c61d67e12aa83eb6881459"
+  },
+  {
+    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+    "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+    "source": "CNBC Top",
+    "summary": "The test raises the stakes for Washington in the emerging area of military competition in space, including intercepting missiles from orbit.",
+    "published_at": "2026-12-07T19:08:31+08:00",
+    "stocks": [],
+    "uid": "d151b19a49f9048135530bd8b749bd37"
+  },
+  {
+    "title": "Prediction: This Is What $15,000 Split Between Nvidia, SpaceX, and Anthropic Will Be Worth in 2028",
+    "url": "https://www.fool.com/investing/2026/12/07/prediction-this-is-what-usd15-000-split-between-nvidia-spacex-and-anthropic-will-be-worth-in-2028/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "A basket of these AI stocks could climb by more than 150% in the next two years if everything goes right.",
+    "published_at": "2026-12-07T19:03:02+08:00",
+    "stocks": [],
+    "uid": "33b29b0a1959a9010ee5bdebc25c7ae4"
+  },
+  {
+    "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+    "url": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
+    "source": "CNBC Top",
+    "summary": "Asset managers entered Fed week heavily long the dollar, but November payrolls fell by 6,000, raising questions about the 2027 rate path.",
+    "published_at": "2026-12-07T19:01:00+08:00",
+    "stocks": [],
+    "uid": "9e7ec65e77dd0b9ba44f0a436d2bc529"
+  },
+  {
+    "title": "Main Street Capital Has Declared 21 Straight Supplemental Dividends on Top of Its Monthly Check. Here's What $10,000 Earns.",
+    "url": "https://www.fool.com/investing/2026/12/07/main-street-capital-has-declared-21-straight-supplemental-dividends-on-top-of-its-monthly-check-heres-what-10000-earns/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The BDC is still an income-generating machine.",
+    "published_at": "2026-12-07T18:59:02+08:00",
+    "stocks": [],
+    "uid": "7c4564ec563a2623376cbc906ed07bce"
+  },
+  {
+    "title": "1 Reliable Growth ETF I'd Own Even if the Market Crashed Tomorrow",
+    "url": "https://www.fool.com/investing/2026/12/07/1-reliable-growth-etf-i-d-own-even-if-the-market-crashed-tomorrow/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "This ETF won't cushion a market crash, but it's built to survive the drop and bounce back stronger.",
+    "published_at": "2026-12-07T18:55:02+08:00",
+    "stocks": [],
+    "uid": "b71f4dad3cdec5f34712eccda9a9977d"
+  },
+  {
+    "title": "Wall Street’s 2027 Stock Market Forecasts Are In. Here’s Why I’m Ignoring Them.",
+    "url": "https://www.fool.com/investing/2026/12/07/wall-street-s-2027-stock-market-forecasts-are-in-here-s-why-i-m-ignoring-them/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Every major bank expects stocks to rise next year, but their track record says not to plan around any single number.",
+    "published_at": "2026-12-07T18:47:02+08:00",
+    "stocks": [],
+    "uid": "be8db26d2223164ac878ce82db74f632"
+  },
+  {
+    "title": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+    "url": "https://www.fool.com/investing/2026/12/07/if-invest-usd5000-vanguard-sp-500-etf-voo-2016-what-you-have-today/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "A plain index fund beat its own long-term history by a wide margin over the past decade. That gap is worth understanding before you count on a repeat.",
+    "published_at": "2026-12-07T18:42:01+08:00",
+    "stocks": [
+      "VOO"
+    ],
+    "uid": "88fd919888418ba758fc23a90747ff41"
+  },
+  {
+    "title": "Nvidia Has Until Dec. 9 to Show Its Reporting Can Be Trusted.",
+    "url": "https://www.fool.com/investing/2026/12/07/nvidia-has-until-dec-9-to-show-its-reporting-can-be-trusted/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "A late filing and a withdrawn set of control assurances put the focus on how Nvidia checks its own numbers and on what it plans to do about it.",
+    "published_at": "2026-12-07T18:35:02+08:00",
+    "stocks": [],
+    "uid": "6601d5312f03032274d984778e4882a8"
+  },
+  {
+    "title": "Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?",
+    "url": "https://www.fool.com/investing/2026/12/07/amazon-vs-meta-who-wins-the-fight-over-ai-shopping-agents/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "AI spending makes the headlines, but a quieter fight over who controls online shopping could matter more.",
+    "published_at": "2026-12-07T18:32:02+08:00",
+    "stocks": [],
+    "uid": "4e5b26cd563a882685beffee1568d903"
+  },
+  {
+    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
+    "url": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
+    "source": "CNBC Top",
+    "summary": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
+    "published_at": "2026-12-07T18:25:36+08:00",
+    "stocks": [],
+    "uid": "d0a71b659300f9b39351955fb507be18"
+  },
+  {
+    "title": "Stock Market Investors Get Bad News As President Trump's Economy Hits a $2 Trillion Milestone",
+    "url": "https://www.fool.com/investing/2026/12/07/stock-market-investors-bad-news-president-trump-economy/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Growing federal budget deficits could put upward pressure on Treasury yields, creating another headwind for the struggling stock market.",
+    "published_at": "2026-12-07T18:25:02+08:00",
+    "stocks": [],
+    "uid": "ff4d7fa193122516ff44bcbbfb491721"
+  },
+  {
+    "title": "Medicare Costs Are Increasing in 2027. Here's What Seniors Need to Know.",
+    "url": "https://www.fool.com/retirement/2026/12/07/medicare-costs-are-increasing-in-2027-here-s-what-seniors-need-to-know/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Make sure you've accounted for these changes in your budget for next year.",
+    "published_at": "2026-12-07T18:22:02+08:00",
+    "stocks": [],
+    "uid": "1853b6263f68af03c58c6425a2db588f"
+  },
+  {
+    "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
+    "source": "NYT Business",
+    "summary": "Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.",
+    "published_at": "2026-12-07T18:03:01+08:00",
+    "stocks": [],
+    "uid": "6e148a74ac1f30102381f3a41f771f5d"
+  },
+  {
+    "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
+    "url": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
+    "source": "NYT Business",
+    "summary": "As more Americans struggle to feed their families, ranchers are stepping up to donate meat, and even livestock, to local pantries.",
+    "published_at": "2026-12-07T18:02:25+08:00",
+    "stocks": [],
+    "uid": "7a24f9854af2cceda61e5f0b1eac04bc"
+  },
+  {
+    "title": "Can A.I. Help Houses Go Up Faster?",
+    "url": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
+    "source": "NYT Business",
+    "summary": "Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.",
+    "published_at": "2026-12-07T18:00:42+08:00",
+    "stocks": [],
+    "uid": "4571121e8b05393430838b574754ceca"
+  },
+  {
+    "title": "These Classic Cars Also Have a Secret Weapon",
+    "url": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
+    "source": "NYT Business",
+    "summary": "Vintage vehicles are getting new lives with electric motors, and an industry is bubbling up to help determined D.I.Y.-ers wrench on the conversions themselves.",
+    "published_at": "2026-12-07T18:00:18+08:00",
+    "stocks": [],
+    "uid": "bd49edd4666fcfcc9a0aabdbf6d9caa4"
+  },
+  {
+    "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+    "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+    "source": "CNBC Top",
+    "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+    "published_at": "2026-12-07T11:54:38+08:00",
+    "stocks": [],
+    "uid": "8e1f6e947c19e1d774e03f6770d61819"
+  },
+  {
     "title": "Why is OmniVision Integrated Circuits stock plunging today?",
     "url": "https://www.investing.com/news/stock-market-news/why-is-omnivision-integrated-circuits-stock-plunging-today-93CH-5069894",
     "source": "Investing.com",
