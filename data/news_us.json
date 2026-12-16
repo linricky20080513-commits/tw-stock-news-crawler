@@ -1,5 +1,678 @@
 [
   {
+    "title": "Vollkswagen Announces New Audi Factory In The United States",
+    "url": "https://www.fool.com/investing/2026/12/16/vollkswagen-announces-new-audi-factory-in-the-united-states/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Audi will finally build cars where it sells them, though the payoff is years away.",
+    "published_at": "2026-12-17T07:34:01+08:00",
+    "stocks": [],
+    "uid": "af4355e7642dd83b63ef7fa80cde2c36",
+    "title_en": "Vollkswagen Announces New Audi Factory In The United States",
+    "summary_en": "Audi will finally build cars where it sells them, though the payoff is years away.",
+    "title_zh": "福斯汽車宣佈在美國新建奧迪工廠",
+    "summary_zh": "奧迪最終將在銷售地生產汽車，儘管回報還需要數年時間。"
+  },
+  {
+    "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+    "url": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Micron's earnings report on Thursday could be a market mover.",
+    "published_at": "2026-12-17T07:33:11+08:00",
+    "stocks": [],
+    "uid": "71fa3207fc39173aa7d9e71aa2b218b6",
+    "title_en": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+    "summary_en": "Micron's earnings report on Thursday could be a market mover.",
+    "title_zh": "美光週四下午公佈財報。可能導致股價飆升的三件事。",
+    "summary_zh": "美光科技週四發布的獲利報告可能會推動市場。"
+  },
+  {
+    "title": "Why Axsome Therapeutics Slumped by 9% Today",
+    "url": "https://www.fool.com/investing/2026/12/16/why-axsome-therapeutics-slumped-by-9-today/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The company's chief commercial officer is stepping down.",
+    "published_at": "2026-12-17T07:32:18+08:00",
+    "stocks": [],
+    "uid": "bfd97df63d2273304b81468c773a18df",
+    "title_en": "Why Axsome Therapeutics Slumped by 9% Today",
+    "summary_en": "The company's chief commercial officer is stepping down.",
+    "title_zh": "為什麼 Axsome Therapeutics 今天暴跌 9%",
+    "summary_zh": "該公司首席商務官即將辭職。"
+  },
+  {
+    "title": "Trump Media Explores Spinning Off Truth Social, Again",
+    "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+    "source": "NYT Business",
+    "summary": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+    "published_at": "2026-12-17T07:30:06+08:00",
+    "stocks": [],
+    "uid": "7b1e0379bd2fba463003cac6b5641b76",
+    "title_en": "Trump Media Explores Spinning Off Truth Social, Again",
+    "summary_en": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+    "title_zh": "川普媒體再次探索剝離 Truth Social",
+    "summary_zh": "川普媒體在與核融合公司合併後宣布了有關川普總統社交媒體平台的消息。"
+  },
+  {
+    "title": "5 Stocks I'm Most Excited to Own in 2027",
+    "url": "https://www.fool.com/investing/2026/12/16/5-stocks-im-most-excited-to-own-in-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Uber, Airbnb, Cloudflare, Spotify, and Duolingo each have a launch or milestone on the 2027 calendar, and I think that makes them more interesting than another vague wish list.",
+    "published_at": "2026-12-17T07:30:02+08:00",
+    "stocks": [],
+    "uid": "ab2a01abb9ac94b5a6e6070617ac0eb4",
+    "title_en": "5 Stocks I'm Most Excited to Own in 2027",
+    "summary_en": "Uber, Airbnb, Cloudflare, Spotify, and Duolingo each have a launch or milestone on the 2027 calendar, and I think that makes them more interesting than another vague wish list.",
+    "title_zh": "2027 年我最想擁有的 5 隻股票",
+    "summary_zh": ""
+  },
+  {
+    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "published_at": "2026-12-17T07:27:00+08:00",
+    "stocks": [],
+    "uid": "e5948c695dc98e7f79bdb129e285045f",
+    "title_en": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "summary_en": "Options traders who favor the platform said the outage made it difficult to manage their positions",
+    "title_zh": "「我們基本上是盲目飛行」——施瓦布客戶對流行的 Thinkorswim 桌面平台遭遇中斷感到憤怒",
+    "summary_zh": "支持該平台的選擇權交易員表示，停電導致他們難以管理頭寸"
+  },
+  {
+    "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+    "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+    "source": "NYT Business",
+    "summary": "Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.",
+    "published_at": "2026-12-17T07:22:34+08:00",
+    "stocks": [],
+    "uid": "ce336d68a8268e52f4720cc6e8f823b8",
+    "title_en": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+    "summary_en": "Restaurants and diners with reservations on the online platform were scrambling to deal with the unexpected outage. The cause was not immediately clear.",
+    "title_zh": "Resy 服務因公司打擊「可疑活動」而癱瘓",
+    "summary_zh": "在網路平台上預訂的餐廳和食客正忙著應對意外的停電。原因尚不清楚。"
+  },
+  {
+    "title": "Exozymes signs supply agreement with Max International for Tyferyn product",
+    "url": "https://www.investing.com/news/sec-filings/exozymes-signs-supply-agreement-with-max-international-for-tyferyn-product-93CH-5091282",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:22:20+08:00",
+    "stocks": [],
+    "uid": "c546bfb86e423b3794ecd77f9131f523",
+    "title_en": "Exozymes signs supply agreement with Max International for Tyferyn product",
+    "summary_en": "",
+    "title_zh": "Exozymes 與 Max International 簽署 Tyferyn 產品供應協議",
+    "summary_zh": ""
+  },
+  {
+    "title": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+    "url": "https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:18:39+08:00",
+    "stocks": [],
+    "uid": "dd57e8ae4c507e08c413b1b0647840b9",
+    "title_en": "Japan, Australia drive Asia PE revival with surge in take-private deals",
+    "summary_en": "",
+    "title_zh": "日本、澳洲私有化交易激增推動亞洲私募股權投資復甦",
+    "summary_zh": ""
+  },
+  {
+    "title": "Par Technology chairperson James C. Stoffel to retire after 2027 annual meeting",
+    "url": "https://www.investing.com/news/sec-filings/par-technology-chairperson-james-c-stoffel-to-retire-after-2027-annual-meeting-93CH-5091277",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:18:38+08:00",
+    "stocks": [],
+    "uid": "930d8e30c9d374e76485ae0e177a6ca2",
+    "title_en": "Par Technology chairperson James C. Stoffel to retire after 2027 annual meeting",
+    "summary_en": "",
+    "title_zh": "Par Technology 董事長 James C. Stoffel 將在 2027 年年會後退休",
+    "summary_zh": ""
+  },
+  {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+    "source": "CNBC Top",
+    "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+    "published_at": "2026-12-17T07:18:14+08:00",
+    "stocks": [],
+    "uid": "9ab49314b1c2477b36b5286350198a6f",
+    "title_en": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "summary_en": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+    "title_zh": "州長阿博特希望透過台積電 220 億美元的德州建設計畫鞏固他的遺產",
+    "summary_zh": "台積電週三證實，計畫斥資 226 億美元在德州擴張。"
+  },
+  {
+    "title": "Hershey Trust sells $5.2M in Hershey stock across three days",
+    "url": "https://www.investing.com/news/insider-trading-news/hershey-trust-sells-52m-in-hershey-stock-across-three-days-93CH-5091276",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:16:45+08:00",
+    "stocks": [],
+    "uid": "87fe4b679f176558408e7bac80694057",
+    "title_en": "Hershey Trust sells $5.2M in Hershey stock across three days",
+    "summary_en": "",
+    "title_zh": "好時信託公司三天內賣出了價值 520 萬美元的好時股票",
+    "summary_zh": ""
+  },
+  {
+    "title": "Dollar Tree CIO Robert Aflatooni sells $331,318 in stock",
+    "url": "https://www.investing.com/news/insider-trading-news/dollar-tree-cio-robert-aflatooni-sells-331318-in-stock-93CH-5091275",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:15:54+08:00",
+    "stocks": [],
+    "uid": "790763500b51009915b9a9121bf2ab60",
+    "title_en": "Dollar Tree CIO Robert Aflatooni sells $331,318 in stock",
+    "summary_en": "",
+    "title_zh": "Dollar Tree 資訊長 Robert Aflatooni 出售 331,318 美元的庫存",
+    "summary_zh": ""
+  },
+  {
+    "title": "First Busey director Karen M Jensen buys $121,000 in stock",
+    "url": "https://www.investing.com/news/insider-trading-news/first-busey-director-karen-m-jensen-buys-121000-in-stock-93CH-5091274",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:15:44+08:00",
+    "stocks": [],
+    "uid": "c8d4c2a43306b4422697cef5f8da68ea",
+    "title_en": "First Busey director Karen M Jensen buys $121,000 in stock",
+    "summary_en": "",
+    "title_zh": "First Busey 董事 Karen M Jensen 購買了 121,000 美元的股票",
+    "summary_zh": ""
+  },
+  {
+    "title": "Saba Capital buys $25,000 in BNY Mellon Strategic municipals",
+    "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-25000-in-bny-mellon-strategic-municipals-93CH-5091272",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:15:39+08:00",
+    "stocks": [],
+    "uid": "d48186cb71b9ddb8e113fb6c1eb9ee4d",
+    "title_en": "Saba Capital buys $25,000 in BNY Mellon Strategic municipals",
+    "summary_en": "",
+    "title_zh": "Saba Capital 斥資 25,000 美元收購 BNY Mellon Strategy 市政公司",
+    "summary_zh": ""
+  },
+  {
+    "title": "ImmuCell revises vesting schedules for executive stock options",
+    "url": "https://www.investing.com/news/sec-filings/immucell-revises-vesting-schedules-for-executive-stock-options-93CH-5091266",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:14:33+08:00",
+    "stocks": [],
+    "uid": "68833a75efb18a13606fd7e401ea98d8",
+    "title_en": "ImmuCell revises vesting schedules for executive stock options",
+    "summary_en": "",
+    "title_zh": "ImmuCell 修改高階主管股票選擇權的行使時間表",
+    "summary_zh": ""
+  },
+  {
+    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+    "source": "CNBC Top",
+    "summary": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+    "published_at": "2026-12-17T07:14:02+08:00",
+    "stocks": [],
+    "uid": "d790b52d9b1506959c05cc59a47456a6",
+    "title_en": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "summary_en": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+    "title_zh": "吉姆·克萊默 (Jim Cramer) 解釋了為什麼華爾街需要一些壞消息，但不要太多",
+    "summary_zh": "「展望未來，壞消息就是好消息，好消息就是壞消息，」《瘋狂金錢》主持人說。"
+  },
+  {
+    "title": "Lawmakers’ year-end dilemma: How to pass ’must-pass’ US defense bill",
+    "url": "https://www.investing.com/news/stock-market-news/lawmakers-yearend-dilemma-how-to-pass-mustpass-us-defense-bill-5091255",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:13:10+08:00",
+    "stocks": [],
+    "uid": "f23836f522ebb1fb410a46a05be52e25",
+    "title_en": "Lawmakers’ year-end dilemma: How to pass ’must-pass’ US defense bill",
+    "summary_en": "",
+    "title_zh": "議員們的年終困境：如何通過「必須通過」的美國國防法案",
+    "summary_zh": ""
+  },
+  {
+    "title": "New Zealand economy grows in Q3 but misses forecasts",
+    "url": "https://www.investing.com/news/economy-news/new-zealand-economy-grows-in-q3-misses-forecasts-5091125",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-17T07:12:56+08:00",
+    "stocks": [],
+    "uid": "a01161ded2dda68baa22901cba31c0cc",
+    "title_en": "New Zealand economy grows in Q3 but misses forecasts",
+    "summary_en": "",
+    "title_zh": "紐西蘭第三季經濟成長但未達預期",
+    "summary_zh": ""
+  },
+  {
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "source": "CNBC Finance",
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+    "published_at": "2026-12-17T07:12:09+08:00",
+    "stocks": [],
+    "uid": "e79d4ea36ef1d268bb0d15ef550cebd7",
+    "title_en": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "summary_en": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+    "title_zh": "皮羅猛烈抨擊摩根大通和第一資本銀行削減川普銀行業務，但表示沒有違反任何法律",
+    "summary_zh": "美國檢察官珍妮·皮羅 (Jeanine Pirro) 指控摩根大通 (JPMorgan Chase) 和第一資本 (Capital One) 因政治和宗教信仰而剝奪川普和其他客戶的銀行帳戶。"
+  },
+  {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "source": "CNBC Top",
+    "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "published_at": "2026-12-17T07:10:02+08:00",
+    "stocks": [],
+    "uid": "399501908cabae957d29e8e2b1b180da",
+    "title_en": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "summary_en": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+    "title_zh": "奧茲博士錯過了道德截止日期，在聯邦資助公告當天出售了醫院債券",
+    "summary_zh": "奧茲一直是川普政府打擊聯邦醫療保健計劃中的欺詐、浪費和濫用的領導者。"
+  },
+  {
+    "title": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+    "url": "https://www.fool.com/investing/2026/12/16/this-wall-street-analyst-s-top-3-picks-for-2027-are-too-good-to-ignore-i-d-be-buying-all-3-of-these-ai-stock-right-now/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+    "published_at": "2026-12-17T07:00:02+08:00",
+    "stocks": [],
+    "uid": "79cf7b000a0190eba231e82269ef7ce4",
+    "title_en": "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+    "summary_en": "J.P. Morgan named Alphabet, Amazon, and Meta Platforms as its top internet stock picks for 2027.",
+    "title_zh": "這位華爾街分析師的 2027 年 3 大精選不容忽視。我現在就買這三隻人工智慧股票",
+    "summary_zh": ""
+  },
+  {
+    "title": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
+    "url": "https://www.fool.com/investing/2026/12/16/rolls-royce-wins-600-million-pound-submarine-reactor-contract-with-the-royal-navy/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "This is part of a broader project with the U.K.'s allies to modernize the nuclear submarine fleet.",
+    "published_at": "2026-12-17T07:00:02+08:00",
+    "stocks": [],
+    "uid": "2d138643fa33cba106bb7e3f3431206d",
+    "title_en": "Rolls Royce Wins 600 Million Pound Submarine Reactor Contract With The Royal Navy",
+    "summary_en": "This is part of a broader project with the U.K.'s allies to modernize the nuclear submarine fleet.",
+    "title_zh": "勞斯萊斯贏得英國皇家海軍價值 6 億英鎊的潛艇反應器合約",
+    "summary_zh": "這是與英國盟友進行的核潛艦艦隊現代化更廣泛計畫的一部分。"
+  },
+  {
+    "title": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+    "url": "https://www.fool.com/investing/2026/12/16/the-stock-market-is-sending-a-warning-seen-only-2-times-in-155-years-history-is-clear-about-where-the-s-and-p-500-could-be-headed-in-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The stock market has reached a rare valuation milestone witnessed only twice in 155 years.",
+    "published_at": "2026-12-17T07:00:02+08:00",
+    "stocks": [],
+    "uid": "ae86c768f657a341e8ad3822e3e2873e",
+    "title_en": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+    "summary_en": "The stock market has reached a rare valuation milestone witnessed only twice in 155 years.",
+    "title_zh": "股市發出 155 年來僅出現過 2 次的警告。歷史清楚地顯示標準普爾 500 指數 2027 年的走向。",
+    "summary_zh": "股市達到了罕見的估值里程碑，155 年來僅出現過兩次。"
+  },
+  {
+    "title": "Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry?",
+    "url": "https://www.fool.com/investing/2026/12/16/uber-s-co-founder-just-called-toast-an-abusive-food-tech-company-should-investors-worry/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Travis Kalanick is taking aim at Toast, but investors have a bigger risk to watch.",
+    "published_at": "2026-12-17T06:52:22+08:00",
+    "stocks": [],
+    "uid": "07fb6511e2fd89796ff5d2c255da64fa",
+    "title_en": "Uber’s Co-Founder Just Called Toast an “Abusive Food Tech Company.” Should Investors Worry?",
+    "summary_en": "Travis Kalanick is taking aim at Toast, but investors have a bigger risk to watch.",
+    "title_zh": "Uber 共同創辦人稱 Toast 為「濫用食品科技公司」。投資者該擔心嗎？",
+    "summary_zh": "Travis Kalanick 瞄準了 Toast，但投資者需要注意更大的風險。"
+  },
+  {
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+    "source": "CNBC Top",
+    "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
+    "published_at": "2026-12-17T06:45:46+08:00",
+    "stocks": [],
+    "uid": "849ef2b1544f9795674959b28efd3eae"
+  },
+  {
+    "title": "Is Chewy Stock a Buy Before 2027?",
+    "url": "https://www.fool.com/investing/2026/12/16/is-chewy-stock-a-buy-before-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The online pet retailer looks undervalued after its year-long decline.",
+    "published_at": "2026-12-17T06:43:02+08:00",
+    "stocks": [],
+    "uid": "3cc466cfe3e674c5f6e275e3d0a093cc"
+  },
+  {
+    "title": "Is Corning Stock a Buy After Giving Back Nearly All of Its 2026 Rally?",
+    "url": "https://www.fool.com/investing/2026/12/16/is-corning-stock-a-buy-after-giving-back-nearly-all-of-its-2026-rally/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The fiber-optic cable maker is growing faster than it was at June's record high, but nearly all of that growth comes from one business.",
+    "published_at": "2026-12-17T06:43:02+08:00",
+    "stocks": [],
+    "uid": "4de89884737a42dff0c9e2afc50b2c81"
+  },
+  {
+    "title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year",
+    "url": "https://www.nytimes.com/2026/12/16/business/media/jimmy-kimmel-live-abc-disney.html",
+    "source": "NYT Business",
+    "summary": "The host reached a deal with Disney and ABC to keep his show on the air until at least May 2028.",
+    "published_at": "2026-12-17T06:42:16+08:00",
+    "stocks": [],
+    "uid": "84943dc9a2007ed8215474dd284769ad"
+  },
+  {
+    "title": "Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clears Iridium Acquisition Amid Financing Questions",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-rocket-lab-falls-after-fcc-clears-iridium-acquisition-amid-financing-questions/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Heavy trading accompanied the drop in the space launch company's shares as its pending satellite deal drew scrutiny, today, Dec. 16, 2026.",
+    "published_at": "2026-12-17T06:32:42+08:00",
+    "stocks": [],
+    "uid": "4efce7c34ce6888371d6acbf5dd0c7f2"
+  },
+  {
+    "title": "Berkshire Hathaway Spent $8.5 Billion on This Homebuilder Stock. Then It Doubled Down on Another.",
+    "url": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-spent-usd8-5-billion-on-this-homebuilder-stock-then-it-doubled-down-on-another/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Berkshire's new CEO just made a big bet on housing, even with rates high and buyers stretched.",
+    "published_at": "2026-12-17T06:30:02+08:00",
+    "stocks": [],
+    "uid": "37638dc49967cedc9a3d9d6ebbeb1ce0"
+  },
+  {
+    "title": "Warren Buffett Built a Lifetime of Wealth Using Compound Earnings. Here's How Investors Can Do the Same.",
+    "url": "https://www.fool.com/investing/2026/12/16/warren-buffett-built-a-lifetime-of-wealth-using-compound-earnings-heres-how-investors-can-do-the-same/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Buffett's investment approach was deceptively simple, and the hardest part was probably doing nothing for years on end.",
+    "published_at": "2026-12-17T06:30:02+08:00",
+    "stocks": [],
+    "uid": "f973647135e74ee84d57c671aa79c790"
+  },
+  {
+    "title": "HEICO (HEI) Q4 2026 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/16/heico-hei-q4-2026-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Record quarterly sales and margin gains, plus a higher dividend and lower leverage.",
+    "published_at": "2026-12-17T06:24:08+08:00",
+    "stocks": [
+      "HEI"
+    ],
+    "uid": "bb18e4d6f5debe6fd9ffc07643d46d02"
+  },
+  {
+    "title": "Toro (TTC) Q4 2026 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/16/toro-ttc-q4-2026-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Management expects fuel and mix to be a $0.40 per share headwind in fiscal 2027.",
+    "published_at": "2026-12-17T06:23:00+08:00",
+    "stocks": [
+      "TTC"
+    ],
+    "uid": "db8ec7bd5748caa0fd27ffb585cc611c"
+  },
+  {
+    "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Strong earnings and an improving growth outlook have helped restore investor confidence, but Oracle still faces a critical test in turning its massive infrastructure investments into sustainable profits.",
+    "published_at": "2026-12-17T06:20:45+08:00",
+    "stocks": [],
+    "uid": "7d0f2aa060da3b1cf38f597e3827cf80"
+  },
+  {
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "source": "CNBC Finance",
+    "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+    "published_at": "2026-12-17T06:11:21+08:00",
+    "stocks": [],
+    "uid": "3dccd2ff9dba6849c83e799beb2c9a7b"
+  },
+  {
+    "title": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-strategy-stock-hits-fresh-lows-as-a-usd1-18-billion-bitcoin-transfer-raises-questions/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Strategy shares slid as investors weighed Bitcoin's decline and mounting pressure from its increasingly complex financing plan.",
+    "published_at": "2026-12-17T06:11:06+08:00",
+    "stocks": [],
+    "uid": "72a7fd9ceae37b4a64d88078551f54ad"
+  },
+  {
+    "title": "Worthington (WOR) Q2 2027 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/16/worthington-wor-q2-2027-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Liquid cooling demand and a planned ASME tank ramp shape the outlook.",
+    "published_at": "2026-12-17T06:08:29+08:00",
+    "stocks": [
+      "WOR"
+    ],
+    "uid": "bca2ea62458f07c9aaff29c699231a2d"
+  },
+  {
+    "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "On Dec. 16, 2026, Nvidia shares climbed as chipmakers rallied on renewed AI momentum, with investors now watching for upcoming earnings guidance.",
+    "published_at": "2026-12-17T05:56:53+08:00",
+    "stocks": [],
+    "uid": "8e7df4861b95ecb4f93f0c097326b714"
+  },
+  {
+    "title": "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Tech shares bounced back from a multi-day slump as reports of expanded chip exports to China lifted sentiment, today, Dec. 16, 2026.",
+    "published_at": "2026-12-17T05:55:36+08:00",
+    "stocks": [],
+    "uid": "d6bae79329071fa1ceb516daf19c8309"
+  },
+  {
+    "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+    "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Micron investors will be looking past this quarter for signs of durability extending beyond the near term.",
+    "published_at": "2026-12-17T05:54:00+08:00",
+    "stocks": [],
+    "uid": "f56cd78e7c49ac8e8764d501d1f677e8"
+  },
+  {
+    "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's What a $5,000 Investment Could Be Worth by the End of 2027.",
+    "url": "https://www.fool.com/investing/2026/12/16/anthropic-joins-nasdaq-100-dec-21-what-usd5000-investment-could-be-worth-by-end-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Index funds are about to buy in, but Anthropic's share price already assumes years of rapid profit growth.",
+    "published_at": "2026-12-17T05:52:11+08:00",
+    "stocks": [],
+    "uid": "0a09815693a25c4886f0d25b47f6f22b"
+  },
+  {
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+    "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "The S&amp;P 500 is down around 5% so far this month",
+    "published_at": "2026-12-17T05:41:00+08:00",
+    "stocks": [],
+    "uid": "d68e0f5a4d1b83461465014c621fef23"
+  },
+  {
+    "title": "Why GE Vernova Powered Higher Today, And Why The AI Infrastructure Market Remains in Growth Mode",
+    "url": "https://www.fool.com/investing/2026/12/16/why-ge-vernova-powered-higher-today-and-why-the-ai-infrastructure-market-remains-in-growth-mode/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The latest earnings report from Jabil contained some very positive news for AI infrastructure stocks.",
+    "published_at": "2026-12-17T05:37:59+08:00",
+    "stocks": [],
+    "uid": "8da75de0c24ac2a351bfa3ef43b6078a"
+  },
+  {
+    "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
+    "url": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
+    "source": "NYT Business",
+    "summary": "Federal prosecutors released new details of bank’s 2021 decision to shutter Mr. Trump’s accounts, which they say did not break federal law.",
+    "published_at": "2026-12-17T05:27:10+08:00",
+    "stocks": [],
+    "uid": "8d31a65ec36650c0debf283e90e021e6"
+  },
+  {
+    "title": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+    "url": "https://www.fool.com/investing/2026/12/16/nvidia-stock-is-having-one-of-the-worst-quarters-in-its-history-here-s-my-take-on-the-stock-now/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Investors seem to be pricing the chipmaker as if its profits are about to shrink.",
+    "published_at": "2026-12-17T05:19:01+08:00",
+    "stocks": [],
+    "uid": "7391000947bda4847244cf24af6cbb1b"
+  },
+  {
+    "title": "The Smartest Consumer Stocks to Buy While Tech Stocks Stumble",
+    "url": "https://www.fool.com/investing/2026/12/16/the-smartest-consumer-stocks-to-buy-while-tech-stocks-stumble/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Two restaurant stocks that don't depend on AI financing are quietly growing, and I think both deserve a look while tech catches its breath.",
+    "published_at": "2026-12-17T05:19:01+08:00",
+    "stocks": [],
+    "uid": "739460800fe9b583bc28b4a7be97830e"
+  },
+  {
+    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+    "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+    "source": "CNBC Top",
+    "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+    "published_at": "2026-12-17T05:18:51+08:00",
+    "stocks": [],
+    "uid": "0ca35327939d1d1c4101cc810b7fac51"
+  },
+  {
+    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+    "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+    "source": "CNBC Top",
+    "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
+    "published_at": "2026-12-17T05:15:47+08:00",
+    "stocks": [],
+    "uid": "e45b3ededc5c4c6d8a87dc3085e0c52c"
+  },
+  {
+    "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+    "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Apple’s stock could stand out in the event of an extreme AI downturn, according to Bernstein, but Seagate shares could also prove resilient.",
+    "published_at": "2026-12-17T05:13:00+08:00",
+    "stocks": [],
+    "uid": "45a154ddaddd61a622bfb9f7a8e4b20b"
+  },
+  {
+    "title": "Axe Compute: 3 Key Insights Investors Should Know About This Artificial Intelligence Stock",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/16/axe-compute-3-key-insights-investors-should-know-about-this-artificial-intelligence-stock/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Axe Compute's shift from its legacy medical business to pure-play GPU rentals puts its build-out, funded by customer cash, under scrutiny.",
+    "published_at": "2026-12-17T05:12:22+08:00",
+    "stocks": [],
+    "uid": "7cbd697bd87954ca3ba78d640317722f"
+  },
+  {
+    "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+    "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+    "source": "CNBC Top",
+    "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+    "published_at": "2026-12-17T05:00:15+08:00",
+    "stocks": [],
+    "uid": "0bb2e4715a22e765d0ffd02391f4b3b8"
+  },
+  {
+    "title": "Options Action: A massive trade just happened in Anthropic",
+    "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+    "source": "CNBC Top",
+    "summary": "One of the biggest options trade of the day involved a bullish roll on Anthropic",
+    "published_at": "2026-12-17T04:56:25+08:00",
+    "stocks": [],
+    "uid": "0fa8c525c24be3caf8addfe7ae35c6ad"
+  },
+  {
+    "title": "Lululemon's New CEO Just Called 2027 a \"Reset Year.\" Is the Stock a Buy Under $100?",
+    "url": "https://www.fool.com/investing/2026/12/16/lululemons-new-ceo-just-called-2027-a-reset-year-is-the-stock-a-buy-under-100/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The yoga and athleisure apparel maker faces existential challenges.",
+    "published_at": "2026-12-17T04:56:01+08:00",
+    "stocks": [],
+    "uid": "ccff91a953edf15b36943c69c3c0a0b0"
+  },
+  {
+    "title": "3 Things Investors Should Know About ZKH's Q3",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/16/zkh-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "ZKH's new AI subsidiary, LingLong Intelligence, launched an industrial AI model that runs on edge devices, opening a revenue stream beyond supply delivery.",
+    "published_at": "2026-12-17T04:49:30+08:00",
+    "stocks": [],
+    "uid": "008a321a8224ce1839b0b4faf0a6749e"
+  },
+  {
+    "title": "3 Things to Know About Siderúrgica Nacional's Q3",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/16/siderurgica-nacional-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Refinancing talks with local banks now take center stage, and whether they extend loan terms will determine how much breathing room the balance sheet really gets.",
+    "published_at": "2026-12-17T04:48:40+08:00",
+    "stocks": [],
+    "uid": "c601dbcfb0f3d821d7429bc2809862c8"
+  },
+  {
+    "title": "Alphabet Just Landed Its First On-Site Quantum Computer Customer. Here's Why That Matters for Investors in This Market Sell-Off.",
+    "url": "https://www.fool.com/investing/2026/12/16/alphabet-just-landed-its-first-on-site-quantum-computer-customer-here-s-why-that-matters-for-investors-in-this-market-sell-off/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Alphabet has a lot more cooking behind the scenes than search ads and cloud computing.",
+    "published_at": "2026-12-17T04:45:02+08:00",
+    "stocks": [],
+    "uid": "d1c65539877ad31849f078ca38d311da"
+  },
+  {
+    "title": "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/16/palo-alto-networks-vs-zscaler-one-cybersecurity-stock-is-the-better-buy-for-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Palo Alto's broad platform meets Zscaler's zero-trust specialization.",
+    "published_at": "2026-12-17T04:43:00+08:00",
+    "stocks": [],
+    "uid": "4b943ddc937c3ac14ca8eb789b40a339"
+  },
+  {
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+    "source": "CNBC Top",
+    "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+    "published_at": "2026-12-17T04:33:01+08:00",
+    "stocks": [],
+    "uid": "5a6a87b183e9730e3b5cad192a6d3e9b"
+  },
+  {
+    "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+    "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+    "source": "CNBC Markets",
+    "summary": "A lot is going right for Micron and its stock lately. Thursday night's earnings will determine whether the streak can continue.",
+    "published_at": "2026-12-17T03:42:05+08:00",
+    "stocks": [],
+    "uid": "25999984448721784409ba7505570160"
+  },
+  {
+    "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+    "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+    "source": "CNBC Top",
+    "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
+    "published_at": "2026-12-17T03:40:34+08:00",
+    "stocks": [],
+    "uid": "6f3563165150d30a8f136c65740081ef"
+  },
+  {
+    "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+    "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
+    "source": "CNBC Top",
+    "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
+    "published_at": "2026-12-17T02:19:10+08:00",
+    "stocks": [],
+    "uid": "d7faaef9545628df2937acdc48b322b1"
+  },
+  {
+    "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+    "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
+    "source": "CNBC Top",
+    "summary": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
+    "published_at": "2026-12-17T02:15:01+08:00",
+    "stocks": [],
+    "uid": "a55ae8ffa6fe746a6a1b4351ca10df14"
+  },
+  {
     "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
     "source": "NYT Business",
@@ -854,6 +1527,15 @@
     "published_at": "2026-12-16T20:10:11+08:00",
     "stocks": [],
     "uid": "f63ce858f0c49fa16d5531704e0db974"
+  },
+  {
+    "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+    "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+    "source": "CNBC Top",
+    "summary": "Even Americans who use AI regularly are worried about what the tech means for their futures, reflecting broader economic anxieties partly tied to inflation.",
+    "published_at": "2026-12-16T18:30:01+08:00",
+    "stocks": [],
+    "uid": "d9ded5137211a8551d275acf637eba2d"
   },
   {
     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
