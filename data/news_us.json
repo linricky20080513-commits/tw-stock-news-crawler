@@ -1,5 +1,662 @@
 [
   {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+    "source": "CNBC Markets",
+    "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+    "published_at": "2026-12-18T05:36:52+08:00",
+    "stocks": [],
+    "uid": "539c2ed1c6abfd7b30fbcfadf639dd29",
+    "title_en": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "summary_en": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+    "title_zh": "由於所有主要市場的銷售額下降，耐吉未達到盈利和收入預期",
+    "summary_zh": "在耐吉第二季獲利和收入低於預期之際，該公司在執行長艾利奧特希爾 (Elliott Hill) 的領導下實現了扭虧為盈。"
+  },
+  {
+    "title": "IM Cannabis completes 51% acquisition of Polish defense firm SDI",
+    "url": "https://www.investing.com/news/company-news/im-cannabis-completes-51-acquisition-of-polish-defense-firm-sdi-93CH-5093661",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:32:31+08:00",
+    "stocks": [],
+    "uid": "d359aa58d25f4e16d8fa1384f576a7f2",
+    "title_en": "IM Cannabis completes 51% acquisition of Polish defense firm SDI",
+    "summary_en": "",
+    "title_zh": "IM Cannabis 完成對波蘭國防公司 SDI 51% 的收購",
+    "summary_zh": ""
+  },
+  {
+    "title": "Bausch & Lomb appoints interim CEO under management agreement with Bausch Health",
+    "url": "https://www.investing.com/news/sec-filings/bausch--lomb-appoints-interim-ceo-under-management-agreement-with-bausch-health-93CH-5093660",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:32:20+08:00",
+    "stocks": [],
+    "uid": "cb94bc7cb7fb802aa87339d032a623da",
+    "title_en": "Bausch & Lomb appoints interim CEO under management agreement with Bausch Health",
+    "summary_en": "",
+    "title_zh": "根據與 Bausch Health 的管理協議，博士倫任命臨時首席執行官",
+    "summary_zh": ""
+  },
+  {
+    "title": "Regeneron evp Marion McCourt sells $577,904 in company stock",
+    "url": "https://www.investing.com/news/insider-trading-news/regeneron-evp-marion-mccourt-sells-577904-in-company-stock-93CH-5093646",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:31:05+08:00",
+    "stocks": [],
+    "uid": "766f019d17dd75cce60ad0193b2f8c1b",
+    "title_en": "Regeneron evp Marion McCourt sells $577,904 in company stock",
+    "summary_en": "",
+    "title_zh": "Regeneron 執行副總裁 Marion McCourt 出售價值 577,904 美元的公司股票",
+    "summary_zh": ""
+  },
+  {
+    "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%",
+    "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-221-5093645",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:30:59+08:00",
+    "stocks": [],
+    "uid": "62afc8abe6eb47754e385da900530ba8",
+    "title_en": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 2.21%",
+    "summary_en": "",
+    "title_zh": "美國股市收盤走高；道瓊工業指數上漲 2.21%",
+    "summary_zh": ""
+  },
+  {
+    "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.99%",
+    "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:30:31+08:00",
+    "stocks": [],
+    "uid": "544d50f904af8b199d1158e146b12c26",
+    "title_en": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.99%",
+    "summary_en": "",
+    "title_zh": "墨西哥股市收盤走高； S&P/BMV IPC 上漲 ​​0.99%",
+    "summary_zh": ""
+  },
+  {
+    "title": "Lutnick says chip-tracking requirement in the works",
+    "url": "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:30:25+08:00",
+    "stocks": [],
+    "uid": "c108e337223ae4480e5a5f4f876489fa",
+    "title_en": "Lutnick says chip-tracking requirement in the works",
+    "summary_en": "",
+    "title_zh": "盧特尼克表示晶片追蹤要求正在製定中",
+    "summary_zh": ""
+  },
+  {
+    "title": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%",
+    "url": "https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:30:03+08:00",
+    "stocks": [],
+    "uid": "4c34554dfaf9e7d4d044d0f8ea808f6b",
+    "title_en": "Canada stocks higher at close of trade; S&P/TSX Composite up 0.84%",
+    "summary_en": "",
+    "title_zh": "加拿大股市收盤走高；標準普爾/多倫多證券交易所綜合指數上漲 0.84%",
+    "summary_zh": ""
+  },
+  {
+    "title": "ACRES Commercial: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/acres-commercial-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The $38.3 million in one-time deal charges obscures a book value that held near $16.81 per share, so the real test may be 2027.",
+    "published_at": "2026-12-18T05:30:02+08:00",
+    "stocks": [],
+    "uid": "b30f93cef30690e46bd8468027431d77",
+    "title_en": "ACRES Commercial: 3 Key Takeaways for Long-Term Investors",
+    "summary_en": "The $38.3 million in one-time deal charges obscures a book value that held near $16.81 per share, so the real test may be 2027.",
+    "title_zh": "ACRES 商業：長期投資者的 3 個關鍵要點",
+    "summary_zh": "3,830 萬美元的一次性交易費用掩蓋了每股接近 16.81 美元的帳面價值，因此真正的考驗可能是 2027 年。"
+  },
+  {
+    "title": "Airbnb vs. Five Below: Which Consumer-Driven Stock Had Higher Revenue the Past Two Years?",
+    "url": "https://www.fool.com/coverage/charts/2026/12/17/airbnb-vs-five-below-which-consumer-driven-stock-had-higher-revenue-the-past-two-years/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Airbnb's revenue has been the stronger of the two over this span, while Five Below's has been more uneven.",
+    "published_at": "2026-12-18T05:30:02+08:00",
+    "stocks": [],
+    "uid": "8fa36f270f687463c21bb50f25eb24f5",
+    "title_en": "Airbnb vs. Five Below: Which Consumer-Driven Stock Had Higher Revenue the Past Two Years?",
+    "summary_en": "Airbnb's revenue has been the stronger of the two over this span, while Five Below's has been more uneven.",
+    "title_zh": "Airbnb 與以下五家公司：過去兩年哪種消費者驅動股票的收入較高？",
+    "summary_zh": "在此期間，Airbnb 的收入是兩者中較強的，而 Five Below 的收入則更加不平衡。"
+  },
+  {
+    "title": "Micron beats on earnings as revenue more than quadruples",
+    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "source": "CNBC Markets",
+    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+    "published_at": "2026-12-18T05:29:23+08:00",
+    "stocks": [],
+    "uid": "6538ced577b3dbe75c06359d12938719",
+    "title_en": "Micron beats on earnings as revenue more than quadruples",
+    "summary_en": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+    "title_zh": "美光科技的獲利表現出色，營收成長了四倍多",
+    "summary_zh": "由於人工智慧需求和記憶體價格上漲，美光正處於成長激增之中。"
+  },
+  {
+    "title": "Guidewire Software shareholders approve board proposals at annual meeting",
+    "url": "https://www.investing.com/news/sec-filings/guidewire-software-shareholders-approve-board-proposals-at-annual-meeting-93CH-5093619",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:27:35+08:00",
+    "stocks": [],
+    "uid": "a0ecb614ad263d6a2c50b825cdb51440",
+    "title_en": "Guidewire Software shareholders approve board proposals at annual meeting",
+    "summary_en": "",
+    "title_zh": "Guidewire Software 股東在年會上批准董事會提案",
+    "summary_zh": ""
+  },
+  {
+    "title": "Vail Resorts backs Chapek’s election to board, handing Oasis victory in proxy fight",
+    "url": "https://www.investing.com/news/stock-market-news/vail-resorts-backs-chapeks-election-to-board-marking-shift-in-oasis-proxy-fight-5093409",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:25:28+08:00",
+    "stocks": [],
+    "uid": "f2100484f2b999916a5ef6f479cde234",
+    "title_en": "Vail Resorts backs Chapek’s election to board, handing Oasis victory in proxy fight",
+    "summary_en": "",
+    "title_zh": "韋爾度假村支持查佩克當選董事會，綠洲在代理權之爭中取得勝利",
+    "summary_zh": ""
+  },
+  {
+    "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+    "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+    "source": "NYT Business",
+    "summary": "The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
+    "published_at": "2026-12-18T05:25:22+08:00",
+    "stocks": [],
+    "uid": "aad30a77d69e5be8ff9dd8460c180997",
+    "title_en": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+    "summary_en": "The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
+    "title_zh": "密西根州通過法案約束政客披露向影響者支付的款項",
+    "summary_zh": ""
+  },
+  {
+    "title": "New York City approves safety bill regulating Amazon package deliveries",
+    "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
+    "source": "Investing.com",
+    "summary": "",
+    "published_at": "2026-12-18T05:25:14+08:00",
+    "stocks": [],
+    "uid": "35ddcac3f7c6ac3b5cb8b2114b4aa240",
+    "title_en": "New York City approves safety bill regulating Amazon package deliveries",
+    "summary_en": "",
+    "title_zh": "紐約市批准監管亞馬遜包裹遞送的安全法案",
+    "summary_zh": ""
+  },
+  {
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "source": "CNBC Top",
+    "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+    "published_at": "2026-12-18T05:15:30+08:00",
+    "stocks": [],
+    "uid": "edc3693de921a08f78d957773e23e87f",
+    "title_en": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "summary_en": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+    "title_zh": "「這不太好」：霍華德·盧特尼克在參議院小組面前進行辯護的六點要點",
+    "summary_zh": "作為國會對英偉達醜聞調查的一部分，商務部長霍華德·盧特尼克週四在參議院銀行委員會作證。"
+  },
+  {
+    "title": "This Is the Biggest Lesson for Investors After a Month of Tech Stock Volatility",
+    "url": "https://www.fool.com/investing/2026/12/17/this-is-the-biggest-lesson-for-investors-after-a-month-of-tech-stock-volatility/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "The recent tech stock sell-off highlights a risk investors may be underestimating.",
+    "published_at": "2026-12-18T05:15:02+08:00",
+    "stocks": [],
+    "uid": "535d6d4f3a102fe06403568c227b5a99",
+    "title_en": "This Is the Biggest Lesson for Investors After a Month of Tech Stock Volatility",
+    "summary_en": "The recent tech stock sell-off highlights a risk investors may be underestimating.",
+    "title_zh": "這是科技股經歷一個月波動後給投資人的最大教訓",
+    "summary_zh": "最近科技股的拋售凸顯了投資人可能低估的風險。"
+  },
+  {
+    "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+    "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+    "source": "CNBC Top",
+    "summary": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+    "published_at": "2026-12-18T05:14:42+08:00",
+    "stocks": [],
+    "uid": "02aeb88b95890ef0f536a0613e9c19b0",
+    "title_en": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+    "summary_en": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+    "title_zh": "網路攻擊擾亂了失業救濟申請和付款。這是工人面臨延誤的地方",
+    "summary_zh": "一些州仍在努力恢復失業救濟金的全面服務。這是付款可能受到影響的地方。"
+  },
+  {
+    "title": "Stocks Rally After Weeks of Steep Losses",
+    "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+    "source": "NYT Business",
+    "summary": "The rebound comes as the S&amp;P 500 index was on the verge of erasing all of its gains for 2026.",
+    "published_at": "2026-12-18T05:13:52+08:00",
+    "stocks": [],
+    "uid": "2a3d9b5333379a9b8de2119ab56c94aa",
+    "title_en": "Stocks Rally After Weeks of Steep Losses",
+    "summary_en": "The rebound comes as the S&amp;P 500 index was on the verge of erasing all of its gains for 2026.",
+    "title_zh": "股市在經歷數週的大幅下跌後反彈",
+    "summary_zh": "這次反彈之際，標普 500 指數即將抹去 2026 年的所有漲幅。"
+  },
+  {
+    "title": "FactSet (FDS) Q1 2027 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/factset-fds-q1-2027-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Multiyear platform deals and AI adoption shaped the quarter's results.",
+    "published_at": "2026-12-18T05:09:08+08:00",
+    "stocks": [
+      "FDS"
+    ],
+    "uid": "08c11c5f41bbcb5d17ed446e5406e551",
+    "title_en": "FactSet (FDS) Q1 2027 Earnings Call Transcript",
+    "summary_en": "Multiyear platform deals and AI adoption shaped the quarter's results.",
+    "title_zh": "FactSet (FDS) 2027 年第一季財報電話會議紀錄",
+    "summary_zh": "多年的平台交易和人工智慧的採用塑造了本季的業績。"
+  },
+  {
+    "title": "General Mills (GIS) Q2 2027 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/general-mills-gis-q2-2027-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "McNabb takes over as CEO as input costs and a Wilderness slump weigh on results.",
+    "published_at": "2026-12-18T05:09:07+08:00",
+    "stocks": [
+      "GIS"
+    ],
+    "uid": "c32d8e6eeaf7718e7a650d7fc7760d94",
+    "title_en": "General Mills (GIS) Q2 2027 Earnings Call Transcript",
+    "summary_en": "McNabb takes over as CEO as input costs and a Wilderness slump weigh on results.",
+    "title_zh": "通用磨坊 (GIS) 2027 年第二季財報電話會議記錄",
+    "summary_zh": "由於投入成本和荒野的衰退影響了業績，麥克納布接任執行長。"
+  },
+  {
+    "title": "Beasley Broadcast Stock: 3 Key Takeaways Investors Should Know",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/beasley-broadcast-stock-3-key-takeaways-investors-should-know/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Operating expense cuts of $3.7 million on a same-station basis kept the damage from broadcast ad softness contained, so the cost discipline is worth a closer look.",
+    "published_at": "2026-12-18T05:05:01+08:00",
+    "stocks": [],
+    "uid": "b74f521f7178f56eee28c05eca2b9879",
+    "title_en": "Beasley Broadcast Stock: 3 Key Takeaways Investors Should Know",
+    "summary_en": "Operating expense cuts of $3.7 million on a same-station basis kept the damage from broadcast ad softness contained, so the cost discipline is worth a closer look.",
+    "title_zh": "比斯利廣播股票：投資者應該知道的 3 個關鍵要點",
+    "summary_zh": "同台營運費用削減了 370 萬美元，從而遏制了廣播廣告疲軟造成的損失，因此成本控制值得仔細研究。"
+  },
+  {
+    "title": "Seaport: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/seaport-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Exiting the Tin Building food hall stripped out a drag on profit, but whether Seaport's cost cuts hold may depend on tenant buildout pace.",
+    "published_at": "2026-12-18T05:05:01+08:00",
+    "stocks": [],
+    "uid": "f6c24918de66670d799af03a0bca76c6",
+    "title_en": "Seaport: 3 Key Takeaways for Long-Term Investors",
+    "summary_en": "Exiting the Tin Building food hall stripped out a drag on profit, but whether Seaport's cost cuts hold may depend on tenant buildout pace.",
+    "title_zh": "海港：長期投資者的 3 個要點",
+    "summary_zh": "退出錫大廈美食廣場消除了對利潤的拖累，但海港的成本削減能否持續可能取決於租戶的擴建速度。"
+  },
+  {
+    "title": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+    "url": "https://www.fool.com/investing/2026/12/17/if-buy-broadcom-avgo-stock-below-usd400-per-share-make-you-millionaire/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "There's a lot to like here, including a lower valuation, a growing dividend, and surging revenue.",
+    "published_at": "2026-12-18T05:00:02+08:00",
+    "stocks": [
+      "AVGO"
+    ],
+    "uid": "e757cea07ab09461ddbb05a9450e734e",
+    "title_en": "If You Buy Broadcom (AVGO) Stock Below $400 Per Share, Could It Make You a Millionaire?",
+    "summary_en": "There's a lot to like here, including a lower valuation, a growing dividend, and surging revenue.",
+    "title_zh": "如果您購買低於每股 400 美元的 Broadcom (AVGO) 股票，它會讓您成為百萬富翁嗎？",
+    "summary_zh": "這裡有很多值得喜歡的地方，包括較低的估值、不斷增長的股息和激增的收入。"
+  },
+  {
+    "title": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
+    "url": "https://www.fool.com/investing/2026/12/17/stock-market-sell-off-3-space-ev-and-air-taxi-stocks-down-60-or-more-that-i-d-buy-right-now/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.",
+    "published_at": "2026-12-18T05:00:02+08:00",
+    "stocks": [],
+    "uid": "91bf644c4a97878577abce2e5d6eea7e",
+    "title_en": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
+    "summary_en": "Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.",
+    "title_zh": "股市拋售：我現在想買的 3 檔太空、電動和空中計程車股票下跌 60% 或更多",
+    "summary_zh": "Rocket Lab、NIO 和 Joby Aviation 可能會在不久的將來反彈。"
+  },
+  {
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+    "source": "CNBC Top",
+    "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+    "published_at": "2026-12-18T04:54:19+08:00",
+    "stocks": [],
+    "uid": "787cc23b8e7903af34cd4fcf4d9d5fae"
+  },
+  {
+    "title": "Home Depot vs. Target: Which Retail Giant Show the Superior Revenue Trend?",
+    "url": "https://www.fool.com/coverage/charts/2026/12/17/home-depot-vs-target-which-retail-giant-show-the-superior-revenue-trend/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Home Depot's revenue peaked in the quarter ended Aug. 2, 2026, while Target's rose in five of seven quarters, and the article tracks eight quarters of results side by side.",
+    "published_at": "2026-12-18T04:51:56+08:00",
+    "stocks": [],
+    "uid": "cc512f98c63fd381ea4ad43f6b20edd6"
+  },
+  {
+    "title": "Senators Ask Nvidia’s Board and Others to Testify",
+    "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+    "source": "NYT Business",
+    "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+    "published_at": "2026-12-18T04:50:30+08:00",
+    "stocks": [],
+    "uid": "7ad7d35b4ba255ee740e5354501a4112"
+  },
+  {
+    "title": "Why Moderna Soared Today",
+    "url": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Moderna and partner Merck disclosed more promising results on Moderna's cancer vaccine.",
+    "published_at": "2026-12-18T04:45:20+08:00",
+    "stocks": [],
+    "uid": "0a6f70da94e2ca0dfbc9455d9ca40c8d"
+  },
+  {
+    "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years",
+    "url": "https://www.fool.com/investing/2026/12/17/this-artificial-intelligence-ai-stock-just-surged-20-in-a-day-buy-it-before-it-doubles-in-3-years/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Strong demand for AI infrastructure has been a massive tailwind for Jabil.",
+    "published_at": "2026-12-18T04:45:02+08:00",
+    "stocks": [],
+    "uid": "b267a35542fdd1acdaada53d4069a720"
+  },
+  {
+    "title": "Eli Lilly Is Trying to Disrupt Its Own Business. Here's Why That's Great News for Investors",
+    "url": "https://www.fool.com/investing/2026/12/17/eli-lilly-is-trying-to-disrupt-its-own-business-here-s-why-that-s-great-news-for-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Can anyone seriously challenge Eli Lilly in its most important area?",
+    "published_at": "2026-12-18T04:45:02+08:00",
+    "stocks": [],
+    "uid": "e3caffc0abf61d92943e3d2d37553ac2"
+  },
+  {
+    "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+    "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Options dealers are primed to help push stocks higher.",
+    "published_at": "2026-12-18T04:43:00+08:00",
+    "stocks": [],
+    "uid": "d1d3a243cc3df5f13251fa7d960b8488"
+  },
+  {
+    "title": "AH REALTY TRUST: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/ah-realty-trust-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Limited new supply in retail and mixed-use office may give AH REALTY TRUST room to push rents at tenant renewals.",
+    "published_at": "2026-12-18T04:40:00+08:00",
+    "stocks": [],
+    "uid": "a35466b94aa24c15a2a9e79e98c4ef64"
+  },
+  {
+    "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
+    "url": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "These three battle-tested giants outperformed the S&amp;P 500 during both the 2008 crash and the 2022 inflation selloff -- and they're quietly modernizing for the next decade.",
+    "published_at": "2026-12-18T04:40:00+08:00",
+    "stocks": [],
+    "uid": "448d0758b06a9ae3dee60935efcb5fae"
+  },
+  {
+    "title": "Innovative Aero (IA) Q4 2026 Earnings Call Transcript",
+    "url": "https://www.fool.com/earnings/call-transcripts/2026/12/17/innovative-aero-ia-q4-2026-earnings-call-transcript/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Q4 revenue surged on F-16 demand and acquisitions, lifting backlog sharply.",
+    "published_at": "2026-12-18T04:38:11+08:00",
+    "stocks": [
+      "IA"
+    ],
+    "uid": "8f4638a1f7f0c3800fba383fd95cc4a3"
+  },
+  {
+    "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+    "url": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
+    "source": "CNBC Top",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "published_at": "2026-12-18T04:37:04+08:00",
+    "stocks": [],
+    "uid": "4413b9ae5d5802e7da135bb90a7d7e02"
+  },
+  {
+    "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+    "url": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+    "source": "NYT Business",
+    "summary": "The lawsuit, which also demands damages, was filed shortly after Congress passed a second Epstein Files Transparency law over President Trump’s veto.",
+    "published_at": "2026-12-18T04:30:58+08:00",
+    "stocks": [],
+    "uid": "97e8437e0d9d6c7125954f754c4cd2cd"
+  },
+  {
+    "title": "Worried About a Stock Market Crash in 2027? Here's the Battle-Tested Stock I Just Bought More Of.",
+    "url": "https://www.fool.com/investing/2026/12/17/worried-about-a-stock-market-crash-in-2027-here-s-the-battle-tested-stock-i-just-bought-more-of/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "PepsiCo's history of durability, turnaround opportunity, and current valuation make it a compelling investment in today's uncertain market.",
+    "published_at": "2026-12-18T04:28:01+08:00",
+    "stocks": [],
+    "uid": "fe0688820aace8359c3686747314fb56"
+  },
+  {
+    "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+    "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+    "source": "NYT Business",
+    "summary": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+    "published_at": "2026-12-18T04:24:05+08:00",
+    "stocks": [],
+    "uid": "2ba76f2a8398db8af5167612387a5871"
+  },
+  {
+    "title": "IonQ vs. SoundHound AI: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/17/ionq-vs-soundhound-ai-is-the-quantum-computing-or-artificial-intelligence-stock-the-better-buy-for-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "IonQ's revenue grew by triple digits last year, while SoundHound's net loss narrowed, leaving two very different bets on unproven technology.",
+    "published_at": "2026-12-18T04:18:35+08:00",
+    "stocks": [],
+    "uid": "402c491fae74e18e174078c457b2c032"
+  },
+  {
+    "title": "Stellantis Plans to Idle North American Production Plants. Should Tesla, Rivian, or Lucid Investors Worry?",
+    "url": "https://www.fool.com/investing/2026/12/17/stellantis-plans-to-idle-north-american-production-plants-should-tesla-rivian-or-lucid-investors-worry/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Stellantis is pausing every North American assembly plant it runs.",
+    "published_at": "2026-12-18T04:16:01+08:00",
+    "stocks": [],
+    "uid": "796099e6468d73918d514e721ed012b7"
+  },
+  {
+    "title": "GameStop Just Sold All Its Bitcoin. Should You?",
+    "url": "https://www.fool.com/investing/2026/12/17/gamestop-just-sold-all-its-bitcoin-should-you/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "GameStop's sale of Bitcoin is rattling some of the coin's holders.",
+    "published_at": "2026-12-18T04:16:01+08:00",
+    "stocks": [],
+    "uid": "06138d8bb0db6def72ff529fa7ef75e4"
+  },
+  {
+    "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+    "url": "https://www.fool.com/investing/2026/12/17/nvidia-or-anthropic-here-s-which-stock-analysts-expect-to-perform-better-by-the-end-of-2027/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Analysts may see more upside potential for this one stock in 2027, but it may also carry more short- and long-term risk.",
+    "published_at": "2026-12-18T04:16:01+08:00",
+    "stocks": [],
+    "uid": "8e6ed30e0a824ae5731311e835987fda"
+  },
+  {
+    "title": "Solana's Post-Quantum Upgrade Could Arrive in Q1 2027. Here's What That Mean for SOL Investors.",
+    "url": "https://www.fool.com/investing/2026/12/17/solana-s-post-quantum-upgrade-could-arrive-in-q1-2027-here-s-what-that-mean-for-sol-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Developers want quantum-resistant backup keys live by March 31, 2027. The fine print matters as much as the date.",
+    "published_at": "2026-12-18T04:10:01+08:00",
+    "stocks": [],
+    "uid": "336ebab5472859fa23a8b0d9410faad5"
+  },
+  {
+    "title": "Douglas Emmett: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/douglas-emmett-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Acquisition capacity may be the quiet counterweight here, as the firm targets discounted office buildings while rivals face financing limits.",
+    "published_at": "2026-12-18T04:10:01+08:00",
+    "stocks": [],
+    "uid": "504a643b96672b00b1ff1e479abd0d3f"
+  },
+  {
+    "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
+    "url": "https://www.fool.com/investing/2026/12/17/prediction-taiwan-semiconductor-s-stock-will-be-worth-this-much-by-2030/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "A steep late-2026 pullback may have set the stage for TSMC's stock to double by 2030.",
+    "published_at": "2026-12-18T04:10:01+08:00",
+    "stocks": [],
+    "uid": "e9acc06265cd145587d8b261e0724fb9"
+  },
+  {
+    "title": "In the Next Crypto Bull Market, This Cryptocurrency Will Mint New Millionaires",
+    "url": "https://www.fool.com/investing/2026/12/17/in-the-next-crypto-bull-market-this-cryptocurrency-will-mint-new-millionaires/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "AI-focused cryptocurrencies are growing rapidly in popularity, making Venice Token a potential millionaire-maker.",
+    "published_at": "2026-12-18T04:07:39+08:00",
+    "stocks": [],
+    "uid": "a1c2934ee63f9daaba05c3924bfe8e0e"
+  },
+  {
+    "title": "Warren Buffett Said to Be Greedy When Others Are Fearful. Is Nvidia the Ultimate Test?",
+    "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-says-to-be-greedy-when-others-are-fearful-is-nvidia-the-ultimate-test/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Nvidia's historic sell-off may represent the ultimate test of Warren Buffett's investing philosophy.",
+    "published_at": "2026-12-18T04:00:02+08:00",
+    "stocks": [],
+    "uid": "e74ee0999338208bbb1595e49b975890"
+  },
+  {
+    "title": "A Bear Market Is Coming Eventually. History Says These 3 ETFs Will Be the Smartest Buys When It Happens.",
+    "url": "https://www.fool.com/investing/2026/12/17/a-bear-market-is-coming-eventually-history-says-these-3-etfs-will-be-the-smartest-buys-when-it-happens/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Bear markets are ultimately inevitable.",
+    "published_at": "2026-12-18T04:00:02+08:00",
+    "stocks": [],
+    "uid": "5eb4baafc2c2d43d1d9abc7d41a2cdd5"
+  },
+  {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+    "source": "CNBC Top",
+    "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+    "published_at": "2026-12-18T03:53:03+08:00",
+    "stocks": [],
+    "uid": "1cd08387be63575a5f4d167079ca3394"
+  },
+  {
+    "title": "3 Things Long-Term Investors Should Know About Accenture Earnings",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/3-things-long-term-investors-should-know-about-accenture-earnings/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Trust and Safety, a roughly $1 billion unit, is where AI automation is eroding legacy contracts, a risk to weigh against cybersecurity growth.",
+    "published_at": "2026-12-18T03:46:00+08:00",
+    "stocks": [],
+    "uid": "3ff90b20408c2f5e7415c4325504b076"
+  },
+  {
+    "title": "CAE: 3 Key Takeaways for Long-Term Investors",
+    "url": "https://www.fool.com/earnings/takeaways/2026/12/17/cae-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Retiring 16 to 18 simulators trims real estate costs while potentially keeping over 99% of customer revenue intact.",
+    "published_at": "2026-12-18T03:45:01+08:00",
+    "stocks": [],
+    "uid": "ba283ed49e0f6e39b06ef10451afca4d"
+  },
+  {
+    "title": "Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?",
+    "url": "https://www.fool.com/investing/2026/12/17/amazon-leo-could-be-its-next-big-bet-but-is-it-worth-the-risk/?source=iedfolrf0000001",
+    "source": "Motley Fool",
+    "summary": "Amazon is spending billions to challenge Starlink with its Leo satellite network. But success is not guaranteed.",
+    "published_at": "2026-12-18T03:45:01+08:00",
+    "stocks": [],
+    "uid": "595efd81b9340ead4d17be0f9c2f9249"
+  },
+  {
+    "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+    "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "The next batch of software earnings come with a “real risk of disappointment” — but Microsoft could be a standout in the gloomy sector, according to analysts.",
+    "published_at": "2026-12-18T03:42:00+08:00",
+    "stocks": [],
+    "uid": "28d2ac889daecbdd6d7eb389a1c4b167"
+  },
+  {
+    "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+    "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+    "source": "NYT Business",
+    "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+    "published_at": "2026-12-18T03:22:20+08:00",
+    "stocks": [],
+    "uid": "4c3c16208cbd65543b9a8f984bcac67e"
+  },
+  {
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+    "source": "CNBC Top",
+    "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+    "published_at": "2026-12-18T03:19:18+08:00",
+    "stocks": [],
+    "uid": "85590d14423f42781a3fe1f99563ed6c"
+  },
+  {
+    "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+    "source": "MarketWatch",
+    "summary": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
+    "published_at": "2026-12-18T03:15:00+08:00",
+    "stocks": [],
+    "uid": "e9906453d18bb22fa359a61652a8b639"
+  },
+  {
+    "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+    "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+    "source": "NYT Business",
+    "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
+    "published_at": "2026-12-18T02:57:49+08:00",
+    "stocks": [],
+    "uid": "21e55e996560e3ea9021e76fdf953c46"
+  },
+  {
+    "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+    "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+    "source": "CNBC Top",
+    "summary": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+    "published_at": "2026-12-18T02:10:00+08:00",
+    "stocks": [],
+    "uid": "8b2af6762590cc209aeefbff466de5af"
+  },
+  {
+    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "source": "CNBC Top",
+    "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+    "published_at": "2026-12-18T02:01:52+08:00",
+    "stocks": [],
+    "uid": "faea01dea935f2411a505ecd210da350"
+  },
+  {
+    "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+    "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+    "source": "CNBC Top",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "published_at": "2026-12-18T01:44:46+08:00",
+    "stocks": [],
+    "uid": "434e438432630661adacc81c32f866b0"
+  },
+  {
     "title": "Here's Why Alphabet Shares Moved Higher Today",
     "url": "https://www.fool.com/investing/2026/12/17/here-s-why-alphabet-shares-moved-higher-today/?source=iedfolrf0000001",
     "source": "Motley Fool",
