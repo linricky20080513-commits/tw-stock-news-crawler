@@ -13,6 +13,835 @@
     "summary_en": "The autonomic nervous system is a key system that maintains our life activities. It delicately regulates the precise operation of internal organs and neuroendocrine systems, including breathing, heartbeat, blood circulation, blood pressure, body temperature, perspiration, gastrointestinal digestion, reproduction, hormone secretion, sleep and metabolism, etc. This system is composed of sympathetic nerves and parasympathetic nerves. The sympathetic nerve is like the accelerator of a car, responsible for accelerating; the parasympathetic nerve is like the brake, responsible for slowing down. The balance and coordination between these two is essential to keep our life moving.\n\nWu Jiahong pointed out that modern people’s busy life pace and generally unhealthy lifestyle can easily destroy this balance, leading to imbalance of the sympathetic and parasympathetic nervous systems, which in turn can lead to various symptoms, such as dizziness, inattention, memory loss, abnormal heartbeat and blood pressure, chest tightness, mood swings, anxiety and irritability, poor sleep quality, digestive problems, metabolic abnormalities and immune system diseases, etc., affecting the whole body from head to toe. When middle-aged women face these symptoms that they have never experienced before, they often worry about their health conditions and seek various medical assistance. However, autonomic nervous system disorders are difficult to diagnose during routine health examinations, which increases their anxiety and worry. Fortunately, with the popularity of online information, many people are beginning to realize that these symptoms may stem from autonomic nervous system disorders."
   },
   {
+    "title": "我外銷訂單美國占比約4成！今年跳過4層千億大關  直攻1.2兆美元",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685219",
+    "source": "自由財經",
+    "summary": "美國最新貿易統計顯示，近一年來（2025年11月至今年10月），台灣超越中國成為美國第3大商品進口來源，僅次於墨西哥、加拿大。與此同時，今年以來美國是我國最大外銷訂單來源...…",
+    "published_at": "2026-12-27T18:41:54+08:00",
+    "stocks": [],
+    "uid": "c51eebc483c1c7bb783e7703f20dd346",
+    "title_zh": "我外銷訂單美國占比約4成！今年跳過4層千億大關  直攻1.2兆美元",
+    "summary_zh": "美國最新貿易統計顯示，近一年來（2025年11月至今年10月），台灣超越中國成為美國第3大商品進口來源，僅次於墨西哥、加拿大。與此同時，今年以來美國是我國最大外銷訂單來源...…",
+    "title_en": "The United States accounts for about 40% of my export orders! This year, we will skip the 4th level of the 100 billion mark and go straight to US$1.2 trillion.",
+    "summary_en": "The latest U.S. trade statistics show that in the past year (from November 2025 to October this year), Taiwan has surpassed China to become the U.S.’s third largest source of commodity imports, second only to Mexico and Canada. At the same time, the United States has been my country’s largest source of export orders this year..."
+  },
+  {
+    "title": "北京3招反制美國晶片管制！專家：中國經濟爛透恐有心無力",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685215",
+    "source": "自由財經",
+    "summary": "美國總統川普12月24日表示，將簽署「現代化出口管制法案」（ECMA）。《美國之音》報導，美國這部「史上最嚴」的對中晶片出口管制法案一旦生效施行，中國可能祭出3大反制措施...…",
+    "published_at": "2026-12-27T18:38:48+08:00",
+    "stocks": [],
+    "uid": "6fbb158a01e411cf591fb153522d2e33",
+    "title_zh": "北京3招反制美國晶片管制！專家：中國經濟爛透恐有心無力",
+    "summary_zh": "美國總統川普12月24日表示，將簽署「現代化出口管制法案」（ECMA）。《美國之音》報導，美國這部「史上最嚴」的對中晶片出口管制法案一旦生效施行，中國可能祭出3大反制措施...…",
+    "title_en": "Beijing’s 3 moves to counter U.S. chip control! Experts: China’s economy is in shambles and may be powerless",
+    "summary_en": "U.S. President Trump said on December 24 that he would sign the Export Modernization Act (ECMA). \"Voice of America\" ​​reported that once the U.S.'s \"most stringent\" chip export control bill to China comes into effect, China may take three major countermeasures..."
+  },
+  {
+    "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
+    "url": "https://news.cnyes.com/news/id/6705898",
+    "source": "鉅亨網",
+    "summary": "台股24日強彈重返3萬8千點，但成交量縮至5,864億元，法人對現階段維持中性、審慎。&#10;AI與半導體供應鏈訂單多數穩定，但CSP與中國相關訂單鬆動，市場檢視AI基建回收效益。&#10;法人看好AI伺服器、ASIC、高階PCB及低軌衛星，操作宜布局權值股與高息成長標的。",
+    "published_at": "2026-12-27T18:32:35+08:00",
+    "stocks": [
+      "TWS:00984A:STOCK",
+      "TWS:00993A:STOCK"
+    ],
+    "uid": "53894ad493c4539200c1e7f38c370c26",
+    "title_zh": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
+    "summary_zh": "台股24日強彈重返3萬8千點，但成交量縮至5,864億元，法人對現階段維持中性、審慎。&#10;AI與半導體供應鏈訂單多數穩定，但CSP與中國相關訂單鬆動，市場檢視AI基建回收效益。&#10;法人看好AI伺服器、ASIC、高階PCB及低軌衛星，操作宜布局權值股與高息成長標的。",
+    "title_en": "Stop watching and listen after Taiwan stocks return to 38,000! 2027 welcomes the profit verification period, AI extends business opportunities, and high-interest defense becomes the focus",
+    "summary_en": "Taiwan stocks rebounded strongly on the 24th and returned to 38,000 points, but trading volume shrank to 586.4 billion yuan. Legal persons remain neutral and cautious at this stage.\nMost of the AI ​​and semiconductor supply chain orders are stable, but CSP and China-related orders are loose, and the market is examining the recycling benefits of AI infrastructure.\nLegal persons are optimistic about AI servers, ASICs, high-end PCBs and low-orbit satellites, and it is advisable to deploy weight stocks and high-interest growth targets."
+  },
+  {
+    "title": "AI沒讓菜鳥失業卻更累？《衛報》揭職場新現實 一入職就得「當主管」",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685201",
+    "source": "自由財經",
+    "summary": "人工智慧（AI）接手排程與逐字稿和寫程式等雜事後，許多剛踏入職場的新鮮人並未失業，卻面臨更高門檻。過去要熬好幾年才碰得到的高風險任務，如今菜鳥一入職就得扛下來，工作重心從...…",
+    "published_at": "2026-12-27T18:32:29+08:00",
+    "stocks": [],
+    "uid": "2988b1e7dd957139e5cf652f74823da7",
+    "title_zh": "AI沒讓菜鳥失業卻更累？《衛報》揭職場新現實 一入職就得「當主管」",
+    "summary_zh": "人工智慧（AI）接手排程與逐字稿和寫程式等雜事後，許多剛踏入職場的新鮮人並未失業，卻面臨更高門檻。過去要熬好幾年才碰得到的高風險任務，如今菜鳥一入職就得扛下來，工作重心從...…",
+    "title_en": "AI doesn’t make rookies unemployed but makes them more tired? \"The Guardian\" reveals the new reality in the workplace: you have to \"become a supervisor\" as soon as you join the job",
+    "summary_en": "After artificial intelligence (AI) takes over chores such as scheduling, verbatim drafting, and programming, many freshmen who have just entered the workplace are not unemployed, but face higher barriers to entry. High-risk tasks that used to take several years to be tackled now have to be taken on by rookies as soon as they join the job, and the focus of work has changed from..."
+  },
+  {
+    "title": "3大境外金融中心前10月賺近30億美元　OBU成撐場主力",
+    "url": "https://money.udn.com/money/story/5612/9964939",
+    "source": "經濟日報股市",
+    "summary": "金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支...",
+    "published_at": "2026-12-27T18:30:53+08:00",
+    "stocks": [],
+    "uid": "295da6c43e0ab07728a9a34b4746084a",
+    "title_zh": "3大境外金融中心前10月賺近30億美元　OBU成撐場主力",
+    "summary_zh": "金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支...",
+    "title_en": "The three major overseas financial centers earned nearly US$3 billion in the first ten months, and OBU became the main supporter.",
+    "summary_en": "Statistics from the Financial Supervisory Commission show that the three major overseas financial centers had a combined pre-tax surplus of US$2.984 billion in the first ten months of this year, an annual growth rate of more than 8%. They still rely on international financial business branches (OBU)..."
+  },
+  {
+    "title": "行憲連假收假日湧北返車潮　國道部分路段壅塞",
+    "url": "https://money.udn.com/money/story/5648/9964938",
+    "source": "經濟日報總經",
+    "summary": "今天是行憲紀念日連假收假日，中午過後國道陸續湧現北返車潮，包含國3高原至大溪等路段，時速都不到40公里",
+    "published_at": "2026-12-27T18:30:33+08:00",
+    "stocks": [],
+    "uid": "7019c3603daa33eb9c5935d4a60f8945",
+    "title_zh": "行憲連假收假日湧北返車潮　國道部分路段壅塞",
+    "summary_zh": "今天是行憲紀念日連假收假日，中午過後國道陸續湧現北返車潮，包含國3高原至大溪等路段，時速都不到40公里",
+    "title_en": "Traffic surges back to the north during the holiday and during the holiday, and some sections of the national highway are congested",
+    "summary_en": "Today is the Constitutional Anniversary and a public holiday. After noon, there has been a flow of traffic returning northward on the national highway, including National 3 Plateau to Daxi and other sections, and the speed is less than 40 kilometers per hour."
+  },
+  {
+    "title": "習近平急了？川普若打古巴  1文看懂中國恐吞慘烈代價",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685102",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕美國總統川普對古巴施壓持續升級，甚至將軍事行動列入考量。中國外交部則強硬要求美國立即停止武力威脅，並重申支持古巴維護主權。根據外媒報導及國際智庫研究分析，古巴牽動中國在美國...…",
+    "published_at": "2026-12-27T18:29:50+08:00",
+    "stocks": [],
+    "uid": "2c6d2c7fd5713ad9e7fa96dde38ce1ae",
+    "title_zh": "習近平急了？川普若打古巴  1文看懂中國恐吞慘烈代價",
+    "summary_zh": "〔財經頻道／綜合報導〕美國總統川普對古巴施壓持續升級，甚至將軍事行動列入考量。中國外交部則強硬要求美國立即停止武力威脅，並重申支持古巴維護主權。根據外媒報導及國際智庫研究分析，古巴牽動中國在美國...…",
+    "title_en": "Is Xi Jinping anxious? If Trump attacks Cuba, understand in 1 article that China may pay a heavy price",
+    "summary_en": "[Financial Channel/Comprehensive Report] U.S. President Trump continues to escalate pressure on Cuba and even considers military action. The Chinese Ministry of Foreign Affairs strongly demanded that the United States immediately stop the threat of force and reiterated its support for Cuba to safeguard its sovereignty. According to foreign media reports and international think tank research and analysis, Cuba affects China’s influence in the United States..."
+  },
+  {
+    "title": "太空熱！國科會明年68億發展低軌衛星等研發 「2產業」最受惠",
+    "url": "https://money.udn.com/money/story/7307/9964930",
+    "source": "經濟日報總經",
+    "summary": "我國將朝自主研發並發射衛星目標前進。國科會2027年編列67.9億元投入太空發展計畫，主要執行低軌通訊衛星、遙測衛星星系、以及太空基礎與應用整備計畫包括入軌火箭等科技研發，同時與產業共同組成「台灣隊」參與國際會並鏈結國際市場打入全球供應鏈。",
+    "published_at": "2026-12-27T18:13:37+08:00",
+    "stocks": [],
+    "uid": "dd526a49d5ba2987f66f9b58eda93d16",
+    "title_zh": "太空熱！國科會明年68億發展低軌衛星等研發 「2產業」最受惠",
+    "summary_zh": "我國將朝自主研發並發射衛星目標前進。國科會2027年編列67.9億元投入太空發展計畫，主要執行低軌通訊衛星、遙測衛星星系、以及太空基礎與應用整備計畫包括入軌火箭等科技研發，同時與產業共同組成「台灣隊」參與國際會並鏈結國際市場打入全球供應鏈。",
+    "title_en": "Space fever! The National Science Council will develop R&D such as low-orbit satellites with RMB 6.8 billion next year. \"2 industries\" will benefit most",
+    "summary_en": "Our country will move towards the goal of independently developing and launching satellites. The National Science Council has allocated 6.79 billion yuan to invest in space development plans in 2027, mainly implementing low-orbit communication satellites, telemetry satellite galaxies, and space infrastructure and application preparation plans, including orbital rockets and other technological research and development. At the same time, it will form a \"Taiwan Team\" with the industry to participate in international conferences and link the international market to enter the global supply chain."
+  },
+  {
+    "title": "金門衛生局長僅具中國醫師執照 陸委會：學歷不採認",
+    "url": "https://money.udn.com/money/story/7307/9964906",
+    "source": "經濟日報總經",
+    "summary": "金門縣衛生局長由在中國廈門和廣州求學、僅具中國醫師執照的張陽揚出任。陸委會今天表示，根據兩岸關係條例，凡屬「醫療法」所稱...",
+    "published_at": "2026-12-27T18:00:54+08:00",
+    "stocks": [],
+    "uid": "28999d111bdffe77e2a832a8366aea1e",
+    "title_zh": "金門衛生局長僅具中國醫師執照 陸委會：學歷不採認",
+    "summary_zh": "金門縣衛生局長由在中國廈門和廣州求學、僅具中國醫師執照的張陽揚出任。陸委會今天表示，根據兩岸關係條例，凡屬「醫療法」所稱...",
+    "title_en": "Kinmen Health Director only has a Chinese medical license. Mainland Affairs Council: Academic qualifications will not be recognized",
+    "summary_en": "The health director of Kinmen County is appointed by Zhang Yangyang, who studied in Xiamen and Guangzhou, China and only has a Chinese medical license. The Mainland Affairs Council stated today that according to the Cross-Strait Relations Ordinance, all matters referred to in the \"Medical Law\"..."
+  },
+  {
+    "title": "泰宗泌尿科新藥 U101 美國三期臨床送件 美國子公司啟動全球開發布局",
+    "url": "https://money.udn.com/money/story/5612/9964898",
+    "source": "經濟日報股市",
+    "summary": "泰宗（4169）27日宣布，旗下美國子公司TCM Life Science Inc.已於12月25日向美國食品藥物管理局（FDA）提出新藥U101第三期臨床試驗申請（IND），鎖定女性反覆性泌尿道感染（rUTI）預防，成為泰宗產品國際化及全球市場布局的重要里程碑。",
+    "published_at": "2026-12-27T17:54:25+08:00",
+    "stocks": [
+      "4169"
+    ],
+    "uid": "aa6ed465d82f38b08873e03fdc16fa26",
+    "title_zh": "泰宗泌尿科新藥 U101 美國三期臨床送件 美國子公司啟動全球開發布局",
+    "summary_zh": "泰宗（4169）27日宣布，旗下美國子公司TCM Life Science Inc.已於12月25日向美國食品藥物管理局（FDA）提出新藥U101第三期臨床試驗申請（IND），鎖定女性反覆性泌尿道感染（rUTI）預防，成為泰宗產品國際化及全球市場布局的重要里程碑。",
+    "title_en": "Taizong's new urology drug U101 is submitted for Phase III clinical trials in the United States. The U.S. subsidiary launches global development layout",
+    "summary_en": "Taizon (4169) announced on the 27th that its U.S. subsidiary TCM Life Science Inc. has submitted a Phase III clinical trial application (IND) for the new drug U101 to the U.S. Food and Drug Administration (FDA) on December 25, targeting the prevention of recurrent urinary tract infections (rUTI) in women, becoming an important milestone in the internationalization of Taizon products and global market layout."
+  },
+  {
+    "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
+    "url": "https://money.udn.com/money/story/5607/9964897",
+    "source": "經濟日報",
+    "summary": "台股即將迎來今年最後四個交易日，雖上周四大漲768點，重新站回38000點大關，但周線仍收黑。展望本周，法人認為，年底封關行情能否發酵，首要觀察能否收復月線。永豐投顧提醒，美中科技戰、貿易休戰協議落實程度及日圓干預風險，都是牽動台股走勢的三大變數，預估本周指數區間落在36500至41500點，高低差達5000點。",
+    "published_at": "2026-12-27T17:53:50+08:00",
+    "stocks": [],
+    "uid": "ecf3f839fe9d86e0794f20049d12650b",
+    "title_zh": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點",
+    "summary_zh": "台股即將迎來今年最後四個交易日，雖上周四大漲768點，重新站回38000點大關，但周線仍收黑。展望本周，法人認為，年底封關行情能否發酵，首要觀察能否收復月線。永豐投顧提醒，美中科技戰、貿易休戰協議落實程度及日圓干預風險，都是牽動台股走勢的三大變數，預估本周指數區間落在36500至41500點，高低差達5000點。",
+    "title_en": "Taiwan stock market shuts down and struggles to recover monthly line, legal person warns of three major variables, the difference between high and low estimates reaches 5,000 points",
+    "summary_en": "The Taiwan stock market is about to usher in the last four trading days of this year. Although it surged 768 points last Thursday and returned to the 38,000-point mark, the weekly trend still closed in the black. Looking forward to this week, the legal person believes that whether the closing of the country at the end of the year can ferment, the first thing to observe is whether the monthly line can be recovered. Sino-US Investment Consulting reminds that the U.S.-China technology war, the degree of implementation of the trade truce agreement and the risk of Japanese yen intervention are the three major variables affecting the trend of Taiwan stocks. The index range is expected to fall between 36,500 and 41,500 points this week, with a difference of 5,000 points."
+  },
+  {
+    "title": "跨年夜天氣大致穩定低溫17度　元旦再迎冷氣團",
+    "url": "https://money.udn.com/money/story/5648/9964881",
+    "source": "經濟日報總經",
+    "summary": "氣象署表示，明天清晨高雄以北局部地區仍要留意攝氏10度以下低溫，白天起逐漸回溫；跨年夜各地低溫約17至19度，天氣大致穩...",
+    "published_at": "2026-12-27T17:45:52+08:00",
+    "stocks": [],
+    "uid": "8472623e10575f9aef436a407052e1d4",
+    "title_zh": "跨年夜天氣大致穩定低溫17度　元旦再迎冷氣團",
+    "summary_zh": "氣象署表示，明天清晨高雄以北局部地區仍要留意攝氏10度以下低溫，白天起逐漸回溫；跨年夜各地低溫約17至19度，天氣大致穩...",
+    "title_en": "The weather is generally stable on New Year's Eve with a low temperature of 17 degrees, and cold air masses will be welcomed on New Year's Day",
+    "summary_en": "The Meteorological Administration stated that tomorrow morning, some areas north of Kaohsiung should still pay attention to low temperatures below 10 degrees Celsius, and the temperature will gradually return to normal during the day. On New Year's Eve, the low temperatures in various places will be about 17 to 19 degrees, and the weather will be generally stable..."
+  },
+  {
+    "title": "阿北退休睡到自然醒！妻丟6千要他包辦1個月午餐  結局超傻眼",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685144",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕退休後若未重新調整家庭分工，可能造成伴侶負擔加重。日本一名63歲男子領了2200萬日圓（約台幣447萬）退休金後，天天睡到自然醒，三餐全交給仍在超市打工的妻子打理。年底旺季...…",
+    "published_at": "2026-12-27T17:28:21+08:00",
+    "stocks": [],
+    "uid": "df23b5a5e4950c9cc912aa9926ea959b",
+    "title_zh": "阿北退休睡到自然醒！妻丟6千要他包辦1個月午餐  結局超傻眼",
+    "summary_zh": "〔財經頻道／綜合報導〕退休後若未重新調整家庭分工，可能造成伴侶負擔加重。日本一名63歲男子領了2200萬日圓（約台幣447萬）退休金後，天天睡到自然醒，三餐全交給仍在超市打工的妻子打理。年底旺季...…",
+    "title_en": "Abei retires and sleeps until he wakes up naturally! His wife lost 6,000 and asked him to arrange lunches for a month. The ending was so shocking",
+    "summary_en": "[Financial Channel/Comprehensive Report] If the division of family labor is not readjusted after retirement, the burden on your partner may increase. After a 63-year-old man in Japan received a 22 million yen (approximately NT$4.47 million) pension, he slept until he woke up naturally every day and left all three meals to his wife, who still works in a supermarket. The peak season at the end of the year..."
+  },
+  {
+    "title": "鴻海集團旗下康聯生醫策略投資通用幹細胞 布局細胞治療市場",
+    "url": "https://money.udn.com/money/story/5612/9964858",
+    "source": "經濟日報股市",
+    "summary": "鴻海集團（2317）旗下康聯生醫（6665）宣布，參與通用幹細胞公司私募案，正式跨足細胞治療市場，雙方將整合醫療通路與細胞技術，並共同開發血液細胞分離自動化設備，逐步拓展設備、耗材及相關技術服務商機。",
+    "published_at": "2026-12-27T17:23:09+08:00",
+    "stocks": [
+      "2317",
+      "6665"
+    ],
+    "uid": "79ccf219fa5d6c80f83c77ee391c24ae",
+    "title_zh": "鴻海集團旗下康聯生醫策略投資通用幹細胞 布局細胞治療市場",
+    "summary_zh": "鴻海集團（2317）旗下康聯生醫（6665）宣布，參與通用幹細胞公司私募案，正式跨足細胞治療市場，雙方將整合醫療通路與細胞技術，並共同開發血液細胞分離自動化設備，逐步拓展設備、耗材及相關技術服務商機。",
+    "title_en": "Kanglian Biomedical, a subsidiary of Hon Hai Group, strategically invests in universal stem cells to lay out the cell therapy market",
+    "summary_en": "Kanglian Biomedical (6665), a subsidiary of Hon Hai Group (2317), announced that it will participate in the private placement of General Stem Cell Company and officially enter the cell therapy market. The two parties will integrate medical pathways and cell technologies, and jointly develop automated blood cell separation equipment, gradually expanding business opportunities in equipment, consumables and related technical services."
+  },
+  {
+    "title": "台股封關前有望攻4萬3000點？網友看法分歧",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685146",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕台股進入年底封關倒數階段，隨著交易日逐漸減少，後續大盤走勢也成為市場關注焦點。有股民今（27日）在社群平台X發文詢問「（台股）月底能漲到4萬3嗎？」，發文一出，引發網友熱烈...…",
+    "published_at": "2026-12-27T16:55:10+08:00",
+    "stocks": [],
+    "uid": "bfe6e37501087138fa3c3f9bbcab6347",
+    "title_zh": "台股封關前有望攻4萬3000點？網友看法分歧",
+    "summary_zh": "〔財經頻道／綜合報導〕台股進入年底封關倒數階段，隨著交易日逐漸減少，後續大盤走勢也成為市場關注焦點。有股民今（27日）在社群平台X發文詢問「（台股）月底能漲到4萬3嗎？」，發文一出，引發網友熱烈...…",
+    "title_en": "Is Taiwan stock market expected to hit 43,000 points before the shutdown? Netizens have different opinions",
+    "summary_en": "[Financial Channel/Comprehensive Report] Taiwan stocks have entered the countdown to year-end closure. As the trading days gradually decrease, the subsequent market trend has also become the focus of market attention. A stock investor posted a post on social platform"
+  },
+  {
+    "title": "黃國昌批國民黨情勒　要求解釋議長選舉為何藍綠合作",
+    "url": "https://money.udn.com/money/story/7307/9964835",
+    "source": "經濟日報總經",
+    "summary": "縣市議長選舉日前出爐，宜蘭、彰化等縣出現正副議長「藍綠配」。民眾黨主席黃國昌今天表示，國民黨一直在情勒民眾黨，說民眾黨不...",
+    "published_at": "2026-12-27T16:51:25+08:00",
+    "stocks": [],
+    "uid": "296b6a997af8b49f586ce77ddcb72fb3",
+    "title_zh": "黃國昌批國民黨情勒　要求解釋議長選舉為何藍綠合作",
+    "summary_zh": "縣市議長選舉日前出爐，宜蘭、彰化等縣出現正副議長「藍綠配」。民眾黨主席黃國昌今天表示，國民黨一直在情勒民眾黨，說民眾黨不...",
+    "title_en": "Huang Guochang criticizes the Kuomintang for being clandestine and demands an explanation for why blue and green cooperated in the speaker election",
+    "summary_en": "The election of county and city chairpersons was announced a few days ago, with a “blue-green” mix of chief and deputy chairpersons appearing in Yilan, Changhua and other counties. Huang Guochang, chairman of the People's Party, said today that the Kuomintang has been slandering the People's Party, saying that the People's Party does not..."
+  },
+  {
+    "title": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
+    "url": "https://money.udn.com/money/story/5607/9964834",
+    "source": "經濟日報",
+    "summary": "2026年第4季台股歷經劇烈震盪，最大回檔幅度約三成，卻也為2027年布局帶來契機。瀚亞投信指出，回顧1967年以來歷史經驗，台股第4季最大回檔超過20%後，隔年第1季上漲勝率達100%；若於隔年第1季初進場布局，後續3個月、6個月平均漲幅分別達21.1%、32.6%，顯示市場大幅修正後，往往蘊藏反彈機會。",
+    "published_at": "2026-12-27T16:50:35+08:00",
+    "stocks": [],
+    "uid": "2784434faf8ba9ccd847e14953945066",
+    "title_zh": "2026年第4季台股歷經劇烈震盪 反彈機會在哪？",
+    "summary_zh": "2026年第4季台股歷經劇烈震盪，最大回檔幅度約三成，卻也為2027年布局帶來契機。瀚亞投信指出，回顧1967年以來歷史經驗，台股第4季最大回檔超過20%後，隔年第1季上漲勝率達100%；若於隔年第1季初進場布局，後續3個月、6個月平均漲幅分別達21.1%、32.6%，顯示市場大幅修正後，往往蘊藏反彈機會。",
+    "title_en": "Taiwan stocks have experienced violent shocks in the fourth quarter of 2026. Where are the opportunities for rebound?",
+    "summary_en": "Taiwan stocks experienced violent fluctuations in the fourth quarter of 2026, with a maximum retracement of about 30%, but it also brought opportunities for layout in 2027. Eastspring Investment Trust pointed out that looking back on historical experience since 1967, after the maximum retracement of Taiwan stocks in the fourth quarter exceeded 20%, the winning rate in the first quarter of the following year reached 100%; if the market was entered at the beginning of the first quarter of the following year, the average increase in the subsequent three months and six months would be 21.1% and 32.6% respectively, showing that after a sharp market correction, there are often rebound opportunities."
+  },
+  {
+    "title": "富威電力綠能耕耘有成 獲證交所一級綠色證券評比肯定",
+    "url": "https://money.udn.com/money/story/5612/9964831",
+    "source": "經濟日報股市",
+    "summary": "臺灣證券交易所與證券櫃檯買賣中心公布首屆綠色證券認證結果，在1,935家受評上市櫃企業中，僅44家脫穎而出取得標章，其中取得最高等級一級標章的上市公司更僅有14家。富威電力（6994）憑藉明確的再生能源核心業務與符合國際標準的永續表現，與華碩（2357）、元太（8069）等合作夥伴一同躋身一級標章名單。富威電力不僅是上市綠能環保族群中獲證的代表企業之一，更是以再生能源銷售為核心營業項目的上市公司中，首家獲得此項認證的企業。",
+    "published_at": "2026-12-27T16:48:47+08:00",
+    "stocks": [
+      "6994",
+      "2357",
+      "8069"
+    ],
+    "uid": "1ab46f1fc9bbaea98f0fab46ff450208",
+    "title_zh": "富威電力綠能耕耘有成 獲證交所一級綠色證券評比肯定",
+    "summary_zh": "臺灣證券交易所與證券櫃檯買賣中心公布首屆綠色證券認證結果，在1,935家受評上市櫃企業中，僅44家脫穎而出取得標章，其中取得最高等級一級標章的上市公司更僅有14家。富威電力（6994）憑藉明確的再生能源核心業務與符合國際標準的永續表現，與華碩（2357）、元太（8069）等合作夥伴一同躋身一級標章名單。富威電力不僅是上市綠能環保族群中獲證的代表企業之一，更是以再生能源銷售為核心營業項目的上市公司中，首家獲得此項認證的企業。",
+    "title_en": "Fuwei Power's green energy efforts have been successful and it was recognized by the Stock Exchange's first-level green securities rating",
+    "summary_en": "The Taiwan Stock Exchange and the Securities Over-the-Counter Trading Center announced the results of the first green securities certification. Among the 1,935 listed companies that were rated, only 44 stood out and obtained the label. Among them, only 14 listed companies obtained the highest level Class I label. With its clear core business of renewable energy and sustainable performance in line with international standards, Fuwei Power (6994) joined partners such as ASUS (2357) and Yuantai (8069) on the first-tier label list. Fuwei Power is not only one of the representative companies in the listed green energy and environmental protection group that has obtained the certification, it is also the first listed company with renewable energy sales as its core business project to obtain this certification."
+  },
+  {
+    "title": "金寶前進美國 CES 大展 將秀出智慧座艙、毫米波雷達車電方案",
+    "url": "https://money.udn.com/money/story/5612/9964819",
+    "source": "經濟日報股市",
+    "summary": "金寶（2312）即將參展美國CES 2027，並進駐TADA台灣汽車科技主題館（Intelligent Mobility Taiwan Pavilion），將以智慧座艙（Intelligent Cockpit）及毫米波雷達（mmWave Radar）為展示主軸，展示最新車用電子技術與整合解決方案。",
+    "published_at": "2026-12-27T16:45:25+08:00",
+    "stocks": [
+      "2312"
+    ],
+    "uid": "0e11c6659c7ba86d1e25c8a9f0aeadcc",
+    "title_zh": "金寶前進美國 CES 大展 將秀出智慧座艙、毫米波雷達車電方案",
+    "summary_zh": "金寶（2312）即將參展美國CES 2027，並進駐TADA台灣汽車科技主題館（Intelligent Mobility Taiwan Pavilion），將以智慧座艙（Intelligent Cockpit）及毫米波雷達（mmWave Radar）為展示主軸，展示最新車用電子技術與整合解決方案。",
+    "title_en": "Jinbao Jinbao will show off smart cockpit and millimeter wave radar automotive electronics solutions at CES in the United States",
+    "summary_en": "Jinbao (2312) will soon participate in CES 2027 in the United States and will be stationed at the TADA Intelligent Mobility Taiwan Pavilion. It will use Intelligent Cockpit and mmWave Radar as the main display areas to showcase the latest automotive electronics technology and integrated solutions."
+  },
+  {
+    "title": "傑霖今年可望成長 明年更強",
+    "url": "https://money.udn.com/money/story/5612/9964817",
+    "source": "經濟日報股市",
+    "summary": "IC設計廠傑霖（8102）今年累計前十一月業績小增，法人評估，該公司12月營收表現應有機會持續升溫，並帶動全年業績成長；同時，在高階與中低階IC產品預期都將展現出貨動能的情況下，其明年營運成績有望更上一層樓，甚至年增幅度有機會達雙位數百分比。",
+    "published_at": "2026-12-27T16:43:44+08:00",
+    "stocks": [
+      "8102"
+    ],
+    "uid": "4772ddbff43f84c8f16015345598c83d",
+    "title_zh": "傑霖今年可望成長 明年更強",
+    "summary_zh": "IC設計廠傑霖（8102）今年累計前十一月業績小增，法人評估，該公司12月營收表現應有機會持續升溫，並帶動全年業績成長；同時，在高階與中低階IC產品預期都將展現出貨動能的情況下，其明年營運成績有望更上一層樓，甚至年增幅度有機會達雙位數百分比。",
+    "title_en": "Jie Lin is expected to grow this year and be even stronger next year",
+    "summary_en": "IC design factory Jielin (8102) has slightly increased its performance in the first eleven months of this year. According to the legal person's assessment, the company's revenue performance in December should have the opportunity to continue to heat up and drive annual performance growth. At the same time, as both high-end and mid- to low-end IC products are expected to show shipment momentum, its operating results are expected to reach a higher level next year, and the annual growth rate may even reach double-digit percentages."
+  },
+  {
+    "title": "商總龍頭之爭提前開打 劉錦村將提告理事長許舒博",
+    "url": "https://money.udn.com/money/story/10869/9964813",
+    "source": "經濟日報總經",
+    "summary": "商總理事長今年將改選，現任理事長許舒博任期將屆滿，先前表態參選的汽車商業同業公會全國聯合會理事長劉錦村宣布，將於明天對許舒博提出背信告訴，讓今年的改選提前開打。",
+    "published_at": "2026-12-27T16:41:14+08:00",
+    "stocks": [],
+    "uid": "62b860a6bb89b882b987fc38b1b48c64",
+    "title_zh": "商總龍頭之爭提前開打 劉錦村將提告理事長許舒博",
+    "summary_zh": "商總理事長今年將改選，現任理事長許舒博任期將屆滿，先前表態參選的汽車商業同業公會全國聯合會理事長劉錦村宣布，將於明天對許舒博提出背信告訴，讓今年的改選提前開打。",
+    "title_en": "The battle for the leadership of the Chamber of Commerce has begun ahead of schedule. Liu Jincun will sue Chairman Xu Shubo",
+    "summary_en": "The Chairman of the Chamber of Commerce and Industry will be re-elected this year, and the term of the current Chairman Xu Shubo will expire. Liu Jincun, Chairman of the National Federation of Automobile Dealers Associations, who previously expressed his intention to run for office, announced that he will file a breach of trust complaint against Xu Shubo tomorrow, so that this year's re-election will begin in advance."
+  },
+  {
+    "title": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
+    "url": "https://money.udn.com/money/story/5607/9964802",
+    "source": "經濟日報",
+    "summary": "走過高波動與高基期的2026年，2027年全球金融市場將迎來利率見頂與AI獲利驗證的關鍵轉折。聯邦投信發布《2027年暨第1季投資展望》，定調AI變現接棒，宜採「上半年分散、下半年聚焦」策略為新年度核心主軸。聯邦投信指出，在美國經濟具韌性、企業盈餘穩健成長的支撐下，全球景氣未見衰退；惟2027半年仍須消化主要央行緊縮尾聲的利率震盪，投資人上半年透過股債平衡與多元配置分散波動，下半年再視企業資本支出與獲利表現，分批聚焦科技與創新成長契機。",
+    "published_at": "2026-12-27T16:30:47+08:00",
+    "stocks": [],
+    "uid": "f4c712471b2817c13dcdef7c54ac460b",
+    "title_zh": "聯邦投信2027年投資展望：看好股市投資潛力與美國投等公司債",
+    "summary_zh": "走過高波動與高基期的2026年，2027年全球金融市場將迎來利率見頂與AI獲利驗證的關鍵轉折。聯邦投信發布《2027年暨第1季投資展望》，定調AI變現接棒，宜採「上半年分散、下半年聚焦」策略為新年度核心主軸。聯邦投信指出，在美國經濟具韌性、企業盈餘穩健成長的支撐下，全球景氣未見衰退；惟2027半年仍須消化主要央行緊縮尾聲的利率震盪，投資人上半年透過股債平衡與多元配置分散波動，下半年再視企業資本支出與獲利表現，分批聚焦科技與創新成長契機。",
+    "title_en": "FedEx Investment Outlook 2027: Optimistic about the investment potential of the stock market and corporate bonds such as American Investment",
+    "summary_en": "After 2026, a year of high volatility and high base, the global financial market will usher in a critical turning point in 2027 when interest rates peak and AI profits are verified. Federal Investment Trust released the \"Investment Outlook for 2027 and the First Quarter\", setting the tone for AI monetization and taking the strategy of \"diversification in the first half of the year and focus in the second half of the year\" as the core axis of the new year. FedEx pointed out that, supported by the resilience of the U.S. economy and the solid growth of corporate earnings, the global economy has not declined; however, in the first half of 2027, it still needs to digest the interest rate shock at the end of the major central bank's tightening. Investors dispersed fluctuations through the balance of stocks and bonds and diversified allocations in the first half of the year. In the second half of the year, they will look at corporate capital expenditures and profit performance, focusing on technology and innovation growth opportunities in batches."
+  },
+  {
+    "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+    "url": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+    "source": "科技新報",
+    "summary": "牛津大學基因體醫學背景的 Marshall Gould 罹患慢性疲勞症候群後，與夥伴打造 AI 健康助理 Ju [&#8230;]",
+    "published_at": "2026-12-27T16:30:00+08:00",
+    "stocks": [],
+    "uid": "ee3ac3f16bc76c72e9603182c2639d50",
+    "title_zh": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+    "summary_zh": "牛津大學基因體醫學背景的 Marshall Gould 罹患慢性疲勞症候群後，與夥伴打造 AI 健康助理 Ju [&#8230;]",
+    "title_en": "Chronic disease patients \"become good doctors after long illness\", develop their own wearable device Juno Band to record symptoms with voice",
+    "summary_en": "After Marshall Gould, who has a background in genomic medicine at Oxford University, suffered from chronic fatigue syndrome, he and his partners created the AI ​​health assistant Ju […]"
+  },
+  {
+    "title": "PIMCO：AI 風險已成為總體經濟風險 跨產業分散配置的保護效果減弱",
+    "url": "https://money.udn.com/money/story/5607/9964784",
+    "source": "經濟日報",
+    "summary": "品浩（PIMCO）指出，AI從企業獲利題材轉變為結構性投資循環，但AI風險如今已成為總體經濟風險，跨產業分散配置的保護效果減弱。信用市場壓力仍在，但應屬可控，可注意CCC級債券及私募信貸市場的投資機會。",
+    "published_at": "2026-12-27T16:02:15+08:00",
+    "stocks": [],
+    "uid": "81a8aa5ddabaf348597e38255b576e27",
+    "title_zh": "PIMCO：AI 風險已成為總體經濟風險 跨產業分散配置的保護效果減弱",
+    "summary_zh": "品浩（PIMCO）指出，AI從企業獲利題材轉變為結構性投資循環，但AI風險如今已成為總體經濟風險，跨產業分散配置的保護效果減弱。信用市場壓力仍在，但應屬可控，可注意CCC級債券及私募信貸市場的投資機會。",
+    "title_en": "PIMCO: AI risks have become overall economic risks, and the protective effect of cross-industry diversified allocations has weakened.",
+    "summary_en": "PIMCO pointed out that AI has changed from a corporate profit subject to a structural investment cycle, but AI risks have now become overall economic risks, and the protective effect of cross-industry decentralized allocation has weakened. Credit market pressure is still there, but it should be controllable. You can pay attention to investment opportunities in CCC-rated bonds and private credit markets."
+  },
+  {
+    "title": "善意是最大的複利 集保結算所連續17年挽袖傳愛",
+    "url": "https://money.udn.com/money/story/5607/9964769",
+    "source": "經濟日報",
+    "summary": "為落實社會關懷，臺灣集中保管結算所12月24日舉辦愛心捐血公益活動，持續17年號召同仁捲起衣袖踴躍捐血，幫助更多孩子平安長大，也提升台灣醫療與公益量能。",
+    "published_at": "2026-12-27T15:54:59+08:00",
+    "stocks": [],
+    "uid": "baa510e63ea454ab3b8083314333c9fb",
+    "title_zh": "善意是最大的複利 集保結算所連續17年挽袖傳愛",
+    "summary_zh": "為落實社會關懷，臺灣集中保管結算所12月24日舉辦愛心捐血公益活動，持續17年號召同仁捲起衣袖踴躍捐血，幫助更多孩子平安長大，也提升台灣醫療與公益量能。",
+    "title_en": "Goodwill is the greatest compound interest. CHEP Clearing House has spread love on its sleeves for 17 consecutive years.",
+    "summary_en": "In order to implement social care, Taiwan Centralized Depository and Clearing House held a charity blood donation event on December 24. It has been calling on colleagues to roll up their sleeves and actively donate blood for 17 consecutive years to help more children grow up safely and to enhance Taiwan's medical and public welfare capabilities."
+  },
+  {
+    "title": "20多歲就存到400萬！達人揭1個假省錢習慣 很多人犯了",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685091",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕許多人為了存錢，總是精打細算，購物時也盡可能挑選便宜的商品，但這樣真的能省錢嗎？日本省錢達人在20多歲就累積超過2000萬日圓（約台幣404萬）的資產，她分享自己在存錢過程...…",
+    "published_at": "2026-12-27T15:45:30+08:00",
+    "stocks": [],
+    "uid": "8fd5ee17c20c96e4cb3096f56aabf0b6"
+  },
+  {
+    "title": "郭明錤示警台股2大未爆彈　美中AI晶片管制變數升高",
+    "url": "https://finance.ettoday.net/news/3295496",
+    "source": "ETtoday",
+    "summary": "<img alt=\"郭明錤示警台股2大未爆彈　美中AI晶片管制變數升高\" src=\"https://cdn2.ettoday.net/images/9074/c9074674.jpg\" /><br /> 知名分析師郭明錤指出，川普將簽署美國《2026年出口管制現代化法案》，但對台股與科技股的考驗未結束。白宮仍可透過出口許可、設備管制延期等方式左右執行力道；此外，民主黨議員預計2027年1月提出更嚴格的AI晶片出口管制法案。市場後續須關注美國落實措施及中國是否反制。 <a href=\"https://finance.ettoday.net/news/3295496\" target=\"_blank\">《詳全文...》</a>",
+    "published_at": "2026-12-27T15:45:00+08:00",
+    "stocks": [],
+    "uid": "0e9f26ef6d5bff995dcfbb657fc37f27"
+  },
+  {
+    "title": "斷交近4年出現大逆轉！宏都拉斯完成復交評估 台灣有望迎回友邦",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685071",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕中美洲媒體centroamerica360報導指出，宏都拉斯外交部長米蕾雅・阿奎洛（Mireya Agüero）證實，外交部已經針對恢復與台北的外交關係可能帶來的政治、經濟...…",
+    "published_at": "2026-12-27T15:39:23+08:00",
+    "stocks": [],
+    "uid": "9fbc3bfa617106417704d2b56f0decd2"
+  },
+  {
+    "title": "2027年第1季 投資關注「五大利多、六大利空」",
+    "url": "https://money.udn.com/money/story/5607/9964751",
+    "source": "經濟日報",
+    "summary": "玉山投信指出，2027年第1季投資可關注「五大利多、六大利空」因子影響，尤其須留意美國科技巨頭財報、美國聯準會利率決策及AI資本支出展望，預期短線行情將維持高波動格局，操作宜選股不選市，降低做夢股比重，逢回分批布局中長線基本面無虞產業。",
+    "published_at": "2026-12-27T15:38:31+08:00",
+    "stocks": [],
+    "uid": "c8be915b5cbcc0b7d21246372d8ad1d3"
+  },
+  {
+    "title": "佳醫受惠心臟外科高階耗材等產品 法人看好後市營運前景",
+    "url": "https://money.udn.com/money/story/11074/9964750",
+    "source": "經濟日報",
+    "summary": "佳醫（4104）受惠心臟外科高階耗材放量、菲律賓洗腎健保給付放寬及佳醫創照合併財報，第3季毛利率升至22.92%，每股獲利（EPS）1.06元，前三季累計歸屬母公司淨利7.1億元、年增16.2%，EPS為3.81元。法人機構表示，佳醫台灣本業平穩，海外市場高成長，預估今年EPS上看4.9元，2027年維持平穩，2028年加速成長。",
+    "published_at": "2026-12-27T15:36:56+08:00",
+    "stocks": [
+      "4104"
+    ],
+    "uid": "7efc751637a792495dabeb6c4ec714c5"
+  },
+  {
+    "title": "債券ETF好消息! 債券ETF證交稅停徵延長10年 主動式ETF首度納入",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685088",
+    "source": "自由財經",
+    "summary": "債券ETF好消息來了!立法院三讀通過《證券交易稅條例》第2條之1修正案，將公司債、金融債券及被動式債券ETF受益憑證停徵證券交易稅措施延長10年，至2036年12月31日...…",
+    "published_at": "2026-12-27T15:34:24+08:00",
+    "stocks": [],
+    "uid": "3f8453055bab084807cfb0fe394274c9"
+  },
+  {
+    "title": "房子免費送你都不要！兄弟倆都拒絕繼承 54歲哥哥結局卻有大麻煩",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684774",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕一般談到兄弟因繼承房產而反目，多半是為了爭奪財產，但日本一對兄弟卻在新年返鄉期間，因為誰都不願繼承老家而爆發激烈爭執。兩人最後達成共識，決定在父親過世後一同辦理拋棄繼承，...…",
+    "published_at": "2026-12-27T15:32:38+08:00",
+    "stocks": [],
+    "uid": "2977be61650a8ac95afe278d154ef3ba"
+  },
+  {
+    "title": "精測加速探針卡布局 市場看好明年營運前景",
+    "url": "https://money.udn.com/money/story/11074/9964745",
+    "source": "經濟日報",
+    "summary": "精測（6510）受惠客戶需求倍增，將加速探針卡布局；法人機構表示，看好精測受惠於HPC（TPU、AI5等）測試需求，2027年營收、獲利皆可望再創新高。",
+    "published_at": "2026-12-27T15:32:26+08:00",
+    "stocks": [
+      "6510"
+    ],
+    "uid": "99848f28286c0ad44bbb47d44297ed62"
+  },
+  {
+    "title": "大腦深處的視丘，是掌握靈活應變的關鍵？",
+    "url": "https://technews.tw/2026/12/27/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+    "source": "科技新報",
+    "summary": "美國維吉尼亞理工大學（Virginia Tech）發現，位於大腦深處的視丘，可能是人類在規則改變時靈活調整行為 [&#8230;]",
+    "published_at": "2026-12-27T15:30:00+08:00",
+    "stocks": [],
+    "uid": "a7523bbde1e7652e897c842da4bf6012"
+  },
+  {
+    "title": "全球實質房價連跌16季創紀錄  中國慘況也曝光",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685079",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕《金融時報》報導，隨著借貸成本攀升、通膨侵蝕房地產價值，全球實質房價（扣除通膨因素後的房價）已連續16季呈現年減，創下2008年有統計以來最長連跌紀錄。其中，中國房市持續低...…",
+    "published_at": "2026-12-27T15:25:19+08:00",
+    "stocks": [],
+    "uid": "2c68fa6c4b354028ab8ae2f40f5f0d59"
+  },
+  {
+    "title": "區域立委補選名單浮現　民進黨30日中執會提名",
+    "url": "https://money.udn.com/money/story/7307/9964708",
+    "source": "經濟日報總經",
+    "summary": "九合一選舉結束，8席區域立委須補選。民進黨立委補選協調小組預計29日再開會協調，30日送中執會討論拍板。人選方面，雲林縣...",
+    "published_at": "2026-12-27T15:06:45+08:00",
+    "stocks": [],
+    "uid": "1e0785925caa240b25889fda032f9c98"
+  },
+  {
+    "title": "人類子宮並非漆黑一片，研究：胎兒所處環境其實亮如「月光」",
+    "url": "https://technews.tw/2026/12/27/human-uterus-not-dark-as-we-think/",
+    "source": "科技新報",
+    "summary": "過去人們總以為胎兒是在一片漆黑的子宮內發育。然而，紐西蘭懷卡托大學發表於《皇家學會介面期刊》的最新研究打破了這 [&#8230;]",
+    "published_at": "2026-12-27T15:00:50+08:00",
+    "stocks": [],
+    "uid": "5f3f3cb249965145e4e2b12077e69833"
+  },
+  {
+    "title": "美軍壓境前古巴已瀕臨崩潰！1磅豬肉吃掉整月退休金 老人翻垃圾求生",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685039",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕美軍近期在加勒比海動作頻頻，引發外界對美國是否將對古巴採取軍事行動的揣測。古巴總統狄亞士-卡奈（Miguel Diaz-Canel）表示，面對美國侵略，古巴絕不投降。但這個...…",
+    "published_at": "2026-12-27T14:49:15+08:00",
+    "stocks": [],
+    "uid": "0cea1413a6fd27d1b5c027b2ff191ff8"
+  },
+  {
+    "title": "連假精選／台股年漲三成 封關前收復月線有望嗎？",
+    "url": "https://money.udn.com/money/story/5607/9964670",
+    "source": "經濟日報",
+    "summary": "擔心三天連假錯過重要新聞？經濟日報幫您精選連假結束前必看的內容。",
+    "published_at": "2026-12-27T14:47:09+08:00",
+    "stocks": [],
+    "uid": "d61259defee0e7299c7839dec3aaf1a2"
+  },
+  {
+    "title": "桃園都更新版圖擴大近4倍！涵蓋17處計畫 住戶同意門檻降至75％",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685044",
+    "source": "自由財經",
+    "summary": "配合鐵路地下化及捷運路網建設，桃園市政府全面啟動都市更新計畫檢討及新訂作業，預計將全市更新地區面積從現行約270公頃擴大至1070公頃，規模將近4倍，共涵蓋17處更新計畫...…",
+    "published_at": "2026-12-27T14:37:54+08:00",
+    "stocks": [],
+    "uid": "addbc08d786a6e654380cbfa45f5ffe6"
+  },
+  {
+    "title": "教人型機器人走路該靠物理還是資料？UCLA 教授：兩派各有價值",
+    "url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
+    "source": "科技新報",
+    "summary": "訓練人型機器人行走，學界分為物理模型與資料驅動兩派。UCLA 教授丹尼斯·康（ Dennis Hong）接受《 [&#8230;]",
+    "published_at": "2026-12-27T14:30:31+08:00",
+    "stocks": [],
+    "uid": "9a1e66660118a81432dc1d7d2aac3062"
+  },
+  {
+    "title": "台積電被點名最好AI股 外媒評超能力地位難取代",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685030",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕台積電為輝達、超微、蘋果和博通等公司生產晶片，並挾著在先進晶片領域佔據約90%的市占率，這就是為什麼它擁有如此強大的實力。外媒The Motley Fool報導，台積電是投...…",
+    "published_at": "2026-12-27T14:18:20+08:00",
+    "stocks": [
+      "2330"
+    ],
+    "uid": "08c0a9adb52980d63e8c7375c445ef98"
+  },
+  {
+    "title": "台鐵柳營事故車廂　疑拖帶過程再度出軌卡平交道",
+    "url": "https://money.udn.com/money/story/5648/9964642",
+    "source": "經濟日報總經",
+    "summary": "台鐵132車次新自強號昨天行經台南市柳營站發生車廂出軌且撞擊月台事故，經搶修後今天上午恢復雙向通車；原拖帶至新營站暫停的...",
+    "published_at": "2026-12-27T14:12:26+08:00",
+    "stocks": [],
+    "uid": "078b5759edffb9135f67c4243f2ccbbc"
+  },
+  {
+    "title": "台鐵新自強號柳營站出軌 運安會立案調查",
+    "url": "https://money.udn.com/money/story/5648/9964625",
+    "source": "經濟日報總經",
+    "summary": "台鐵EMU3000型新自強號昨天在柳營站出軌，運安會已立案調查。運安會今天表示，初步檢視事故列車第9車全車出軌，轉向架有...",
+    "published_at": "2026-12-27T14:00:23+08:00",
+    "stocks": [],
+    "uid": "b74bb8e4293f7528b8450848364a3766"
+  },
+  {
+    "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
+    "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+    "source": "科技新報",
+    "summary": "如果有人付錢，請你戴上攝影機照常上班，你答應嗎？湖南一超市店員接下這份「數據採集員」的差事，若每天穩定錄 3  [&#8230;]",
+    "published_at": "2026-12-27T14:00:05+08:00",
+    "stocks": [],
+    "uid": "bba4d7f7a821c6b489b717a77852c6d7"
+  },
+  {
+    "title": "美國AI資料中心擴建受阻「誰受益」？華爾街點名「3公司」",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684983",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕AI基礎建設投資持續擴張，但資料中心容量日益吃緊，對部分企業而言，未必是壞消息。財經媒體《Stocktwits》報導，加拿大道明銀行旗下研究機構TD Cowen認為，供給受...…",
+    "published_at": "2026-12-27T13:59:39+08:00",
+    "stocks": [],
+    "uid": "bf7ed966cedb42cb768346effb39d902"
+  },
+  {
+    "title": "記憶體晶片今年狂飆300％！高盛預測2028年將反轉下跌",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685023",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕人工智慧（AI）浪潮持續推升記憶體市場需求，全球記憶體晶片價格今年大幅飆漲約300%，並進一步帶動電腦與智慧型手機價格上揚。不過，高盛（Goldman Sachs）最新報告指出，...…",
+    "published_at": "2026-12-27T13:52:04+08:00",
+    "stocks": [],
+    "uid": "2cdb5d3280fc095d37042cb65de93c61"
+  },
+  {
+    "title": "新一代阿里山！林鐵全新列車「森里號列車」 2027年元旦正式營運",
+    "url": "https://money.udn.com/money/story/5612/9964617",
+    "source": "經濟日報股市",
+    "summary": "阿里山林業鐵路是台灣具代表性高山森林窄軌鐵路，長年來由「阿里山號」為主力列車。農業部林業及自然保育署打造全新新列車「森里號」，以山林、鄒族及鐵道元素塗裝，搭配大幅躍進的硬體配備，宣告森里號列車將於2027年1月1日正式上線載客，並與「阿里山號」共同營運。",
+    "published_at": "2026-12-27T13:50:58+08:00",
+    "stocks": [],
+    "uid": "8c84afe20299a35c77f496403d97d791"
+  },
+  {
+    "title": "聯勇代號116年走入歷史　測考回歸建制兵力訓期縮短",
+    "url": "https://money.udn.com/money/story/7307/9964609",
+    "source": "經濟日報總經",
+    "summary": "國軍代號「聯勇」的「三軍聯合火力實彈測考」將走入歷史。知情人士透露，明年元旦起更名「聯合兵種戰術暨實彈測考」，除進訓週期...",
+    "published_at": "2026-12-27T13:45:27+08:00",
+    "stocks": [],
+    "uid": "21b3c334fdd6de1239e450c89ef3c335"
+  },
+  {
+    "title": "南亞股價重挫兇手直指0056 法人看指數調節賣壓近尾聲",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685003",
+    "source": "自由財經",
+    "summary": "富時指數12月初宣布調整元大高股息（0056）最新成分股，孰料，南亞（1303）股價自月初盤中最高價279.5元一路下滑，盤中最低價則一度下探168元，不到1個月股價跌幅...…",
+    "published_at": "2026-12-27T13:37:09+08:00",
+    "stocks": [
+      "0056",
+      "1303"
+    ],
+    "uid": "a3f4db95fc84fd9bb5175a060cb0bd54"
+  },
+  {
+    "title": "比炒房還賺！台中精機收藏草間彌生南瓜估增值翻10倍破億",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5685000",
+    "source": "自由財經",
+    "summary": "工具機大廠台中精機營運總部入口處，擺設日本當代藝術大師草間彌生極具標誌性的圓點南瓜雕塑作品，展現台灣精密機械產業實力之餘更添幾分國際級藝術收藏的文化底蘊。相似南瓜大型雕塑...…",
+    "published_at": "2026-12-27T13:34:28+08:00",
+    "stocks": [],
+    "uid": "a25c58330c8e33c6831bcb6b67b5722b"
+  },
+  {
+    "title": "美國民眾對 AI 態度轉冷，調查：30 歲以下成反彈主力，逾七成批發展過快",
+    "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/",
+    "source": "科技新報",
+    "summary": "皮尤研究中心（Pew Research Center）最新調查顯示，美國民眾在 2026 年對人工智慧（AI） [&#8230;]",
+    "published_at": "2026-12-27T13:30:54+08:00",
+    "stocks": [],
+    "uid": "a42fbdc9106b6e9f11468bca6c6aa3d1"
+  },
+  {
+    "title": "國5北返車潮湧現　警估晚間8時後漸紓解",
+    "url": "https://money.udn.com/money/story/5648/9964593",
+    "source": "經濟日報總經",
+    "summary": "行憲紀念日連假今天收假，國道5號北返車潮上午湧現，中午雪山隧道入口端主線回堵4公里，時速僅10至20公里；宜蘭縣警局交通...",
+    "published_at": "2026-12-27T13:30:26+08:00",
+    "stocks": [],
+    "uid": "3d5c5cffa76a692977b5ef505c56b36e"
+  },
+  {
+    "title": "會鍾東錦肯定苗栗藍白合　盧秀燕：在野黨應合作邁向2028",
+    "url": "https://money.udn.com/money/story/7307/9964579",
+    "source": "經濟日報總經",
+    "summary": "前台中市長盧秀燕「聽台灣之旅」第2站今天到苗栗拜訪縣長鍾東錦、議長李文斌，她肯定苗栗藍白合作治理，認為在野黨應合作往20...",
+    "published_at": "2026-12-27T13:13:33+08:00",
+    "stocks": [],
+    "uid": "e692cc32027820bd3fdd40cd14b6db23"
+  },
+  {
+    "title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
+    "url": "https://technews.tw/2026/12/27/llm-zip/",
+    "source": "科技新報",
+    "summary": "隨著 AI 模型規模持續擴大，記憶體容量及運算效能也成為裝置端 AI 普及的一大挑戰。AI 新創公司 Ferm [&#8230;]",
+    "published_at": "2026-12-27T13:00:45+08:00",
+    "stocks": [],
+    "uid": "d550a354f7e738b8c09b2fc253839328"
+  },
+  {
+    "title": "房貸鬆綁仍難貸？專家估 2027 年預售「價盤量增」，買方恐遇資金排擠",
+    "url": "https://finance.technews.tw/2026/12/27/experts-forecast-higher-presale-home-prices-and-sales-next-year/",
+    "source": "科技新報",
+    "summary": "央行第四季理監事會宣布升息半碼，同時放寬選擇性信用管制。信義代銷永續研展組協理童莉婷預期，房市管制鬆綁效益將大 [&#8230;]",
+    "published_at": "2026-12-27T13:00:04+08:00",
+    "stocks": [],
+    "uid": "2abff1324ef9e7f017a968b78dc54499"
+  },
+  {
+    "title": "ASIC出貨量超越GPU！外銀曝「這家」成最大贏家",
+    "url": "https://finance.ettoday.net/news/3295430",
+    "source": "ETtoday",
+    "summary": "<img alt=\"ASIC出貨量超越GPU！外銀曝「這家」成最大贏家\" src=\"https://cdn2.ettoday.net/images/9075/c9075723.jpg\" /><br /> 過去由輝達一家獨大的人工智慧（AI）運算版圖，隨著全球科技巨頭加速投入AI晶片（ASIC）重心轉移。摩根大通最新報告指出，在全球主要AI實驗室宣布的算力合作協議中，輝達GPU占比僅28%，反觀其他客製化AI晶片、TPU、GPU等方案合計占比超過5成。 <a href=\"https://finance.ettoday.net/news/3295430\" target=\"_blank\">《詳全文...》</a>",
+    "published_at": "2026-12-27T12:58:00+08:00",
+    "stocks": [],
+    "uid": "742ac62221bdce0177e851dd722a6730"
+  },
+  {
+    "title": "看起來很健康卻猝死 醫揭「健康假象」：血管恐已老化 身體卻沒有警訊",
+    "url": "https://money.udn.com/money/story/122328/9964323",
+    "source": "經濟日報總經",
+    "summary": "近日氣溫驟降，猝死人數攀升，不少人開始想一個問題，為什麼有些人平常看起來健康、沒有明顯疾病，甚至沒有三高，卻可能突然發生致命性的心腦血管意外。頤鳴堂中醫診所中醫師周宗翰說，現代人有一種很容易被忽略的健康風險，就是「身體還能正常運作，不代表器官沒有負擔」。因此，最危險的不是身體不舒服，而是已經習慣不舒服。",
+    "published_at": "2026-12-27T12:55:42+08:00",
+    "stocks": [],
+    "uid": "90700aaa342c2ff0363c76889c35d91c"
+  },
+  {
+    "title": "學者：晶片管制且民主黨控制國會  2027美中關係不確定性增",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684974",
+    "source": "自由財經",
+    "summary": "美國國會日前通過嚴格的晶片出口管制包裹法案，對美中關係的影響受到各界關注。學者分析，除晶片管制法案外，民主黨掌控美國國會，加上2028年美國總統大選初選階段可能釋放的對中鷹派聲浪，且中共將同...…",
+    "published_at": "2026-12-27T12:48:57+08:00",
+    "stocks": [],
+    "uid": "ec14bbb39b3eb07c38a378b07577e864"
+  },
+  {
+    "title": "台鐵柳營事故車廂拖至新營站發生馱運車滑脫",
+    "url": "https://money.udn.com/money/story/5648/9964540",
+    "source": "經濟日報總經",
+    "summary": "台鐵132車次新自強號昨天行經台南市柳營站發生車廂出軌且撞擊月台事故，經台鐵搶修後今天上午恢復雙向通車，事故車廂拖至新營...",
+    "published_at": "2026-12-27T12:45:45+08:00",
+    "stocks": [],
+    "uid": "d8271cd374a3301ebe373d4483af0e4f"
+  },
+  {
+    "title": "連假收假日 國道下午估11路段壅塞",
+    "url": "https://money.udn.com/money/story/5648/9964534",
+    "source": "經濟日報總經",
+    "summary": "今天是行憲紀念日連假收假日，高公局表示，預估下午國道將出現北返車潮，包含國1北向西螺-埔鹽系統等11路段恐車多壅塞",
+    "published_at": "2026-12-27T12:37:09+08:00",
+    "stocks": [],
+    "uid": "bf17819648e91c83a7b71ff24d97a21a"
+  },
+  {
+    "title": "外交部：台灣管轄東部海域逾70年　中國破壞區域安全",
+    "url": "https://money.udn.com/money/story/7307/9964530",
+    "source": "經濟日報總經",
+    "summary": "中國海警船25日在台灣東部海域對航經商貨輪廣播呼叫，外交部今天譴責中方公然違反國際公約，在台灣已經和平管轄並有效和平執法...",
+    "published_at": "2026-12-27T12:36:29+08:00",
+    "stocks": [],
+    "uid": "87de393038e9e7efc20cb73b08d582ae"
+  },
+  {
+    "title": "今年最後交易週前利空連連 散戶驚「自由落體又來」",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684868",
+    "source": "自由財經",
+    "summary": "美國總統川普表態可能很快簽署晶片出口管制法案，北京也考慮採取反制措施，再加上國際消息顯示美國恐突襲古巴，面對2026年最後交易週即將來臨利空連連，不少散戶哀嘆「週一自由落...…",
+    "published_at": "2026-12-27T12:32:20+08:00",
+    "stocks": [],
+    "uid": "359a4ff8b922ae3a635a162c96decc2f"
+  },
+  {
+    "title": "聯準會鷹派發言壓抑金價 法人看短線續偏弱、中長線仍看好",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684890",
+    "source": "自由財經",
+    "summary": "受到聯準會官員鷹派立場、美元走強及美國公債殖利率攀升影響，近期國際黃金價格持續承受賣壓，延續震盪偏弱走勢，每盎司約在3600美元上下震盪，法人認為，影響金價的主要因素仍是...…",
+    "published_at": "2026-12-27T12:31:27+08:00",
+    "stocks": [],
+    "uid": "153a42d9b46ae2ffeeb1ac73e6c20afc"
+  },
+  {
+    "title": "第七波信用管制後中古屋房價陷盤整 七都漲跌分歧",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684893",
+    "source": "自由財經",
+    "summary": "2024年9月中、第七波信用管制後，中古屋房價呈現橫向盤整，尤其2024年第四季到2026年第四季、兩年多期間，單季房價指數跌多於漲。\n\n\n根據政大永慶房價指數統計，這波...…",
+    "published_at": "2026-12-27T12:30:49+08:00",
+    "stocks": [],
+    "uid": "6ec68160f9fe43ed6d54985579eb1d4b"
+  },
+  {
+    "title": "台灣之光！台籍4艘遠洋漁船成功跨國救援 化身公海「生命之舟」",
+    "url": "https://money.udn.com/money/story/7307/9964522",
+    "source": "經濟日報總經",
+    "summary": "2026年漁業署漁業監控中心陸續接獲國際海難求援訊息，從協助失去動力的庫克群島籍船員脫困、馳援進水待救的美國籍貨輪，到自火場救起36名印尼籍船員，台籍4艘漁船均第一時間放下作業、調整航程投入救援，展現台灣漁民跨越國界的人道關懷，獲漁業署公開表揚。",
+    "published_at": "2026-12-27T12:29:59+08:00",
+    "stocks": [],
+    "uid": "ca1c44575fa475604864d3df9b64ab12"
+  },
+  {
+    "title": "美國經濟對AI依賴有多深？德銀揭「1組數字」令人警惕",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684771",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕美國經濟對人工智慧（AI）投資的依賴程度究竟有多深？德意志銀行（Deutsche Bank）最新研究指出，AI投資甚至不需要出現負成長，僅是成長動能大幅減弱，加上股市進一步...…",
+    "published_at": "2026-12-27T12:29:34+08:00",
+    "stocks": [],
+    "uid": "2d0fcdb4834534e622d82e432f0c6943"
+  },
+  {
+    "title": "Coinbase遭駭客竊取公司資金 AI資安威脅再引市場關注",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684864",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕全球加密貨幣交易平台再傳資安事件。美國加密貨幣交易所Coinbase上週五（25日）表示，駭客利用其平台系統漏洞，成功竊取少量公司自有資金。\n\n\n《路透》報導，Coinba...…",
+    "published_at": "2026-12-27T12:29:05+08:00",
+    "stocks": [],
+    "uid": "04ef385264663c1a52e54d708b363eb0"
+  },
+  {
+    "title": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684921",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕台股即將於本週四（31日）封關，截至12月24日，加權指數今年以來累計大漲9076點，漲幅達31.3％，不僅超越2025年全年上漲5928點的紀錄，更有機會締造連續4年年度...…",
+    "published_at": "2026-12-27T12:28:43+08:00",
+    "stocks": [],
+    "uid": "cfd22194f4cc9c791482f1140f0665d0"
+  },
+  {
+    "title": "不是德國、也不是法國！歐洲最愛投資台灣的國家「竟是它」",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684948",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕法國企業近來積極擴大在台投資；不過，若攤開台灣歷年外資投資統計，歐洲最大對台投資來源國既不是法國，也不是歐洲最大經濟體德國、而是荷蘭。根據經濟部統計，截至2025年底，歐...…",
+    "published_at": "2026-12-27T12:28:00+08:00",
+    "stocks": [],
+    "uid": "a8b42d8b98972c8888ef804d3ca96680"
+  },
+  {
+    "title": "星宇航空現增申購熱度降溫！4.1萬人參與、中籤率逾3成",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684956",
+    "source": "自由財經",
+    "summary": "〔財經頻道／綜合報導〕星宇航空（2646）現金增資新股公開申購於上週四（24日）截止，根據證交所資料，此次合格申購件數為4萬1693件，中籤率達30.59%，顯示申購踴躍程度不如過往。\n\n\n星宇...…",
+    "published_at": "2026-12-27T12:27:12+08:00",
+    "stocks": [
+      "2646"
+    ],
+    "uid": "f72a8774610288caeaf25b05562e7889"
+  },
+  {
+    "title": "跨年先領錢！4銀行元旦合併大停機　新光ATM停逾78小時",
+    "url": "https://finance.ettoday.net/news/3295417",
+    "source": "ETtoday",
+    "summary": "<img alt=\"跨年先領錢！4銀行元旦合併大停機　新光ATM停逾78小時\" src=\"https://cdn2.ettoday.net/images/6194/c6194559.jpg\" /><br /> 跨年用錢要注意！台新銀行與新光銀行、永豐銀行與京城銀行將於2027年元旦同步合併，4家銀行因應系統整併作業，ATM、網路銀行、金融卡等服務將陸續暫停。其中新光銀行實體ATM預計停機長達78小時40分鐘，京城銀行金融卡也將暫停服務51小時，民眾跨年期間若有提款、轉帳及繳費需求，最好提前備妥現金。 <a href=\"https://finance.ettoday.net/news/3295417\" target=\"_blank\">《詳全文...》</a>",
+    "published_at": "2026-12-27T12:15:00+08:00",
+    "stocks": [],
+    "uid": "fc5ae88c25a00692fbdc5fc131484446"
+  },
+  {
+    "title": "國安局：全數移除全台47處支援中共北斗衛星定位天線",
+    "url": "https://money.udn.com/money/story/7307/9964485",
+    "source": "經濟日報總經",
+    "summary": "境外衛星定位業者Geodnet招募民眾在台設置可支援中共北斗衛星導航系統的「全球導航衛星系統」（GNSS）基準站，引發國...",
+    "published_at": "2026-12-27T12:12:56+08:00",
+    "stocks": [],
+    "uid": "76077f30ae7dfb88c7caff02d85c184a"
+  },
+  {
+    "title": "寫一張「人生條件單」 用信託把愛留給未來與家人",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684728",
+    "source": "自由財經",
+    "summary": "■鄭育玲\n\n\n隨著台灣邁入超高齡社會，大家對財富管理的期待正在改變。過去多半著眼於資產成長，如今越來越多人思考如何讓財富支撐退休生活，維持有品質、有尊嚴的晚年，也替另一半與子女留下依靠。「讓現在的自己...…",
+    "published_at": "2026-12-27T12:00:00+08:00",
+    "stocks": [],
+    "uid": "c0859779184911bb1af3baed29393cdb"
+  },
+  {
+    "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
+    "url": "https://money.udn.com/money/story/5612/9964458",
+    "source": "經濟日報股市",
+    "summary": "銀行公會近日發函銀行業者辦理信貸等無擔授信時，回歸DBR 22倍規定，不宜把股票、ETF市值折算計入月收入。金管會表示，...",
+    "published_at": "2026-12-27T11:54:25+08:00",
+    "stocks": [],
+    "uid": "2378952294e5d054db52fdb3eac3a2dc"
+  },
+  {
+    "title": "暴風雨已過、太陽未出  台股35,000點築底 量縮震盪待輪動",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684727",
+    "source": "自由財經",
+    "summary": "■陳柏州\n\n\n鄰近年末假期，美股表現有所回穩，四大指數一度急跌破底後反彈站上月線，呈現反彈連漲並測試關鍵技術壓力的強韌格局，整體盤面雖未達翻多但呈現板塊輪動的健康情況，不再只靠少數指標股拉抬，根據EP...…",
+    "published_at": "2026-12-27T11:50:00+08:00",
+    "stocks": [],
+    "uid": "51ba38b3a80940cef32b294d3f8282bf"
+  },
+  {
+    "title": "金管會：ETF算入DBR 22倍不妥　盼統一風險控管算法",
+    "url": "https://www.cna.com.tw/news/afe/202612270065.aspx",
+    "source": "中央社",
+    "summary": "（中央社記者蘇思云台北27日電）銀行公會近日發函銀行業者辦理信貸等無擔授信時，回歸DBR 22倍規定，不宜把股票、ETF市值折算計入月收入。金管會表示，少數銀行把股票及ETF算入DBR 22倍並不妥，因此請銀行公會發函，希望統一風險控管的算法。",
+    "published_at": "2026-12-27T11:48:05+08:00",
+    "stocks": [],
+    "uid": "a6d0cda4b7e79f64b8a2b3f50e73cddc"
+  },
+  {
+    "title": "跳脫幣價漲跌 加密科技鎖定三大長線契機",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5684726",
+    "source": "自由財經",
+    "summary": "■莊凱倫\n\n\n隨著人工智慧應用加速普及，全球科技產業正迎來新一波轉型浪潮。從企業資訊安全、數位身分驗證，到穩定幣、資產代幣化及數位資產託管，加密科技應用範圍已逐步超越虛擬貨幣交易，延伸至數位經濟與金融...…",
+    "published_at": "2026-12-27T11:40:00+08:00",
+    "stocks": [],
+    "uid": "749cadd6da19d968f632ed52d88b3c88"
+  },
+  {
     "title": "iPhone 天氣預報在日本竟涉無照經營？",
     "url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/",
     "source": "科技新報",
@@ -24,6 +853,15 @@
     "summary_zh": "對智慧手機用戶而言，透過內建 App 查詢天氣早已是日常生活的一部分，不過這項看似理所當然的功能，卻涉及日本的 [&#8230;]",
     "title_en": "Is iPhone weather forecast operating without a license in Japan?",
     "summary_en": "For smartphone users, checking the weather through the built-in app has long been a part of daily life, but this seemingly natural function involves Japan’s […]"
+  },
+  {
+    "title": "全家超商進駐桃機二航管制區 預計116年元旦起營運",
+    "url": "https://money.udn.com/money/story/5648/9964410",
+    "source": "經濟日報總經",
+    "summary": "桃園機場管制區內將有超商進駐，據了解，全家便利商店從管制區外移至二航C8登機門附近，預計明年元旦開始營運，而二航管制區外...",
+    "published_at": "2026-12-27T11:30:36+08:00",
+    "stocks": [],
+    "uid": "62f69fa22bc21177020385b68030a2cc"
   },
   {
     "title": "2027美股審慎樂觀 AI軟硬體並進締造新局",
@@ -281,6 +1119,15 @@
     "summary_en": "(Central News Agency reporter He Xiuling, Taipei, 27th) The peak season for gift-giving during the Spring Festival is approaching. Confectionery industry operators have observed that the demand for high-priced gifts and affordable personal use coexist, and consumption is moving towards a \"K-shaped\" differentiation. Faced with the recent fluctuations in Taiwan's stock market and pressure on raw materials and labor costs, businesses have taken various measures from pricing, packaging to product mix, taking into account consumers' budgets and gift-giving needs, and striving for business opportunities during the New Year."
   },
   {
+    "title": "3大境外金融中心前10月賺近30億美元　OBU成撐場主力",
+    "url": "https://tw.news.yahoo.com/3%E5%A4%A7%E5%A2%83%E5%A4%96%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83%E5%89%8D10%E6%9C%88%E8%B3%BA%E8%BF%9130%E5%84%84%E7%BE%8E%E5%85%83-obu%E6%88%90%E6%92%90%E5%A0%B4%E4%B8%BB%E5%8A%9B-102209512.html",
+    "source": "Yahoo股市",
+    "summary": "（中央社記者蘇思云台北27日電）金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支撐整體獲利引擎，因放款成長，加上業者積極布局外幣債券，帶動OBU前10月大賺29.93億美元，年增12%。",
+    "published_at": "2026-12-27T10:22:09+08:00",
+    "stocks": [],
+    "uid": "82cd7531a40aeff6cb47aefe8f06c6d4"
+  },
+  {
     "title": "美股多收高台指期夜盤跌　投顧：晶片管制添變數",
     "url": "https://money.udn.com/money/story/5612/9964280",
     "source": "經濟日報股市",
@@ -369,6 +1216,17 @@
     "uid": "afc49b69291d59defa0bb72c0ba57c31"
   },
   {
+    "title": "切入CSP平台、再迎人形機器人出貨商機！「網通IC大廠」11月營收大增55.15%　法人看好明年營運續增",
+    "url": "https://tw.stock.yahoo.com/news/%E5%88%87%E5%85%A5csp%E5%B9%B3%E5%8F%B0-%E5%86%8D%E8%BF%8E%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E5%87%BA%E8%B2%A8%E5%95%86%E6%A9%9F-%E7%B6%B2%E9%80%9Aic%E5%A4%A7%E5%BB%A0-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%A4%A7%E5%A2%9E55-15-101000964.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]記者黃詩雯／綜合報導網通IC大廠瑞昱（2379）11月營收達137.81億元，年增55.15%，營運表現亮眼。法人指出，受惠產品組合改善及價格調整，瑞昱第4...",
+    "published_at": "2026-12-27T10:10:00+08:00",
+    "stocks": [
+      "2379"
+    ],
+    "uid": "080a9ad660f37638ef99766f9db0ef78"
+  },
+  {
     "title": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
     "url": "https://ec.ltn.com.tw/article/breakingnews/5684769",
     "source": "自由財經",
@@ -376,6 +1234,24 @@
     "published_at": "2026-12-27T10:06:29+08:00",
     "stocks": [],
     "uid": "0c165991b04b51e9db23e1c141d3a0e8"
+  },
+  {
+    "title": "缺錢的看過來！最高借10萬　紓困借款元旦起跑",
+    "url": "https://tw.news.yahoo.com/%E6%9C%80%E9%AB%98%E5%80%9F10%E8%90%AC-%E7%B4%93%E5%9B%B0%E5%80%9F%E6%AC%BE%E5%85%83%E6%97%A6%E8%B5%B7%E8%B7%91-%E5%88%A9%E7%8E%87-%E6%A2%9D%E4%BB%B6-%E6%AC%A1%E7%9C%8B-100500944.html",
+    "source": "Yahoo股市",
+    "summary": "中華郵政推出2027年保政壽險紓困借款方案，自1月1日至3月31日受理申辦。提供3年優惠利率2.335%，每人借款額度上限10萬元，專為經濟弱勢、失業、無薪假或減薪保戶設立。協助民眾度過難關，期滿後將回復原利率。有需求的保戶可把握機會申請，減輕財務壓力。",
+    "published_at": "2026-12-27T10:05:00+08:00",
+    "stocks": [],
+    "uid": "f1f1df6e56f4a3f5e152d12c0adfc364"
+  },
+  {
+    "title": "駭客入侵中國50家支付系統　企業被盜轉人民幣數百萬",
+    "url": "https://tw.news.yahoo.com/%E9%A7%AD%E5%AE%A2%E5%85%A5%E4%BE%B5%E4%B8%AD%E5%9C%8B50%E5%AE%B6%E6%94%AF%E4%BB%98%E7%B3%BB%E7%B5%B1-%E4%BC%81%E6%A5%AD%E8%A2%AB%E7%9B%9C%E8%BD%89%E4%BA%BA%E6%B0%91%E5%B9%A3%E6%95%B8%E7%99%BE%E8%90%AC-100500661.html",
+    "source": "Yahoo股市",
+    "summary": "（中央社台北27日電）陸媒財新網報導，中國逾50家第三方支付機構的銀企直連結算帳戶，近日遭駭客利用人工智慧（AI）工具入侵，導致個別企業帳戶資金遭盜轉人民幣數百萬元，最近一波攻擊發生在24日夜間。",
+    "published_at": "2026-12-27T10:05:00+08:00",
+    "stocks": [],
+    "uid": "0a4f342584f5523a8d447c746e483e5e"
   },
   {
     "title": "AI駭客掀數位大疫　企業「清零」無望、危機中練出資安韌性",
@@ -414,6 +1290,44 @@
     "uid": "e3a8a67b56e6c5ea2ed3312d36d4bd07"
   },
   {
+    "title": "樂看營收衝破300億元大關！「這檔塑料黑馬股」前三季ESP飆9.84元衝破2024、2025年全年　法人喊旺",
+    "url": "https://tw.stock.yahoo.com/news/%E6%A8%82%E7%9C%8B%E7%87%9F%E6%94%B6%E8%A1%9D%E7%A0%B4300%E5%84%84%E5%85%83%E5%A4%A7%E9%97%9C-%E9%80%99%E6%AA%94%E5%A1%91%E6%96%99%E9%BB%91%E9%A6%AC%E8%82%A1-%E5%89%8D%E4%B8%89%E5%AD%A3esp%E9%A3%869-84%E5%85%83%E8%A1%9D%E7%A0%B42024-2025%E5%B9%B4%E5%85%A8%E5%B9%B4-095500072.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]記者何亞軒／綜合報導飲料包材大廠宏全（9939）受惠於海內外新廠與新產線持續開出、產品組合優化，以及東南亞與非洲市場強勁成長，法人預估其今...",
+    "published_at": "2026-12-27T09:55:00+08:00",
+    "stocks": [
+      "9939"
+    ],
+    "uid": "a5faae816f05cb408f089558e0500a45"
+  },
+  {
+    "title": "LINE又漲價！3月起「專屬ID」費用翻倍　最高破2千",
+    "url": "https://tw.stock.yahoo.com/news/line%E5%8F%88%E6%BC%B2%E5%83%B9-3%E6%9C%88%E8%B5%B7-%E5%B0%88%E5%B1%ACid-%E8%B2%BB%E7%94%A8%E7%BF%BB%E5%80%8D-%E6%9C%80%E9%AB%98%E7%A0%B42%E5%8D%83-095406152.html",
+    "source": "Yahoo股市",
+    "summary": "財經中心／羅亦庭報導LINE官方帳號又要漲價了！因應近年營運及產品開發成本增加，台灣LINE官方宣布，預計自2027年3月起全面調漲官方帳號「專屬ID（Premium ID）」年費，包含網頁版與Android、iOS及線下結帳AGP共3種付款方式皆受影響，漲幅高達1倍。其中網頁版與Android線上付款年繳將從新台幣720元大漲至1500元。",
+    "published_at": "2026-12-27T09:54:06+08:00",
+    "stocks": [],
+    "uid": "b113581e6d7019d141dddbdfcd382059"
+  },
+  {
+    "title": "套牢族先別絕望！Q4重挫後隔年Q1全勝",
+    "url": "https://tw.news.yahoo.com/%E5%A5%97%E7%89%A2%E6%97%8F%E5%85%88%E5%88%A5%E7%B5%95%E6%9C%9B-q4%E9%87%8D%E6%8C%AB%E5%BE%8C%E9%9A%94%E5%B9%B4q1%E5%85%A8%E5%8B%9D-095400533.html",
+    "source": "Yahoo股市",
+    "summary": "台股在2026年第四季歷經劇烈回檔約三成，瀚亞投信引述歷史數據指出，Q4跌幅逾兩成後隔年Q1勝率達百分之百，後續平均漲幅亮眼。目前盤面籌碼逐漸沉澱，正處於震盪築底階段。展望2027年，市場焦點轉向大型CSP與台積電資本支出，建議投資人採取分批進場策略，鎖定ASIC、資安及低軌衛星等四大方向，掌握長線反彈契機。",
+    "published_at": "2026-12-27T09:54:00+08:00",
+    "stocks": [],
+    "uid": "b6957b46809010d03bc3701bb333ac18"
+  },
+  {
+    "title": "記憶體市場雜音多？　高盛預測「這時」反轉下跌",
+    "url": "https://tw.news.yahoo.com/%E8%A8%98%E6%86%B6%E9%AB%94%E5%B8%82%E5%A0%B4%E9%9B%9C%E9%9F%B3%E5%A4%9A-%E9%AB%98%E7%9B%9B%E9%A0%90%E6%B8%AC-%E9%80%99%E6%99%82-%E5%8F%8D%E8%BD%89%E4%B8%8B%E8%B7%8C-095054550.html",
+    "source": "Yahoo股市",
+    "summary": "綜合媒體報導，高盛首席美國經濟學家David Mericle指出，AI資料中心需求爆發，是推動今年全球記憶體晶片價格大幅上漲的主要因素。高盛預估，受到記憶體成本上升影響，到2027年底，電腦價格可能上漲約10%，智慧型手機價格則再漲約5%。高盛認為，這波記憶體價格漲勢預計將在202...",
+    "published_at": "2026-12-27T09:50:54+08:00",
+    "stocks": [],
+    "uid": "d213d1e0d7819d71042a604b75591d4c"
+  },
+  {
     "title": "SK海力士開始生產HBM4E　迎戰三星追趕",
     "url": "https://www.cna.com.tw/news/afe/202612270025.aspx",
     "source": "中央社",
@@ -432,6 +1346,28 @@
     "uid": "9efd73967edd4b3bafcd14cd51df943a"
   },
   {
+    "title": "輝達新年股價能回穩？黃仁勳承諾「做1事」 美媒：至關重要",
+    "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%96%B0%E5%B9%B4%E8%82%A1%E5%83%B9%E8%83%BD%E5%9B%9E%E7%A9%A9-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%89%BF%E8%AB%BE-%E5%81%9A1%E4%BA%8B-%E7%BE%8E%E5%AA%92-%E8%87%B3%E9%97%9C%E9%87%8D%E8%A6%81-094051316.html",
+    "source": "Yahoo股市",
+    "summary": "輝達（Nvidia）執行長黃仁勳過去多數時間都是公司股價上漲的關鍵人物，近幾年更帶領輝達從遊戲市場的晶片設計商，轉型為主宰AI領域的巨頭，推升營收與股價更是大漲。但近幾周，黃仁勳反而成為拖累輝達股價的因素。美媒近日報導，黃仁勳近日承諾新年將做一件事，可能影響該企業股價後續走勢，至關重要。",
+    "published_at": "2026-12-27T09:40:51+08:00",
+    "stocks": [
+      "1315"
+    ],
+    "uid": "2bfa0943c845e5c5c9f855547e1a35a4"
+  },
+  {
+    "title": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB2027%E9%82%84%E6%9C%83%E6%BC%B2-%E9%99%B3%E9%87%8D%E9%8A%98%E7%9C%8B%E5%A5%BD-%E8%A1%9D3%E5%AD%97%E9%A0%AD-%E6%9C%89%E6%A9%9F%E6%9C%83-093952718.html",
+    "source": "Yahoo股市",
+    "summary": "財經中心／綜合報導台股下週進入年底封關倒數階段，投資人持續關注能否看到大盤指數站回4萬點大關；與此同時，不少人也好奇「護國神山」台積電（2330）從歷史高點一路下殺，2027年是否還適合買進。對此，財經專家「不敗教主」陳重銘就拍片分析，台積電獲利這麼好，股價卻無法直接衝上3字頭、甚至4字頭的主因。而他也點破兩大利多，透露他樂觀看好台積電明年股價仍有機會挑戰3字頭。",
+    "published_at": "2026-12-27T09:39:52+08:00",
+    "stocks": [
+      "2330"
+    ],
+    "uid": "1b452df37387febefa8b462b5a9d9a5d"
+  },
+  {
     "title": "Coinbase證實遭駭竊企業資金　但客戶資產無損",
     "url": "https://www.cna.com.tw/news/aopl/202612270024.aspx",
     "source": "中央社",
@@ -439,6 +1375,26 @@
     "published_at": "2026-12-27T09:36:37+08:00",
     "stocks": [],
     "uid": "ddd1d21509b8ff80da78850a08e88c5a"
+  },
+  {
+    "title": "AI禁令升級！台廠「5族群」兩樣情",
+    "url": "https://tw.news.yahoo.com/ai%E7%A6%81%E4%BB%A4%E5%8D%87%E7%B4%9A-%E5%8F%B0%E5%BB%A0-5%E6%97%8F%E7%BE%A4-%E5%85%A9%E6%A8%A3%E6%83%85-093600667.html",
+    "source": "Yahoo股市",
+    "summary": "美國通過《2026年出口管制現代化法案》，強化高階AI晶片流向追蹤與設備管制。野村投信分析，審查拉長恐墊高合規成本，台廠受惠與風險取決於客戶結構。北美雲端鏈具支撐，高中國曝險族群承壓。專家建議選股回歸基本面，聚焦先進製程、先進封裝及跨區供貨能力，並嚴控稼動率與現金流。",
+    "published_at": "2026-12-27T09:36:00+08:00",
+    "stocks": [],
+    "uid": "99e799ac2a6bd0b66e8c849e1f819289"
+  },
+  {
+    "title": "光模組升1.6T　石英元件5強受矚目",
+    "url": "https://tw.news.yahoo.com/%E5%85%89%E6%A8%A1%E7%B5%84%E5%8D%871-6t-%E7%9F%B3%E8%8B%B1%E5%85%83%E4%BB%B65%E5%BC%B7%E5%8F%97%E7%9F%9A%E7%9B%AE-093500387.html",
+    "source": "Yahoo股市",
+    "summary": "AI資料中心規模持續擴大，光模組由800G升級至1.6T，帶動高頻石英元件進入放量期。法人看好晶技等台廠因高階產能緊俏及產品組合優化，2027年營運挑戰歷史新高，AI與車用營收佔比將突破五成，推升獲利結構。",
+    "published_at": "2026-12-27T09:35:00+08:00",
+    "stocks": [
+      "3042"
+    ],
+    "uid": "98f0ffde919e3030d6ad5029471589bc"
   },
   {
     "title": "SK海力士提前布局HBM4E 三星急起直追 明年出貨競爭升溫",
@@ -457,6 +1413,24 @@
     "published_at": "2026-12-27T09:30:47+08:00",
     "stocks": [],
     "uid": "24969975b5cbb4434a6dee8d2b8b3d7e"
+  },
+  {
+    "title": "跨年先領錢！4銀行合併「金融服務暫停」　新光ATM停78小時",
+    "url": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%85%88%E9%A0%98%E9%8C%A2-4%E9%8A%80%E8%A1%8C%E5%90%88%E4%BD%B5-%E9%87%91%E8%9E%8D%E6%9C%8D%E5%8B%99%E6%9A%AB%E5%81%9C-%E6%96%B0%E5%85%89atm%E5%81%9C78%E5%B0%8F%E6%99%82-092536038.html",
+    "source": "Yahoo股市",
+    "summary": "兩大銀行合併案「台新併新光」、「永豐併京城」將於2027年元旦同步啟動，據了解，4間銀行將在12月31日（四）下午起，分階段暫停ATM、網銀、網路銀行及金融卡等服務，恢復時間不一，其中新光銀行的實體ATM停機長達78小時40分鐘，內容包含銀行代碼、帳號變更、存摺換發、行動支付綁定暫停等等，屆時無法提供現金提領的相關金融服務，提醒相關用戶提前提款、轉帳繳費，避免困擾。",
+    "published_at": "2026-12-27T09:25:36+08:00",
+    "stocks": [],
+    "uid": "8979b2ea9dec29f7facb21a6fe8ddf2f"
+  },
+  {
+    "title": "台股回檔正是買點？達人曝「高股息三雄」領息攻略　再點名1檔配息大黑馬",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%9B%9E%E6%AA%94%E6%AD%A3%E6%98%AF%E8%B2%B7%E9%BB%9E-%E9%81%94%E4%BA%BA%E6%9B%9D-%E9%AB%98%E8%82%A1%E6%81%AF%E4%B8%89%E9%9B%84-%E9%A0%98%E6%81%AF%E6%94%BB%E7%95%A5-%E5%86%8D%E9%BB%9E%E5%90%8D1%E6%AA%94%E9%85%8D%E6%81%AF%E5%A4%A7%E9%BB%91%E9%A6%AC-092500137.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]財經中心／綜合報導台股近期經歷一波明顯回檔，儘管盤勢於上周出現反彈，但加權指數上周（12/21~12/24）仍下跌397.36點，跌幅1.03%。面對盤勢波...",
+    "published_at": "2026-12-27T09:25:00+08:00",
+    "stocks": [],
+    "uid": "ea8e26093ef817d0b1398efddaf5563e"
   },
   {
     "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
@@ -499,6 +1473,15 @@
     "uid": "f28774331f07677017bf064e6711c8b2"
   },
   {
+    "title": "10月買在台股高點注定賠錢？清流君試算連續30年買高收益　比起抄底「這件事」更重要",
+    "url": "https://tw.stock.yahoo.com/news/10%E6%9C%88%E8%B2%B7%E5%9C%A8%E5%8F%B0%E8%82%A1%E9%AB%98%E9%BB%9E%E6%B3%A8%E5%AE%9A%E8%B3%A0%E9%8C%A2-%E6%B8%85%E6%B5%81%E5%90%9B%E8%A9%A6%E7%AE%97%E9%80%A3%E7%BA%8C30%E5%B9%B4%E8%B2%B7%E9%AB%98%E6%94%B6%E7%9B%8A-%E6%AF%94%E8%B5%B7%E6%8A%84%E5%BA%95-%E9%80%99%E4%BB%B6%E4%BA%8B-%E6%9B%B4%E9%87%8D%E8%A6%81-091000422.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]記者周雅琦／綜合報導股市買在高點就注定賠錢嗎？理財投資達人清流君以「連續30年都買在股市最高點，下場會有多慘？」為題發文，分享長期投資試...",
+    "published_at": "2026-12-27T09:10:00+08:00",
+    "stocks": [],
+    "uid": "35a6de563796fcdb523de8ba28436c28"
+  },
+  {
     "title": "台鐵新自強號柳營站出軌 上午9時恢復雙線雙向通車",
     "url": "https://money.udn.com/money/story/5648/9964194",
     "source": "經濟日報總經",
@@ -506,6 +1489,15 @@
     "published_at": "2026-12-27T09:03:24+08:00",
     "stocks": [],
     "uid": "0c5e18cc889769443ef8f78adc65a51c"
+  },
+  {
+    "title": "郭明錤示警「台股2大變數」恐引爆！美中AI晶片管制危機升高",
+    "url": "https://tw.news.yahoo.com/%E9%83%AD%E6%98%8E%E9%8C%A4%E7%A4%BA%E8%AD%A6-%E5%8F%B0%E8%82%A12%E5%A4%A7%E8%AE%8A%E6%95%B8-%E6%81%90%E5%BC%95%E7%88%86-%E7%BE%8E%E4%B8%ADai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%8D%B1%E6%A9%9F%E5%8D%87%E9%AB%98-090200484.html",
+    "source": "Yahoo股市",
+    "summary": "美國總統川普將簽署《2026年出口管制現代化法案》，分析師郭明錤指出此舉將權力轉向執行權。新法案對中國AI晶片管制收緊，但台股考驗才剛開始。未來幾個月須關注三大變數：法案實際執行力道、2027年更嚴格管制法案，以及中國的反制措施。投資人宜審慎評估風險。",
+    "published_at": "2026-12-27T09:02:00+08:00",
+    "stocks": [],
+    "uid": "437b890c626922b7247e8052cf2bdd1c"
   },
   {
     "title": "2027 台灣車市迎疫後最大漲價潮，進口車市占過半、國產車廠面臨生存淘汰賽",
@@ -524,6 +1516,15 @@
     "published_at": "2026-12-27T09:00:09+08:00",
     "stocks": [],
     "uid": "670f6b0a40f360ac582155a114061c8f"
+  },
+  {
+    "title": "郭明錤警告股市2大變數！拆解川普「簽署晶片管制」算計",
+    "url": "https://tw.stock.yahoo.com/news/%E9%83%AD%E6%98%8E%E9%8C%A4%E8%AD%A6%E5%91%8A%E8%82%A1%E5%B8%822%E5%A4%A7%E8%AE%8A%E6%95%B8-%E6%8B%86%E8%A7%A3%E5%B7%9D%E6%99%AE-%E7%B0%BD%E7%BD%B2%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E7%AE%97%E8%A8%88-085530219.html",
+    "source": "Yahoo股市",
+    "summary": "美國國會通過史上最嚴格的晶片管制法案，美國總統川普擬簽署，引發北京反制警告與盟友的強烈反彈，恐擾亂供應鏈運作。知名分析師郭明錤認為，後續存在牽動股市的2大變數，關注執行力道與更嚴格的出口管制提案。",
+    "published_at": "2026-12-27T08:55:30+08:00",
+    "stocks": [],
+    "uid": "ddd647e64a3456bbe572c0deeb8df7e0"
   },
   {
     "title": "打造主權基金強化經濟安全　專家建議：300億國家自有資本起步",
@@ -589,6 +1590,17 @@
     "uid": "bef68f960e55bde3864b5e240d07247b"
   },
   {
+    "title": "AI題材從故事走向獲利！這檔兼具現金流優勢　卡位雙成長趨勢",
+    "url": "https://tw.news.yahoo.com/ai%E9%A1%8C%E6%9D%90%E5%BE%9E%E6%95%85%E4%BA%8B%E8%B5%B0%E5%90%91%E7%8D%B2%E5%88%A9-%E9%80%99%E6%AA%94%E5%85%BC%E5%85%B7%E7%8F%BE%E9%87%91%E6%B5%81%E5%84%AA%E5%8B%A2-%E5%8D%A1%E4%BD%8D%E9%9B%99%E6%88%90%E9%95%B7%E8%B6%A8%E5%8B%A2-083800782.html",
+    "source": "Yahoo股市",
+    "summary": "近期全球科技產業迎來重要里程碑，隨著AI Agent（人工智慧代理人）、企業生成式AI應用及新一代推理模型陸續進入商業化階段，市場關注焦點已從過去的算力競賽與資本支出，逐步轉向企業獲利能力與現金流創造能力。展望2027年，大華銀投信指出，全球AI產業正從「建設期」跨入「收成期」，而台灣憑藉完整半導體供應鏈及金融科技發展優勢，仍將扮演全球AI生態系的重要角色。",
+    "published_at": "2026-12-27T08:38:00+08:00",
+    "stocks": [
+      "9905"
+    ],
+    "uid": "8cf18be73652c5c0e8dcc286958598aa"
+  },
+  {
     "title": "20縣市防10度低溫　吳德榮：明天白天起回溫",
     "url": "https://money.udn.com/money/story/5648/9964179",
     "source": "經濟日報總經",
@@ -607,6 +1619,17 @@
     "uid": "222cf78637d95f5f149390874a776462"
   },
   {
+    "title": "00981A跌破2字頭還能抱？達人曝操作心法　揭規模暴增「3隱憂」與0050八成像",
+    "url": "https://tw.stock.yahoo.com/news/00981a%E8%B7%8C%E7%A0%B42%E5%AD%97%E9%A0%AD%E9%82%84%E8%83%BD%E6%8A%B1-%E9%81%94%E4%BA%BA%E6%9B%9D%E6%93%8D%E4%BD%9C%E5%BF%83%E6%B3%95-%E6%8F%AD%E8%A6%8F%E6%A8%A1%E6%9A%B4%E5%A2%9E-3%E9%9A%B1%E6%86%82-%E8%88%870050%E5%85%AB%E6%88%90%E5%83%8F-083000360.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]財經中心／綜合報導因績效驚人，經理人陳釧瑤被網友尊稱為「瑤池金母」的主動統一台股增長（00981A），是今年市場上最熱門的ETF之一，資產規模在...",
+    "published_at": "2026-12-27T08:30:00+08:00",
+    "stocks": [
+      "00981A"
+    ],
+    "uid": "df87a9f0331b9a7f6a1a823dfd84486d"
+  },
+  {
     "title": "台灣超越中國成美國第3大進口來源　近一年達9.7兆元",
     "url": "https://www.cna.com.tw/news/afe/202612270017.aspx",
     "source": "中央社",
@@ -614,6 +1637,54 @@
     "published_at": "2026-12-27T08:26:21+08:00",
     "stocks": [],
     "uid": "7494ac9467ca5a6b7862713b2d1f627a"
+  },
+  {
+    "title": "外資買超助攻台股重返38K 土洋對作下封關行情能否續旺？",
+    "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85%E5%8A%A9%E6%94%BB%E5%8F%B0%E8%82%A1%E9%87%8D%E8%BF%9438k-%E5%9C%9F%E6%B4%8B%E5%B0%8D%E4%BD%9C%E4%B8%8B%E5%B0%81%E9%97%9C%E8%A1%8C%E6%83%85%E8%83%BD%E5%90%A6%E7%BA%8C%E6%97%BA-082451956.html",
+    "source": "Yahoo股市",
+    "summary": "耶誕行情熱燒，不畏長假效應，台股24日飆漲768.89點，順利以38040點，重返3萬8000點大關，台股本周即將迎來封關大典，多頭氣勢能否一路延燒到2027年成市場關注焦點。",
+    "published_at": "2026-12-27T08:24:51+08:00",
+    "stocks": [],
+    "uid": "5b242121e9f4aa0d0c7be22b8e208794"
+  },
+  {
+    "title": "台股封關前站回4萬？分析師：量縮震盪居多",
+    "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%89%8D%E7%AB%99%E5%9B%9E4%E8%90%AC-%E5%88%86%E6%9E%90%E5%B8%AB-%E9%87%8F%E7%B8%AE%E9%9C%87%E7%9B%AA%E5%B1%85%E5%A4%9A-082347507.html",
+    "source": "Yahoo股市",
+    "summary": "[NOWNEWS今日新聞]台股下週進入年底封關行情，市場關心能否再看到站回4萬點大關，讓2026年有個好收尾。對此，台新投顧策略長黃文清表示，目前因美國總統川普即將簽署AI管制法案，將對於全球科技供應...",
+    "published_at": "2026-12-27T08:23:47+08:00",
+    "stocks": [],
+    "uid": "832675d7055a52d7d91caac2134eae93"
+  },
+  {
+    "title": "國銀對五大信賴產業放款11月成績單 預計30日公布",
+    "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%8A%80%E5%B0%8D%E4%BA%94%E5%A4%A7%E4%BF%A1%E8%B3%B4%E7%94%A2%E6%A5%AD%E6%94%BE%E6%AC%BE11%E6%9C%88%E6%88%90%E7%B8%BE%E5%96%AE-%E9%A0%90%E8%A8%8830%E6%97%A5%E5%85%AC%E5%B8%83-082206488.html",
+    "source": "Yahoo股市",
+    "summary": "國銀對五大信賴產業放款11月成績單預計30日公布。金管會今年開始推動「獎勵本國銀行辦理五大信賴產業放款方案」首期實施期間為4月至12月，每月都會公布實施成果，12月30日預計將公布11月的成績單，截至今年10月底，首期已增加放款8924億元、達標率743 .65％，放款動能強勁。",
+    "published_at": "2026-12-27T08:22:06+08:00",
+    "stocks": [],
+    "uid": "2c143ded076a578b68eb38525244bb74"
+  },
+  {
+    "title": "美國聯準會12月會議紀錄預期釋鷹浪",
+    "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E9%A0%90%E6%9C%9F%E9%87%8B%E9%B7%B9%E6%B5%AA-082034194.html",
+    "source": "Yahoo股市",
+    "summary": "國際金融市場本周聚焦31日的美國聯準會（Fed）12月貨幣政策會議紀錄，鑑於通膨黏著且勞動市場穩健，官員在12月例會一致決議升息1碼，會議紀錄預料傳達官員的鷹派立場，支持聯準會進一步升息來遏阻通膨。",
+    "published_at": "2026-12-27T08:20:34+08:00",
+    "stocks": [],
+    "uid": "c25b114d104cad31ae9de0f81db8e599"
+  },
+  {
+    "title": "不是0050和台積電　小資族存股7小福",
+    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%98%AF0050%E5%92%8C%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%B0%8F%E8%B3%87%E6%97%8F%E5%AD%98%E8%82%A17%E5%B0%8F%E7%A6%8F-080500747.html",
+    "source": "Yahoo股市",
+    "summary": "受台股回檔及季節性因素影響，13家金控11月合併稅後淨利月減37%，但前11月累計獲利仍年增逾2成，前3季可分配盈餘達1.8兆元，為來年配息提供支撐。法人表示，銀行獲利展現韌性，壽險與證券則受市場波動承壓，建議投資人伺機布局除息行情，看好中信金、富邦金與國泰金等7檔標的。",
+    "published_at": "2026-12-27T08:05:00+08:00",
+    "stocks": [
+      "2330",
+      "2891"
+    ],
+    "uid": "40d73d59298b893903bb98caa530cde9"
   },
   {
     "title": "「再痛也要值班，因為沒人了！」篩檢量翻倍、待遇凍漲引爆放射師荒，恐衝擊全台醫療量能",
@@ -632,6 +1703,15 @@
     "published_at": "2026-12-27T07:40:00+08:00",
     "stocks": [],
     "uid": "56fd11e7ab138d226796ee59069d7a7d"
+  },
+  {
+    "title": "超車中國！台灣狂銷美國9.7兆創34年來首次　AI神助攻占對美出口增額94%",
+    "url": "https://tw.stock.yahoo.com/news/%E8%B6%85%E8%BB%8A%E4%B8%AD%E5%9C%8B-%E5%8F%B0%E7%81%A3%E7%8B%82%E9%8A%B7%E7%BE%8E%E5%9C%8B9-7%E5%85%86%E5%89%B534%E5%B9%B4%E4%BE%86%E9%A6%96%E6%AC%A1-ai%E7%A5%9E%E5%8A%A9%E6%94%BB%E5%8D%A0%E5%B0%8D%E7%BE%8E%E5%87%BA%E5%8F%A3%E5%A2%9E%E9%A1%8D94-074000243.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]記者陳欣瑜／綜合報導根據美國人口調查與統計局最新貿易數據顯示，台灣正式超越中國，成為美國第3大商品進口來源。統計指出，2025年11月至今年10...",
+    "published_at": "2026-12-27T07:40:00+08:00",
+    "stocks": [],
+    "uid": "a0962c6c3c645b462b91ce86a459c3f5"
   },
   {
     "title": "青安幫到誰2》青安2.0推房價？ 1％核貸戶年收入逾400萬元",
@@ -670,6 +1750,36 @@
     "uid": "9633ef8eff5af7677beef1f0bb8611dd"
   },
   {
+    "title": "LINE又要漲價了！「專屬ID」年費翻1倍　上路時間曝",
+    "url": "https://tw.news.yahoo.com/line%E5%8F%88%E8%A6%81%E6%BC%B2%E5%83%B9%E4%BA%86-%E5%B0%88%E5%B1%ACid-%E5%B9%B4%E8%B2%BB%E7%BF%BB1%E5%80%8D-%E4%B8%8A%E8%B7%AF%E6%99%82%E9%96%93%E6%9B%9D-072811388.html",
+    "source": "Yahoo股市",
+    "summary": "LINE官方指出，專屬ID自2015年推出以來，主要協助企業及店家提升品牌辨識度，讓消費者能透過自訂名稱，更容易搜尋並找到官方帳號，考量近年營運及產品開發成本增加，為維持服務穩定運作並提升品質，因此決定調整收費價格。根據LINE公布的價格資訊，此次調漲涵蓋3種付款方式。...",
+    "published_at": "2026-12-27T07:28:11+08:00",
+    "stocks": [],
+    "uid": "be79d4aa482aee4381e0ab285855425f"
+  },
+  {
+    "title": "要買趁早！分析師公布8檔「被錯殺」潛力AI股　欣興EPS估達30元、高力奪SpaceX大單",
+    "url": "https://tw.stock.yahoo.com/news/%E8%A6%81%E8%B2%B7%E8%B6%81%E6%97%A9-%E5%88%86%E6%9E%90%E5%B8%AB%E5%85%AC%E5%B8%838%E6%AA%94-%E8%A2%AB%E9%8C%AF%E6%AE%BA-%E6%BD%9B%E5%8A%9Bai%E8%82%A1-%E6%AC%A3%E8%88%88eps%E4%BC%B0%E9%81%9430%E5%85%83-072500455.html",
+    "source": "Yahoo股市",
+    "summary": "[FTNN新聞網]記者陳献朋／綜合報導受累於市場對AI泡沫化的擔憂，許多基本面其實不錯的好股票明顯遭受錯殺，國泰證期顧問分析師郭經緯就以4項指標選出了8檔獲...",
+    "published_at": "2026-12-27T07:25:00+08:00",
+    "stocks": [
+      "3037",
+      "8996"
+    ],
+    "uid": "9ec350cfabfeb80ee250c21b9cbe9d82"
+  },
+  {
+    "title": "房價可以修正，交易不能停滯！專家呼籲給房地產產業合理經營空間",
+    "url": "https://tw.stock.yahoo.com/news/%E6%88%BF%E5%83%B9%E5%8F%AF%E4%BB%A5%E4%BF%AE%E6%AD%A3%EF%BC%8C%E4%BA%A4%E6%98%93%E4%B8%8D%E8%83%BD%E5%81%9C%E6%BB%AF%EF%BC%81%E5%B0%88%E5%AE%B6%E5%91%BC%E7%B1%B2%E7%B5%A6%E6%88%BF%E5%9C%B0%E7%94%A2%E7%94%A2%E6%A5%AD%E5%90%88%E7%90%86%E7%B6%93%E7%87%9F%E7%A9%BA%E9%96%93-071100155.html",
+    "source": "Yahoo股市",
+    "summary": "對房仲業者而言，房價適度修正並不可怕，買賣雙方長期談不攏、銀行貸款條件不如預期，讓原本有機會完成的交易一再延後，才是經營上最大的壓力。",
+    "published_at": "2026-12-27T07:11:00+08:00",
+    "stocks": [],
+    "uid": "0e4e1b21f9e79d3f2531dacc87e3f9b2"
+  },
+  {
     "title": "熱門族群》量子密碼題材發酵 網通族群吸睛",
     "url": "https://ec.ltn.com.tw/article/breakingnews/5683096",
     "source": "自由財經",
@@ -686,6 +1796,15 @@
     "summary_en": "Fermented by the post-quantum cryptography (PQC) theme, the Netcom group, whose stock price has a relatively low base period, performed well last week. Among them, Zhonglei (5388) rose as much as 42.02% on the week, while Zhiyi (3596), which will have stronger growth next year than this year, saw a weekly increase..."
   },
   {
+    "title": "跨年恐領不到錢！永豐、台新等4銀行因合併停機　ATM與網銀暫停時間一次看",
+    "url": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E6%81%90%E9%A0%98%E4%B8%8D%E5%88%B0%E9%8C%A2-%E6%B0%B8%E8%B1%90-%E5%8F%B0%E6%96%B0%E7%AD%894%E9%8A%80%E8%A1%8C%E5%9B%A0%E5%90%88%E4%BD%B5%E5%81%9C%E6%A9%9F-atm%E8%88%87%E7%B6%B2%E9%8A%80%E6%9A%AB%E5%81%9C%E6%99%82%E9%96%93-%E6%AC%A1%E7%9C%8B-070100847.html",
+    "source": "Yahoo股市",
+    "summary": "2027年元旦有4家銀行因合併進行系統整合作業，分別為永豐銀行與京城銀行、台新銀行與新光銀行，行動銀行、網路ATM等部分金融服務將暫停使用。各銀行停機時間不一，部分服務從12",
+    "published_at": "2026-12-27T07:01:00+08:00",
+    "stocks": [],
+    "uid": "7eab1ae01d7a998bb4bb35e85f4f02bb"
+  },
+  {
     "title": "熱門族群》生技股利多一波波 指標股看浩鼎、藥華藥",
     "url": "https://ec.ltn.com.tw/article/breakingnews/5682936",
     "source": "自由財經",
@@ -700,6 +1819,15 @@
     "summary_zh": "上週台股表現不佳，加權指數下跌1%，不過生技股受惠資金轉進，以及中國傳出不明病毒，加上多家生技公司傳出營運好消息，帶動上週上市生技指數逆勢大漲7.5%、上櫃生技指數上漲4...…",
     "title_en": "Popular Groups》Biotechnology stocks are seeing more profits. Look at Haoding and Yaohua as the indicator stocks.",
     "summary_en": "Taiwanese stocks performed poorly last week, with the weighted index falling 1%. However, biotech stocks benefited from the inflow of funds, the unknown virus in China, and good operating news from many biotech companies. The listed biotech index bucked the trend and rose by 7.5% last week, and the over-the-counter biotech index rose by 4..."
+  },
+  {
+    "title": "Claude半夜嚇醒所有人！網友睡著亂下指令　它電腦開大聲喊救命",
+    "url": "https://tw.news.yahoo.com/claude%E5%8D%8A%E5%A4%9C%E5%9A%87%E9%86%92%E6%89%80%E6%9C%89%E4%BA%BA-%E7%B6%B2%E5%8F%8B%E7%9D%A1%E8%91%97%E4%BA%82%E4%B8%8B%E6%8C%87%E4%BB%A4-%E5%AE%83%E9%9B%BB%E8%85%A6%E9%96%8B%E5%A4%A7%E8%81%B2%E5%96%8A%E6%95%91%E5%91%BD-065832328.html",
+    "source": "Yahoo股市",
+    "summary": "AI程式助理進化程度再度讓網友吃驚，國外論壇Reddit日前有名網友分享，某日自己給AI程式助理Claude下指令執行長時間任務，等待過程中，因酒醉睡著，結果腳誤觸多次鍵盤在Claude打上一堆無意義亂碼，沒想到Claude判斷他需要求救，自行寫腳本把電腦音量開到最大，用語音向同屋的室友求救，成功吵醒所有人。",
+    "published_at": "2026-12-27T06:58:32+08:00",
+    "stocks": [],
+    "uid": "175cc68cf7cfe6859d891562919b5539"
   },
   {
     "title": "封面故事／專訪！豪砸190億蓋東森新總部　王令麟：精耕會員經濟破零售困境",
